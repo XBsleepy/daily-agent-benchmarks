@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These…" />
+    <meta name="keywords" content="Tool use, agent benchmark, LLM agent, arXiv, 2611.37957" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37957.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses" />
+    <meta property="og:description" content="Daily Agent Benchmarks: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37957.html" />
+    <meta property="article:published_time" content="2026-11-27T18:59:57Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+  "name": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+  "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sohee Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Selcuk Gun"
+    },
+    {
+      "@type": "Person",
+      "name": "Nora Kassner"
+    },
+    {
+      "@type": "Person",
+      "name": "Rafael Mosquera-Gómez"
+    },
+    {
+      "@type": "Person",
+      "name": "Minsuk Chang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yennie Jun"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuan Shangguan"
+    },
+    {
+      "@type": "Person",
+      "name": "Julie Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Idan Heimlich Shtacher"
+    },
+    {
+      "@type": "Person",
+      "name": "Michele Bevilacqua"
+    },
+    {
+      "@type": "Person",
+      "name": "Yang Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Abhijit Rao"
+    },
+    {
+      "@type": "Person",
+      "name": "Sun Jae Lee"
+    },
+    {
+      "@type": "Person",
+      "name": "Eric Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenmei Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Palak Jain"
+    },
+    {
+      "@type": "Person",
+      "name": "Abhirut Gupta"
+    },
+    {
+      "@type": "Person",
+      "name": "Jifan Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shashi Narayan"
+    },
+    {
+      "@type": "Person",
+      "name": "Stephan Lee"
+    },
+    {
+      "@type": "Person",
+      "name": "Prateek Kolhar"
+    },
+    {
+      "@type": "Person",
+      "name": "Anirudha Rayasam"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaowei Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Kurt Bollacker"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter Mattson"
+    },
+    {
+      "@type": "Person",
+      "name": "Mor Geva"
+    },
+    {
+      "@type": "Person",
+      "name": "Max Bartolo"
+    },
+    {
+      "@type": "Person",
+      "name": "Sebastian Riedel"
+    }
+  ],
+  "datePublished": "2026-11-27T18:59:57Z",
+  "dateModified": "2026-11-27T18:59:57Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37957.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37957.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.37957v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.37957"
+  },
+  "keywords": [
+    "Tool use",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.37957v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.37957"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</h1>
+        <div class="meta">
+          Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang, Yennie Jun, Yuan Shangguan, Julie Liu, Idan Heimlich Shtacher, Michele Bevilacqua, Yang Song, Abhijit Rao, Sun Jae Lee, Eric Zhu, Chenmei Li, Palak Jain, Abhirut Gupta, Jifan Zhu, Shashi Narayan, Stephan Lee, Prateek Kolhar, Anirudha Rayasam, Xiaowei Li, Kurt Bollacker, Peter Mattson, Mor Geva, Max Bartolo, Sebastian Riedel
+          · 2611.37957
+          · <time datetime="2026-11-27">2026-11-27</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.37957v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.37957v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.37957" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.37125.html"><strong>EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.36888.html"><strong>DSArena: Evaluating LLMs as Data Science Agents through Human Preferences</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.36530.html"><strong>Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection</strong></a> <span>2026-11-26</span></li>
+          <li><a href="2611.35886.html"><strong>SudoBench: A Contextual Authorization Benchmark for LLM Agents</strong></a> <span>2026-11-26</span></li>
+          <li><a href="2611.34920.html"><strong>$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.34303.html"><strong>IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.32321.html"><strong>FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.31756.html"><strong>TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents</strong></a> <span>2026-11-24</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

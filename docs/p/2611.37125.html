@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now…" />
+    <meta name="keywords" content="Tool use, Research agents, agent benchmark, LLM agent, arXiv, 2611.37125" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37125.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37125.html" />
+    <meta property="article:published_time" content="2026-11-27T09:13:47Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+  "name": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+  "abstract": "Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now practical. Whether their answers match the best available synthesis, and state its certainty correctly, is rarely measured. EvidenceAgentBench is a benchmark of 65 clinical PICO questions from 50 Cochrane systematic reviews published between July and October 2026, newer than the published training cut-offs of major commercial models. An agent searches PubMed and Europe PMC and submits a structured answer, which an LLM judge grades criterion by criterion against an item-specific rubric: direction, estimate, GRADE certainty and its wording, harms, and penalties such as unretrieved citations and overclaiming. All inference and grading run locally. For four open-weight agents (780 Open and 160 Clean-room rollouts), mean Open scores, where the review can be found, were 0.839 to 0.895; no pair of agents could be ranked, and certainty-matched wording was the most frequent loss (19% to 33% of rollouts), worded too strongly in 78% of those answers. Answers that read the review failed in 2.3% of cases, against 29.8% of those that never retrieved it. With the review hidden and the tools stopped at its search date, scores fell to 0.320 to 0.570, and a run with twice the message budget showed that the Clean-room ranking depends on the budget. A second judge from another model family agreed with the first on 94% of Open criterion decisions and left the wording result unchanged; one penalty, for citing an irrelevant source, carried most of the disagreement and moved agent rankings. The rubrics are author-drafted: their physician review is under way and blinded physician grading of 52 answers frozen in advance is planned, under a pre-specified protocol; both will be reported in a revised version. Code, items, rubrics and most transcripts are openly released.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Abdurrahman Gumus"
+    }
+  ],
+  "datePublished": "2026-11-27T09:13:47Z",
+  "dateModified": "2026-11-27T09:13:47Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37125.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.37125.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.37125v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.37125"
+  },
+  "keywords": [
+    "Tool use",
+    "Research agents",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.37125v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.37125"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis</h1>
+        <div class="meta">
+          Abdurrahman Gumus
+          · 2611.37125
+          · <time datetime="2026-11-27">2026-11-27</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Research agents</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now practical. Whether their answers match the best available synthesis, and state its certainty correctly, is rarely measured. EvidenceAgentBench is a benchmark of 65 clinical PICO questions from 50 Cochrane systematic reviews published between July and October 2026, newer than the published training cut-offs of major commercial models. An agent searches PubMed and Europe PMC and submits a structured answer, which an LLM judge grades criterion by criterion against an item-specific rubric: direction, estimate, GRADE certainty and its wording, harms, and penalties such as unretrieved citations and overclaiming. All inference and grading run locally. For four open-weight agents (780 Open and 160 Clean-room rollouts), mean Open scores, where the review can be found, were 0.839 to 0.895; no pair of agents could be ranked, and certainty-matched wording was the most frequent loss (19% to 33% of rollouts), worded too strongly in 78% of those answers. Answers that read the review failed in 2.3% of cases, against 29.8% of those that never retrieved it. With the review hidden and the tools stopped at its search date, scores fell to 0.320 to 0.570, and a run with twice the message budget showed that the Clean-room ranking depends on the budget. A second judge from another model family agreed with the first on 94% of Open criterion decisions and left the wording result unchanged; one penalty, for citing an irrelevant source, carried most of the disagreement and moved agent rankings. The rubrics are author-drafted: their physician review is under way and blinded physician grading of 52 answers frozen in advance is planned, under a pre-specified protocol; both will be reported in a revised version. Code, items, rubrics and most transcripts are openly released.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.37125v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.37125v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.37125" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.37957.html"><strong>MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.36888.html"><strong>DSArena: Evaluating LLMs as Data Science Agents through Human Preferences</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.36530.html"><strong>Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection</strong></a> <span>2026-11-26</span></li>
+          <li><a href="2611.35886.html"><strong>SudoBench: A Contextual Authorization Benchmark for LLM Agents</strong></a> <span>2026-11-26</span></li>
+          <li><a href="2611.34920.html"><strong>$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.34303.html"><strong>IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.32321.html"><strong>FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.31756.html"><strong>TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents</strong></a> <span>2026-11-24</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

@@ -1,0 +1,448 @@
+{
+  "date": "2026-11-27",
+  "count": 9,
+  "report": {
+    "date": "2026-11-27",
+    "count": 9,
+    "themes": [
+      {
+        "id": "tool-use",
+        "count": 4,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "embodied",
+        "count": 2,
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
+      },
+      {
+        "id": "planning",
+        "count": 2,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
+        "id": "coding",
+        "count": 1,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "research",
+        "count": 1,
+        "en": "Research agents",
+        "zh": "科研智能体"
+      },
+      {
+        "id": "multimodal",
+        "count": 1,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
+        "id": "multi-agent",
+        "count": 1,
+        "en": "Multi-agent",
+        "zh": "多智能体"
+      },
+      {
+        "id": "memory",
+        "count": 1,
+        "en": "Memory",
+        "zh": "记忆"
+      }
+    ],
+    "en": {
+      "headline": "9 new agent benchmarks",
+      "summary": "On November 27, 2026, arXiv listed 9 new agent benchmarks. Work clustered around Tool use (4), Embodied / robotics (2), Planning / reasoning (2), and Coding agents (1).",
+      "highlights": [
+        {
+          "id": "2611.37936",
+          "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+          "blurb": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents."
+        },
+        {
+          "id": "2611.37957",
+          "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+          "blurb": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services."
+        },
+        {
+          "id": "2611.37041",
+          "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+          "blurb": "Recent advances in agentic robots have demonstrated strong manipulation capabilities by integrating foundation models with low-level control policies."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 9 篇 Agent Benchmark",
+      "summary": "2026年11月27日，arXiv 新增 9 篇 Agent Benchmark。当日主题集中在工具使用（4）、具身 / 机器人（2）、规划 / 推理（2）、代码智能体（1）。",
+      "highlights": [
+        {
+          "id": "2611.37936",
+          "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+          "blurb": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents."
+        },
+        {
+          "id": "2611.37957",
+          "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+          "blurb": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services."
+        },
+        {
+          "id": "2611.37041",
+          "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+          "blurb": "Recent advances in agentic robots have demonstrated strong manipulation capabilities by integrating foundation models with low-level control policies."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2611.37957",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+      "authors": [
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner",
+        "Rafael Mosquera-Gómez",
+        "Minsuk Chang",
+        "Yennie Jun",
+        "Yuan Shangguan",
+        "Julie Liu",
+        "Idan Heimlich Shtacher",
+        "Michele Bevilacqua",
+        "Yang Song",
+        "Abhijit Rao",
+        "Sun Jae Lee",
+        "Eric Zhu",
+        "Chenmei Li",
+        "Palak Jain",
+        "Abhirut Gupta",
+        "Jifan Zhu",
+        "Shashi Narayan",
+        "Stephan Lee",
+        "Prateek Kolhar",
+        "Anirudha Rayasam",
+        "Xiaowei Li",
+        "Kurt Bollacker",
+        "Peter Mattson",
+        "Mor Geva",
+        "Max Bartolo",
+        "Sebastian Riedel"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-27T18:59:57Z",
+      "updated": "2026-11-27T18:59:57Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "Project page: https://multiverse-benchmark.com",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37957v1",
+        "pdf": "https://arxiv.org/pdf/2611.37957v1",
+        "html": "https://arxiv.org/html/2611.37957"
+      },
+      "score": 15,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2611.37936",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "abstract": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
+      "authors": [
+        "Robin Faro",
+        "Antonio Lopardo",
+        "Andrea Miele",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-27T18:57:10Z",
+      "updated": "2026-11-27T18:57:10Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37936v1",
+        "pdf": "https://arxiv.org/pdf/2611.37936v1",
+        "html": "https://arxiv.org/html/2611.37936"
+      },
+      "score": 16,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2611.37610",
+      "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
+      "abstract": "Large language model agents can increasingly carry out multi-step research workflows, raising two questions for autonomous research: which problems are worth investigating given a research objective, and how well can agents investigate them? Yet existing evaluations offer limited evidence on how much of an agent's performance reflects its choice of research problem and how much reflects its ability to execute an investigation. We introduce AutoAlphaBench, a benchmark for autonomous research in quantitative factor discovery. In Easy, agents investigate a supplied hypothesis. In Undirected, Directed, and Sequential, agents choose their own hypotheses with different information available at selection. Across 35 batches, nine model configurations, and 3,495 task records, trajectories reveal a striking gap in research allocation: Opus 5.5 repeatedly explores low-yield hypotheses, while Step 5 Preview and DeepSeek V4.1 Flash explore productive research directions more frequently. These findings motivate evaluating how agents allocate investigations across hypotheses alongside how well they execute each investigation.",
+      "authors": [
+        "Kangcheng Deng",
+        "Qixuan Yang",
+        "Hui Cai",
+        "Jiacheng Lu",
+        "Xianwei Li",
+        "Rui Sun",
+        "Beidi Luan",
+        "Jing Li",
+        "Zuo Bai"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-27T15:32:12Z",
+      "updated": "2026-11-27T15:32:12Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37610v1",
+        "pdf": "https://arxiv.org/pdf/2611.37610v1",
+        "html": "https://arxiv.org/html/2611.37610"
+      },
+      "score": 12,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2611.37125",
+      "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+      "abstract": "Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now practical. Whether their answers match the best available synthesis, and state its certainty correctly, is rarely measured. EvidenceAgentBench is a benchmark of 65 clinical PICO questions from 50 Cochrane systematic reviews published between July and October 2026, newer than the published training cut-offs of major commercial models. An agent searches PubMed and Europe PMC and submits a structured answer, which an LLM judge grades criterion by criterion against an item-specific rubric: direction, estimate, GRADE certainty and its wording, harms, and penalties such as unretrieved citations and overclaiming. All inference and grading run locally. For four open-weight agents (780 Open and 160 Clean-room rollouts), mean Open scores, where the review can be found, were 0.839 to 0.895; no pair of agents could be ranked, and certainty-matched wording was the most frequent loss (19% to 33% of rollouts), worded too strongly in 78% of those answers. Answers that read the review failed in 2.3% of cases, against 29.8% of those that never retrieved it. With the review hidden and the tools stopped at its search date, scores fell to 0.320 to 0.570, and a run with twice the message budget showed that the Clean-room ranking depends on the budget. A second judge from another model family agreed with the first on 94% of Open criterion decisions and left the wording result unchanged; one penalty, for citing an irrelevant source, carried most of the disagreement and moved agent rankings. The rubrics are author-drafted: their physician review is under way and blinded physician grading of 52 answers frozen in advance is planned, under a pre-specified protocol; both will be reported in a revised version. Code, items, rubrics and most transcripts are openly released.",
+      "authors": [
+        "Abdurrahman Gumus"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-11-27T09:13:47Z",
+      "updated": "2026-11-27T09:13:47Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "32 pages, 4 figures, 19 tables. Version 1: the physician review of the rubrics is under way and the blinded physician grading is planned, under a protocol fixed in this version; no physician decision enters this version. Code and data: https://github.com/agumus/EvidenceAgentBench",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37125v1",
+        "pdf": "https://arxiv.org/pdf/2611.37125v1",
+        "html": "https://arxiv.org/html/2611.37125"
+      },
+      "score": 13,
+      "tags": [
+        "tool-use",
+        "research"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2611.37053",
+      "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+      "abstract": "Appropriate trust in human-robot collaboration depends on embodied agents' ability to assess their own performance accurately and communicate uncertainty reliably. The dynamic nature of embodied tasks and the uncertainty of execution outcomes require self-assessment throughout the entire execution process: agents must continually judge current progress, recognize the effects of individual actions, and update their expectations of the final outcome accordingly. We introduce EmbodiedMonitor, a benchmark for self-monitoring before, during, and after task execution. The benchmark spans 39 high-fidelity indoor scenes, 152 object categories, and 41,321 task instances across four levels, incorporating controlled perturbations such as action failures and state disruptions. Along the same execution trajectory, the benchmark precisely aligns four core types of self-assessment across the pre-execution, online, and post-execution stages (current-progress judgments, process-change judgments, final-outcome forecasts, and post-execution retrospective assessments) with the underlying environmental ground truth, jointly evaluating judgment accuracy and confidence calibration. Closed-loop evaluation of eight widely used multimodal models reveals that, while current frontier models exhibit some self-assessment capabilities, progress overestimation, overconfidence, false progress reports, and missed regressions remain widespread. These findings indicate that current models cannot yet support reliable trust calibration in human-robot collaboration. EmbodiedMonitor provides a standardized benchmark and empirical evidence for systematically diagnosing the reliability limits of embodied self-assessment and advancing reliable self-monitoring methods.",
+      "authors": [
+        "Xueyuan Yang",
+        "Yuxi Wang",
+        "Ruizhe Chen",
+        "Zhenliang Zhang",
+        "Yujia Peng"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-27T08:13:49Z",
+      "updated": "2026-11-27T08:13:49Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37053v1",
+        "pdf": "https://arxiv.org/pdf/2611.37053v1",
+        "html": "https://arxiv.org/html/2611.37053"
+      },
+      "score": 11,
+      "tags": [
+        "embodied",
+        "multimodal"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
+    {
+      "id": "2611.37041",
+      "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+      "abstract": "Recent advances in agentic robots have demonstrated strong manipulation capabilities by integrating foundation models with low-level control policies. However, existing manipulation benchmarks predominantly evaluate agents through isolated task episodes, leaving their ability to leverage accumulated experience across successive tasks insufficiently explored. To bridge this gap, we introduce RoboMite, a benchmark for multi-round interdependent manipulation task evaluation, where later tasks depend on information acquired or generated during earlier tasks. Specifically, RoboMite encompasses four types of cross-task dependencies: Interaction-History for tracking changes caused by prior actions, Incidental-Information for recalling details incidentally observed during earlier tasks, Evidence-Based Reasoning for determining subsequent actions by integrating evidence, and Pattern-Induction for inferring and applying user preferences. We construct 17 multi-turn task suites and develop an LLM-driven data generation pipeline, yielding 1,700 high-quality demonstrations comprising 16,622 annotated atomic task segments. We further establish a unified evaluation framework spanning agent harnesses, foundation models, and manipulation tools. Experiments demonstrate that structured representations of prior interactions improve full-sequence success by 4.9 percentage points compared with a keyframe-only baseline. Furthermore, while VLA-based manipulation slightly outperforms Code-as-Policy execution, providing privileged object pose information substantially improves the latter's full-sequence success by 21.1 percentage points, highlighting the importance of accurate object grounding.",
+      "authors": [
+        "Shilin Ma",
+        "Mu Lin",
+        "Chubin Zhang",
+        "Deyi Zhu",
+        "Geyi Fan",
+        "Jingqi Tian",
+        "Changyuan Wang",
+        "Xulong Bai",
+        "Xuantang Xiong",
+        "Yansong Tang"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-27T08:05:25Z",
+      "updated": "2026-11-27T08:05:25Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37041v1",
+        "pdf": "https://arxiv.org/pdf/2611.37041v1",
+        "html": "https://arxiv.org/html/2611.37041"
+      },
+      "score": 15,
+      "tags": [
+        "tool-use",
+        "planning"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
+    {
+      "id": "2611.37035",
+      "title": "ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment",
+      "abstract": "Large language models (LLMs) and agents are increasingly adopted for vulnerability detection, yet precisely evaluating their effectiveness on real-world vulnerabilities remains challenging. Existing benchmarks suffer from two major limitations: (1) unclear boundaries of complete vulnerability relevant code contexts, and (2) coarse-grained metrics for judging detection results. These limitations hinder the reliable evaluation of vulnerability detection results produced by LLMs and agents. To address these issues, we propose an LLM- and agent-oriented approach to constructing vulnerability benchmarks and build ChainVul, which comprises 1,000 vulnerability samples. The core design of ChainVul is the extraction of Root Cause Chain (RCC), a novel representation for capturing the root cause of vulnerabilities. Based on RCC, ChainVul enables more precise evaluation through both RCC-oriented code context identification and fine-grained RCC-based assessment metrics. Our evaluation demonstrates the effectiveness of this design. In ChainVul, nearly 60% of the samples involve complex vulnerability contexts that cannot be adequately characterized by conventional patch-based annotations alone, highlighting the necessity of explicit RCC modeling. Through manual inspection, we find that the extracted RCCs achieve 87.8% key-statement coverage and 98.0% triggering-condition accuracy. We also observe that RCC-based matching improves evaluation accuracy by around 30%. Finally, we evaluate four LLMs and two agents on ChainVul, providing deeper insights into their strengths and limitations in real-world vulnerability detection scenarios.",
+      "authors": [
+        "Tiantian Sun",
+        "Yuyang Xie",
+        "Jinlong He",
+        "Shixin Zhang",
+        "Jiwei Yan",
+        "Jun Yan",
+        "Jian Zhang"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-11-27T08:00:29Z",
+      "updated": "2026-11-27T08:00:29Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "14 pages, 7 figures, 1 table",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.37035v1",
+        "pdf": "https://arxiv.org/pdf/2611.37035v1",
+        "html": "https://arxiv.org/html/2611.37035"
+      },
+      "score": 8,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2611.36888",
+      "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+      "abstract": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value. We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences. Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting. Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash. Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference. Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support. These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+      "authors": [
+        "Maojun Sun",
+        "Jian Huang",
+        "Ruijian Han",
+        "Yancheng Yuan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-27T04:39:53Z",
+      "updated": "2026-11-27T04:39:53Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "21 pages, 7 figures, 5 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.36888v1",
+        "pdf": "https://arxiv.org/pdf/2611.36888v1",
+        "html": "https://arxiv.org/html/2611.36888"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2611.36849",
+      "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+      "abstract": "Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialToM, a benchmark for embodied spatial theory of mind, where agents must reconstruct others' mental states from spatial perspectives, observation histories, and goal-directed actions. SpatialToM organizes 14 task types into three hierarchical tiers: (L0) Perception, reasoning about perspective and visibility; (L1) Cognition, attributing and integrating others' knowledge and beliefs; and (L2) Action, leveraging these inferences for guidance and multi-agent coordination. Built in VirtualHome, SpatialToM comprises 1,172 questions grounded in agents' distinct perceptual, cognitive and active experiences. Evaluation of state-of-the-art VLMs reveals that explicit memory and denser observations offer selective gains in spatial grounding and knowledge attribution, but remain vulnerable to perceptual errors and belief reconstruction failures. Oracle physical records improve accuracy from 61.1% to 87.1%, yet models still struggle with belief uncertainty, spatial-temporal reasoning, and collaborative actions. These findings expose a gap between perceiving the world and understanding the minds that inhabit it.",
+      "authors": [
+        "Han Yin",
+        "Yining Hong",
+        "Jiageng Liu",
+        "Jieneng Chen",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Li Fei-Fei",
+        "Jiajun Wu",
+        "Tianmin Shu",
+        "Leonidas Guibas",
+        "Yejin Choi"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-27T03:37:47Z",
+      "updated": "2026-11-27T03:37:47Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "23 pages, including supplementary material. Project page: https://spatialtom-bench.github.io/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.36849v1",
+        "pdf": "https://arxiv.org/pdf/2611.36849v1",
+        "html": "https://arxiv.org/html/2611.36849"
+      },
+      "score": 13,
+      "tags": [
+        "multi-agent",
+        "embodied",
+        "memory",
+        "planning"
+      ],
+      "field": "multi-agent",
+      "citations": 0
+    }
+  ]
+}

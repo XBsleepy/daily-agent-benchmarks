@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DeltaScience: Benchmarking AI Agents on Real Scientific Problems | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets…" />
+    <meta name="keywords" content="Science &amp; research, Tool use, Planning / reasoning, Research agents, Science lab, agent benchmark, LLM agent, arXiv, 2611.35868" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.35868.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="DeltaScience: Benchmarking AI Agents on Real Scientific Problems" />
+    <meta property="og:description" content="Daily Agent Benchmarks: AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.35868.html" />
+    <meta property="article:published_time" content="2026-11-26T10:25:56Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="DeltaScience: Benchmarking AI Agents on Real Scientific Problems" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+  "name": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+  "abstract": "AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for large models and AI agents in real scientific scenarios, dedicated to connecting frontier scientific discovery with real-world industrial R&D and testing AI scientific capability on problems that truly matter, turning capability gains into retestable scientific increments ($δ$). DeltaScience uses a three-layer decoupled governance architecture: the non-profit DeltaScience Benchmark sets acceptance standards and versioned releases; Playground runs open task submissions, authoring competitions, and incentives; and Bohrium provides isolated sandboxes and compute infrastructure. DeltaScience v1.0 comprises 65 private tasks across 7 discipline groups, 35 subfields, and 4 task types (44.6% cross-group). Eleven versioned Model + Harness configurations run five isolated trials per task (3,575 runs), yielding six findings: (1) GPT-6.2 Astra + Codex leads at 61.3 (95% CI [51.3, 70.6]), ahead of GPT-6.2 Sol + Codex (56.0), Qwen4-Max + Qoder (44.0), Kimi K3.1 Pro + Kimi Code (40.5), and HY4 + DSH (38.3), with 45/55 pairs separated; (2) reliability lags ceiling--even #1 drops from pass@5 = 60.0% to pass^5 = 49.2%, and 61.1% of cells never pass; (3) task difficulty explains 52.3% of variance, while swapping the harness on HY4 (+11.0, [+6.7, +15.4]) outweighs swapping models; (4) inter-agent correlation averages 0.60, while Best-of-11 Oracle (69.6, +8.4) shows complementarity alongside 6 unsolved tasks; (5) runtime correlates negatively with accuracy ($ρ= -0.56$); and (6) Qwen4-Max + Qoder (41.8) leads GPT-6.2 (34.5--36.4) on Tool-Use & Planning.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mingjun Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinyu Shen"
+    },
+    {
+      "@type": "Person",
+      "name": "Shigang Ou"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenyu Xie"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuang Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Wen Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhirui Lai"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyang Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jing Su"
+    },
+    {
+      "@type": "Person",
+      "name": "Jia Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruoshui Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Changxi Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Weiqi Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Shifan Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Hang Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifeng Guan"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinjie Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Qi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Kai Cao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ye Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yongkang Zhai"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiaxing Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jintan Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenbo Shen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuan Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianhan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Qingguo Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruoxue Liao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinyu Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Linfeng Zhang"
+    }
+  ],
+  "datePublished": "2026-11-26T10:25:56Z",
+  "dateModified": "2026-11-26T10:25:56Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.35868.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.35868.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.35868v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.35868"
+  },
+  "keywords": [
+    "Science & research",
+    "Tool use",
+    "Planning / reasoning",
+    "Research agents",
+    "Science lab",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Science & research"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.35868v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.35868"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>DeltaScience: Benchmarking AI Agents on Real Scientific Problems</h1>
+        <div class="meta">
+          Mingjun Xu, Xinyu Shen, Shigang Ou, Chenyu Xie, Shuang Wu, Wen Xu, Zhirui Lai, Xiaoyang Liu, Jing Su, Jia Guo, Yuxuan Ma, Ruoshui Xu, Changxi Chen, Weiqi Chen, Shifan Chen, Hang Lin, Yifeng Guan, Xinjie Zhou, Qi Liu, Kai Cao, Yi Wang, Ye Li, Yongkang Zhai, Jiaxing Zhang, Jintan Lu, Wenbo Shen, Yuan Huang, Tianhan Zhang, Qingguo Zhou, Ruoxue Liao, Xinyu Li, Linfeng Zhang
+          · 2611.35868
+          · <time datetime="2026-11-26">2026-11-26</time>
+          · Science &amp; research
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Planning / reasoning</span><span class="chip">Research agents</span><span class="chip">Science lab</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for large models and AI agents in real scientific scenarios, dedicated to connecting frontier scientific discovery with real-world industrial R&amp;D and testing AI scientific capability on problems that truly matter, turning capability gains into retestable scientific increments ($δ$). DeltaScience uses a three-layer decoupled governance architecture: the non-profit DeltaScience Benchmark sets acceptance standards and versioned releases; Playground runs open task submissions, authoring competitions, and incentives; and Bohrium provides isolated sandboxes and compute infrastructure. DeltaScience v1.0 comprises 65 private tasks across 7 discipline groups, 35 subfields, and 4 task types (44.6% cross-group). Eleven versioned Model + Harness configurations run five isolated trials per task (3,575 runs), yielding six findings: (1) GPT-6.2 Astra + Codex leads at 61.3 (95% CI [51.3, 70.6]), ahead of GPT-6.2 Sol + Codex (56.0), Qwen4-Max + Qoder (44.0), Kimi K3.1 Pro + Kimi Code (40.5), and HY4 + DSH (38.3), with 45/55 pairs separated; (2) reliability lags ceiling--even #1 drops from pass@5 = 60.0% to pass^5 = 49.2%, and 61.1% of cells never pass; (3) task difficulty explains 52.3% of variance, while swapping the harness on HY4 (+11.0, [+6.7, +15.4]) outweighs swapping models; (4) inter-agent correlation averages 0.60, while Best-of-11 Oracle (69.6, +8.4) shows complementarity alongside 6 unsolved tasks; (5) runtime correlates negatively with accuracy ($ρ= -0.56$); and (6) Qwen4-Max + Qoder (41.8) leads GPT-6.2 (34.5--36.4) on Tool-Use &amp; Planning.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.35868v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.35868v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.35868" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Science &amp; research benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.34852.html"><strong>DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.34646.html"><strong>REE: A Scientific Research Entrance Exam for AI Agents</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.30916.html"><strong>TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.29467.html"><strong>Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.28418.html"><strong>WingBench: Benchmarking How AI Agents Search for Better Designs</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.27635.html"><strong>Report2Alpha-Bench: Evaluating LLM Agents on End-to-End Quantitative Research</strong></a> <span>2026-11-20</span></li>
+          <li><a href="2611.25360.html"><strong>AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?</strong></a> <span>2026-11-20</span></li>
+          <li><a href="2611.17931.html"><strong>MineralExp: Benchmarking LLM Agents for Experimental Design in Real-World Mineral Exploration</strong></a> <span>2026-11-13</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
