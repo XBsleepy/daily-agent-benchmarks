@@ -1,15 +1,21 @@
 {
   "date": "2026-11-27",
-  "count": 9,
+  "count": 10,
   "report": {
     "date": "2026-11-27",
-    "count": 9,
+    "count": 10,
     "themes": [
       {
         "id": "tool-use",
         "count": 4,
         "en": "Tool use",
         "zh": "工具使用"
+      },
+      {
+        "id": "coding",
+        "count": 2,
+        "en": "Coding agents",
+        "zh": "代码智能体"
       },
       {
         "id": "embodied",
@@ -24,10 +30,10 @@
         "zh": "规划 / 推理"
       },
       {
-        "id": "coding",
+        "id": "safety",
         "count": 1,
-        "en": "Coding agents",
-        "zh": "代码智能体"
+        "en": "Safety",
+        "zh": "安全"
       },
       {
         "id": "research",
@@ -46,17 +52,11 @@
         "count": 1,
         "en": "Multi-agent",
         "zh": "多智能体"
-      },
-      {
-        "id": "memory",
-        "count": 1,
-        "en": "Memory",
-        "zh": "记忆"
       }
     ],
     "en": {
-      "headline": "9 new agent benchmarks",
-      "summary": "On November 27, 2026, arXiv listed 9 new agent benchmarks. Work clustered around Tool use (4), Embodied / robotics (2), Planning / reasoning (2), and Coding agents (1).",
+      "headline": "10 new agent benchmarks",
+      "summary": "On November 27, 2026, arXiv listed 10 new agent benchmarks. Work clustered around Tool use (4), Coding agents (2), Embodied / robotics (2), and Planning / reasoning (2).",
       "highlights": [
         {
           "id": "2611.37936",
@@ -76,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 9 篇 Agent Benchmark",
-      "summary": "2026年11月27日，arXiv 新增 9 篇 Agent Benchmark。当日主题集中在工具使用（4）、具身 / 机器人（2）、规划 / 推理（2）、代码智能体（1）。",
+      "headline": "新增 10 篇 Agent Benchmark",
+      "summary": "2026年11月27日，arXiv 新增 10 篇 Agent Benchmark。当日主题集中在工具使用（4）、代码智能体（2）、具身 / 机器人（2）、规划 / 推理（2）。",
       "highlights": [
         {
           "id": "2611.37936",
@@ -186,6 +186,38 @@
       "score": 16,
       "tags": [
         "coding"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2611.38125",
+      "title": "Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents",
+      "abstract": "Benchmarks for coding agents increasingly reward execution speed, but reported speedups may arise from invalid shortcuts or altered program behavior rather than genuine optimization. This problem is especially acute in GPU kernel optimization, where reduced numerical precision or CUDA Graph replay can produce apparent speedups without improving the requested kernel. We present a verifier for Triton kernel optimization, designed from observed frontier-agent behavior, failures in existing verifiers, and adversarial shortcuts. To evaluate it, we introduce KernelQuest: 100 Triton optimization tasks spanning four levels and 21 task families, each with a certified solution that defines an achievable performance target. Six frontier agents attempted each task three times, yielding 1,800 runs. Our verifier rejected 813 runs before their speedups were credited, including 228 that met their targets. In an independent audit, an expert identified 25\\% of audited submissions as invalid; three published verifiers and a stopwatch baseline accepted almost all of them, whereas ours accepted almost none. Our verifier accepted all 100 certified solutions. Under adversarial testing, 26 completed runs relied on an exploit, and none was rewarded. Together, these results provide evidence that our verifier is robust to current frontier-agent behaviors, while underscoring that verifier design must evolve as agents become increasingly capable of exploiting reward signals.",
+      "authors": [
+        "Pouya Shiri",
+        "Seyed Abbas Hosseini"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-11-27T17:00:31Z",
+      "updated": "2026-11-27T17:00:31Z",
+      "announced_date": "2026-11-27",
+      "first_seen": "2026-11-27",
+      "comment": "Accepted at \"Who Verifies Agents?\" Workshop, NeurIPS 2026",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.38125v1",
+        "pdf": "https://arxiv.org/pdf/2611.38125v1",
+        "html": "https://arxiv.org/html/2611.38125"
+      },
+      "score": 9,
+      "tags": [
+        "coding",
+        "safety"
       ],
       "field": "coding",
       "citations": 0
