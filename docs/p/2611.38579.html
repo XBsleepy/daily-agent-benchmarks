@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Retrieved pages can echo one claim in different words while ultimately depending on a single weak origin. We isolate the…" />
+    <meta name="keywords" content="Science &amp; research, Research agents, agent benchmark, LLM agent, arXiv, 2611.38579" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.38579.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Retrieved pages can echo one claim in different words while ultimately depending on a single weak origin. We isolate the…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.38579.html" />
+    <meta property="article:published_time" content="2026-12-01T05:00:00Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Retrieved pages can echo one claim in different words while ultimately depending on a single weak origin. We isolate the…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+  "name": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+  "abstract": "Retrieved pages can echo one claim in different words while ultimately depending on a single weak origin. We isolate the retrieved-answering step of LLM research agents and test whether it treats such echoes as corroboration, a failure we call source-dependence citation laundering. To measure it, we introduce LaunderBench: 100 weak-origin scenarios on fictional entities across 20 domains, and 96 matched controls with independent primary records. On twelve models: (a) When every page is written in the same neutral way and only the citation edges vary, GPT-5.5, o3, and Claude Opus alone treat one shared origin sharply differently from two independent ones, while Claude Haiku and Sonnet launder most of the shared-origin cases. (b) On the 100 weak-origin scenarios, laundering spans 29-96% across seven OpenAI, Google, and open-weight models, but 0-5% for GPT-5.5, o3, Opus, Haiku, and Sonnet. These five near-zero models accept 79-100% of the controls, so their restraint reflects discrimination, not blanket caution. As (a) shows, the near-zero rates of Haiku and Sonnet only track how the origin is written, not the edges. (c) Identifying provenance does not mean using it when answering: handing the heaviest launderer the citation graph still leaves 22 of 30 scenarios laundered, while handing it the provenance verdict leaves none. (d) We therefore propose an explicit handoff: an upstream model identifies the provenance once, and the answering model needs only a briefing and that verdict, not the pages. With a correct verdict carried as a JSON field or a templated sentence, the four OpenAI launderers launder none of 400 weak-origin claims and accept all 384 controls. We release the scenarios, generators, diagnostics, and handoff protocol.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jiajun Jiao, Bowen Liao, Mingqian Sun"
+    }
+  ],
+  "datePublished": "2026-12-01T05:00:00Z",
+  "dateModified": "2026-12-01T05:00:00Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.38579.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.38579.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.38579"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.38579"
+  },
+  "keywords": [
+    "Science & research",
+    "Research agents",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Science & research"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.38579"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.38579"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents</h1>
+        <div class="meta">
+          Jiajun Jiao, Bowen Liao, Mingqian Sun
+          · 2611.38579
+          · <time datetime="2026-12-01">2026-12-01</time>
+          · Science &amp; research
+        </div>
+        <div class="themes"><span class="chip">Research agents</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Retrieved pages can echo one claim in different words while ultimately depending on a single weak origin. We isolate the retrieved-answering step of LLM research agents and test whether it treats such echoes as corroboration, a failure we call source-dependence citation laundering. To measure it, we introduce LaunderBench: 100 weak-origin scenarios on fictional entities across 20 domains, and 96 matched controls with independent primary records. On twelve models: (a) When every page is written in the same neutral way and only the citation edges vary, GPT-5.5, o3, and Claude Opus alone treat one shared origin sharply differently from two independent ones, while Claude Haiku and Sonnet launder most of the shared-origin cases. (b) On the 100 weak-origin scenarios, laundering spans 29-96% across seven OpenAI, Google, and open-weight models, but 0-5% for GPT-5.5, o3, Opus, Haiku, and Sonnet. These five near-zero models accept 79-100% of the controls, so their restraint reflects discrimination, not blanket caution. As (a) shows, the near-zero rates of Haiku and Sonnet only track how the origin is written, not the edges. (c) Identifying provenance does not mean using it when answering: handing the heaviest launderer the citation graph still leaves 22 of 30 scenarios laundered, while handing it the provenance verdict leaves none. (d) We therefore propose an explicit handoff: an upstream model identifies the provenance once, and the answering model needs only a briefing and that verdict, not the pages. With a correct verdict carried as a JSON field or a templated sentence, the four OpenAI launderers launder none of 400 weak-origin claims and accept all 384 controls. We release the scenarios, generators, diagnostics, and handoff protocol.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.38579" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.38579" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.38579" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Science &amp; research benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.35868.html"><strong>DeltaScience: Benchmarking AI Agents on Real Scientific Problems</strong></a> <span>2026-11-26</span></li>
+          <li><a href="2611.34852.html"><strong>DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.34646.html"><strong>REE: A Scientific Research Entrance Exam for AI Agents</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.30916.html"><strong>TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.29467.html"><strong>Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.28418.html"><strong>WingBench: Benchmarking How AI Agents Search for Better Designs</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.27635.html"><strong>Report2Alpha-Bench: Evaluating LLM Agents on End-to-End Quantitative Research</strong></a> <span>2026-11-20</span></li>
+          <li><a href="2611.25360.html"><strong>AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?</strong></a> <span>2026-11-20</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
