@@ -1,21 +1,27 @@
 {
   "date": "2026-11-29",
-  "count": 4,
+  "count": 8,
   "report": {
     "date": "2026-11-29",
-    "count": 4,
+    "count": 8,
     "themes": [
       {
         "id": "coding",
-        "count": 3,
+        "count": 4,
         "en": "Coding agents",
         "zh": "代码智能体"
       },
       {
         "id": "planning",
-        "count": 2,
+        "count": 3,
         "en": "Planning / reasoning",
         "zh": "规划 / 推理"
+      },
+      {
+        "id": "multimodal",
+        "count": 1,
+        "en": "Multimodal",
+        "zh": "多模态"
       },
       {
         "id": "multi-agent",
@@ -31,8 +37,8 @@
       }
     ],
     "en": {
-      "headline": "4 new agent benchmarks",
-      "summary": "On November 29, 2026, arXiv listed 4 new agent benchmarks. Work clustered around Coding agents (3), Planning / reasoning (2), Multi-agent (1), and Computer use (1).",
+      "headline": "8 new agent benchmarks",
+      "summary": "On November 29, 2026, arXiv listed 8 new agent benchmarks. Work clustered around Coding agents (4), Planning / reasoning (3), Multimodal (1), and Multi-agent (1).",
       "highlights": [
         {
           "id": "2611.39717",
@@ -40,20 +46,20 @@
           "blurb": "While LLM-based coding agents have advanced to repository-scale engineering, existing benchmarks predominantly focus on software maintenance, overlooking the foundational capability of system construction."
         },
         {
-          "id": "2611.39246",
-          "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
-          "blurb": "Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted."
+          "id": "2611.39889",
+          "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+          "blurb": "LLM driving agents manage a user's driving day: when to leave, how to route, where to park or charge, and how to adapt."
         },
         {
-          "id": "2611.39516",
-          "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-          "blurb": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests."
+          "id": "2611.40007",
+          "title": "PhysDesignBench: Can AI Agents Perform Real-World Physics Engineering Design?",
+          "blurb": "AI agents can increasingly write code, use engineering software, and complete complex workflows."
         }
       ]
     },
     "zh": {
-      "headline": "新增 4 篇 Agent Benchmark",
-      "summary": "2026年11月29日，arXiv 新增 4 篇 Agent Benchmark。当日主题集中在代码智能体（3）、规划 / 推理（2）、多智能体（1）、计算机使用（1）。",
+      "headline": "新增 8 篇 Agent Benchmark",
+      "summary": "2026年11月29日，arXiv 新增 8 篇 Agent Benchmark。当日主题集中在代码智能体（4）、规划 / 推理（3）、多模态（1）、多智能体（1）。",
       "highlights": [
         {
           "id": "2611.39717",
@@ -61,19 +67,151 @@
           "blurb": "While LLM-based coding agents have advanced to repository-scale engineering, existing benchmarks predominantly focus on software maintenance, overlooking the foundational capability of system construction."
         },
         {
-          "id": "2611.39246",
-          "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
-          "blurb": "Evaluating computer-use agents in realistic environments is challenging, particularly in healthcare, where access to proprietary applications is often restricted."
+          "id": "2611.39889",
+          "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+          "blurb": "LLM driving agents manage a user's driving day: when to leave, how to route, where to park or charge, and how to adapt."
         },
         {
-          "id": "2611.39516",
-          "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-          "blurb": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests."
+          "id": "2611.40007",
+          "title": "PhysDesignBench: Can AI Agents Perform Real-World Physics Engineering Design?",
+          "blurb": "AI agents can increasingly write code, use engineering software, and complete complex workflows."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2611.40007",
+      "title": "PhysDesignBench: Can AI Agents Perform Real-World Physics Engineering Design?",
+      "abstract": "AI agents can increasingly write code, use engineering software, and complete complex workflows. But can they turn an engineering specification into a working physical design? Unlike conventional coding tasks, physics-based engineering design requires agents to navigate physical constraints, interpret simulation feedback, and iteratively improve solutions whose performance cannot be determined from code alone. We introduce PhysDesignBench, a benchmark of 26 end-to-end physics-based engineering tasks, comprising 16 open-ended Design tasks and 10 Reimplementation tasks based on published devices. Agents work with engineering software under limited time and simulation budgets, with their designs independently evaluated for physical validity and performance. Across 11 model-agent configurations, the highest overall normalized score is 0.474, while the highest engineering pass rate is only 19.2% (5 of 26 tasks). On open-ended Design tasks, the number of valid final submissions ranges from 2 to all 16 across configurations. Even when agents produce valid reimplementations, they rarely match published performance. We release the benchmark, evaluation harness, and accompanying resources at https://physdesignbench.com/, with plans to expand the task collection to support continued evaluation of autonomous engineering agents.",
+      "authors": [
+        "Ali Momeni",
+        "Babak Rahmani",
+        "Jiahui Wang",
+        "Amir Jafargholi",
+        "David Norris",
+        "Matthias Bethge",
+        "Nader Engheta",
+        "Romain Fleury"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-29T19:36:44Z",
+      "updated": "2026-11-29T19:36:44Z",
+      "announced_date": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "comment": "83 pages, including appendices. Ali Momeni and Babak Rahmani contributed equally",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.40007v1",
+        "pdf": "https://arxiv.org/pdf/2611.40007v1",
+        "html": "https://arxiv.org/html/2611.40007"
+      },
+      "score": 15,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2611.39988",
+      "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+      "abstract": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 100 tasks across five production categories, with 20 in each. Each task requires an editable source project and the video it renders, and FrontierVideo grounds its evaluation in the objects that the task specifies. The Reconstruction track covers Visual Recreation, Footage Editing, Motion Fusion and 3D Camerawork. FrontierVideo executes each submitted project and uses a public object contract to verify object-level properties against a reference. The Creationtrack comprises Script Realization tasks, in which a vision-language model (VLM) judge answers screenplay-derived questions about the objects in each shot while design choices remain open. A five-stage pipeline authors each task, fixes its scoring plan before any agent is evaluated and validates it with controls. We evaluate seven agent systems powered by frontier models, each given six hours per task. The strongest system reaches 60.9/100 overall, and none exceeds 26.4 on Motion Fusion. Object-level scores show where systems lose credit, from missing targets in Footage Editing and Motion Fusion to camera framing in 3D Camerawork, and the two tracks rank systems differently.",
+      "authors": [
+        "FrontierVideo Bench Team"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-29T19:07:56Z",
+      "updated": "2026-11-29T19:07:56Z",
+      "announced_date": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39988v1",
+        "pdf": "https://arxiv.org/pdf/2611.39988v1",
+        "html": "https://arxiv.org/html/2611.39988"
+      },
+      "score": 13,
+      "tags": [
+        "coding",
+        "multimodal"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2611.39927",
+      "title": "Net-Reason: Benchmarking Accuracy and Token Cost on Table Reasoning for Network-Operations Agents",
+      "abstract": "Network-operations agents need to interpret technical evidence before recommending or executing changes. Reasoning over tables in standards, technical guides, and configuration references is one component of this capability, yet its accuracy and inference-time efficiency require targeted evaluation. We introduce Net-Reason, a table question-answering benchmark containing 503 human-verified questions grounded in 36 network technical documents of six source types. The benchmark covers four question categories: data extraction, aggregation, logic, and multi-row/multi-column reasoning. We evaluate five open-weight models (1.5-32B) under seven inference configurations (including base, instruct and reasoning). Reasoning variants improve mean G-Eval correctness scores over base counterparts by approximately 13-42 percentage points, while generating 2-15 times as many output tokens. Aggregation and multi-row/multi-column questions generally yield lower scores and require more tokens than data extraction and logic questions. Agentic pipelines based on ReAct and Plan-Execute-Verify exhibit similar trade-offs, although their effectiveness is model-dependent. At least one of the two pipelines improves mean correctness scores for four of the six evaluated models, with gains of up to nine percentage points, while generating 1.5-40 times as many output tokens. We further evaluate existing early-stopping methods and find that their answer-quality and token-saving trade-offs vary by question category. Net-Reason provides a controlled testbed for evaluating the trade-offs between correctness and token efficiency across model-level and pipeline-level reasoning approaches relevant to network operations.",
+      "authors": [
+        "Yannis Belkhiter",
+        "Seshu Tirupathi",
+        "Giulio Zizzo",
+        "John D. Kelleher",
+        "Merim Dzaferagic"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-29T17:58:20Z",
+      "updated": "2026-11-29T17:58:20Z",
+      "announced_date": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39927v1",
+        "pdf": "https://arxiv.org/pdf/2611.39927v1",
+        "html": "https://arxiv.org/html/2611.39927"
+      },
+      "score": 13,
+      "tags": [
+        "planning"
+      ],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2611.39889",
+      "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+      "abstract": "LLM driving agents manage a user's driving day: when to leave, how to route, where to park or charge, and how to adapt. Existing benchmarks judge them like navigators, checking static plans or trip-by-trip completion. Yet users care how the whole day goes as the city changes. We introduce DynaDrive-Bench on LivingCity, a data-calibrated, minute-level simulator over real urban road networks. Traffic, crashes, parking and charger queues, energy, and user requests evolve independently and respond to the agent under driver-level partial observability. Each stressed bilingual day is scored directly from execution, with no LLM judge. Completion is only the floor; the score prices time, lateness, and money against a same-day full-information reference. Evaluating eight LLM agents shows that static plans break down in execution, while high completion masks poor user experience. Agents finish errands but waste user time, reroute unproductively, and most often fail on tomorrow's energy. Guided by these findings, we propose SimAct, a simulate-before-acting baseline that consistently improves performance. Together, LivingCity, DynaDrive-Bench, and SimAct offer a reproducible testbed and direction for user-centered driving agents in changing cities.",
+      "authors": [
+        "Jingjie Hu",
+        "Lei Li",
+        "Jiayi Su",
+        "Runmin Cong",
+        "Cong Zhang",
+        "Wencheng Han"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-11-29T17:10:58Z",
+      "updated": "2026-11-29T17:10:58Z",
+      "announced_date": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "comment": "20 pages, 10 figures, 11 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2611.39889v1",
+        "pdf": "https://arxiv.org/pdf/2611.39889v1",
+        "html": "https://arxiv.org/html/2611.39889"
+      },
+      "score": 15,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
     {
       "id": "2611.39717",
       "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",

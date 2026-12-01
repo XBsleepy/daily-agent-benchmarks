@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training…" />
+    <meta name="keywords" content="RSI / AI4AI, Tool use, Embodied / robotics, agent benchmark, LLM agent, arXiv, 2611.40798" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40798.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40798.html" />
+    <meta property="article:published_time" content="2026-11-30T09:46:01Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+  "name": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+  "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lian Fu"
+    },
+    {
+      "@type": "Person",
+      "name": "Fengbi Lan"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruihan Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Kaipeng Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhixiang Wang"
+    }
+  ],
+  "datePublished": "2026-11-30T09:46:01Z",
+  "dateModified": "2026-11-30T09:46:01Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40798.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40798.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.40798v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.40798"
+  },
+  "keywords": [
+    "RSI / AI4AI",
+    "Tool use",
+    "Embodied / robotics",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "RSI / AI4AI"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.40798v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.40798"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly</h1>
+        <div class="meta">
+          Lian Fu, Fengbi Lan, Ruihan Yu, Kaipeng Zhang, Zhixiang Wang
+          · 2611.40798
+          · <time datetime="2026-11-30">2026-11-30</time>
+          · RSI / AI4AI
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Embodied / robotics</span><span class="chip">RSI / AI4AI</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent&#x27;s Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40798v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.40798v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.40798" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More RSI / AI4AI benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.38648.html"><strong>EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents</strong></a> <span>2026-11-28</span></li>
+          <li><a href="2611.26910.html"><strong>AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress</strong></a> <span>2026-11-19</span></li>
+          <li><a href="2611.24395.html"><strong>RSIBench-Infra: Can Agents Optimize Their Own Training and Inference Infrastructure at Production Scale?</strong></a> <span>2026-11-19</span></li>
+          <li><a href="2611.14949.html"><strong>RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving</strong></a> <span>2026-11-11</span></li>
+          <li><a href="2611.13713.html"><strong>Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents</strong></a> <span>2026-11-10</span></li>
+          <li><a href="2611.08946.html"><strong>Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents</strong></a> <span>2026-11-06</span></li>
+          <li><a href="2611.02797.html"><strong>SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents</strong></a> <span>2026-11-02</span></li>
+          <li><a href="2610.40901.html"><strong>TSFLab: A Self-Improving Agent-Agnostic Workbench for Time Series Forecasting Research</strong></a> <span>2026-10-29</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

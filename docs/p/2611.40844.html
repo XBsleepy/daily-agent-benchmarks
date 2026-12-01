@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and…" />
+    <meta name="keywords" content="Multimodal, Safety, Memory, Planning / reasoning, agent benchmark, LLM agent, arXiv, 2611.40844" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40844.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40844.html" />
+    <meta property="article:published_time" content="2026-11-30T10:11:31Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+  "name": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+  "abstract": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified tasks such as recommendation and fact retrieval. We introduce JARVIS-Bench, a new benchmark for evaluating personal intelligence agents, curated from real users' daily traces and augmented with synthetic trajectory expansions grounded in implicit-preference insights from surveys and structured personas. Specifically, JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas, and a 100-question implicit-preference survey spanning eight domains. JARVIS-Bench supports four downstream task surfaces: Implicit Preference Reasoning, Proactive Help Prediction, Emotion-Aware Modeling, and Cross-Domain Transfer, all consumed through a single uniform event iterator and evaluation pipeline with long-horizon user memory. We benchmark 54 LLMs from 11 model families (e.g., GPT, Claude, Gemini, Qwen, Grok) across a five-condition input ladder, ranging from no memory to lifelong memory. Results show that memory and model scaling improve personalization, yet current frontier models remain far from robust personal intelligence within the population covered by our dataset.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Weizhi Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Wei-Chieh Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yueqing Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Liwei Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengxiang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Liangwei Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zechen Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuchen Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Haozhen Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yu Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuanchen Bei"
+    },
+    {
+      "@type": "Person",
+      "name": "Yue Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Siqi Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Henry Peng Zou"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiahong Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinni Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Paul Martin"
+    },
+    {
+      "@type": "Person",
+      "name": "Joseph Marvin Imperial"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuyang Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiongxiao Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Baixiang Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shanglin Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lucas Resck"
+    },
+    {
+      "@type": "Person",
+      "name": "Yibo Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuqing Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Langzhou He"
+    },
+    {
+      "@type": "Person",
+      "name": "Chengze Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxin Tian"
+    },
+    {
+      "@type": "Person",
+      "name": "Kening Zheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Enze Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Boi Huynh"
+    },
+    {
+      "@type": "Person",
+      "name": "Zheng Hui"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tao Feng"
+    },
+    {
+      "@type": "Person",
+      "name": "Jie Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shanghao Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Haoran Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Wooseong Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Hanrong Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Huanhuan Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Daye Yoon"
+    },
+    {
+      "@type": "Person",
+      "name": "Yaozu Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shikan Lian"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoqian Ruan"
+    },
+    {
+      "@type": "Person",
+      "name": "Fangxin Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Hyeonjeong Park"
+    },
+    {
+      "@type": "Person",
+      "name": "Hins Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenzhe Fan"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifan Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jintao Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yijun Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haixin Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yating Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Cheng Qian"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifan Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Dongyuan Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Song Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Aylin Caliskan"
+    },
+    {
+      "@type": "Person",
+      "name": "Jindong Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiao Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Yankai Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Kai Shu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xue Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuexing Hao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaomin Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Philip S. Yu"
+    }
+  ],
+  "datePublished": "2026-11-30T10:11:31Z",
+  "dateModified": "2026-11-30T10:11:31Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40844.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40844.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.40844v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.40844"
+  },
+  "keywords": [
+    "Multimodal",
+    "Safety",
+    "Memory",
+    "Planning / reasoning",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Multimodal"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.40844v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.40844"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</h1>
+        <div class="meta">
+          Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, Boi Huynh, Zheng Hui, Rui Yang, Tao Feng, Jie Yang, Shanghao Li, Haoran Wang, Wooseong Yang, Hanrong Zhang, Huanhuan Ma, Daye Yoon, Yaozu Wu, Shikan Lian, Xiaoqian Ruan, Fangxin Wang, Hyeonjeong Park, Hins Hu, Wenzhe Fan, Chen Wang, Yifan Wang, Jintao Huang, Yijun Wang, Haixin Wang, Yating Wu, Cheng Qian, Yifan Gu, Dongyuan Li, Song Wang, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Yuexing Hao, Xiaomin Li, Philip S. Yu
+          · 2611.40844
+          · <time datetime="2026-11-30">2026-11-30</time>
+          · Multimodal
+        </div>
+        <div class="themes"><span class="chip">Safety</span><span class="chip">Memory</span><span class="chip">Planning / reasoning</span><span class="chip">Multimodal</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified tasks such as recommendation and fact retrieval. We introduce JARVIS-Bench, a new benchmark for evaluating personal intelligence agents, curated from real users&#x27; daily traces and augmented with synthetic trajectory expansions grounded in implicit-preference insights from surveys and structured personas. Specifically, JARVIS-Bench is built from participants who contributed 28 to 44 days of multimodal self-tracking logs, structured personas, and a 100-question implicit-preference survey spanning eight domains. JARVIS-Bench supports four downstream task surfaces: Implicit Preference Reasoning, Proactive Help Prediction, Emotion-Aware Modeling, and Cross-Domain Transfer, all consumed through a single uniform event iterator and evaluation pipeline with long-horizon user memory. We benchmark 54 LLMs from 11 model families (e.g., GPT, Claude, Gemini, Qwen, Grok) across a five-condition input ladder, ranging from no memory to lifelong memory. Results show that memory and model scaling improve personalization, yet current frontier models remain far from robust personal intelligence within the population covered by our dataset.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40844v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.40844v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.40844" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Multimodal benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.38462.html"><strong>GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations</strong></a> <span>2026-11-28</span></li>
+          <li><a href="2611.36217.html"><strong>AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations</strong></a> <span>2026-11-26</span></li>
+          <li><a href="2611.34690.html"><strong>PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.34603.html"><strong>VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.32884.html"><strong>Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe</strong></a> <span>2026-11-25</span></li>
+          <li><a href="2611.30043.html"><strong>Domain advantage in two-dimensional quantum-device design with multi-modal agentic harness</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.29150.html"><strong>Can an Agent Trust Its Own Zoom? Cross-Magnification Provenance Verification for Whole-Slide Images</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.28902.html"><strong>StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation</strong></a> <span>2026-11-24</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

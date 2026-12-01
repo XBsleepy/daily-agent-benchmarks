@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Can a coding agent reconstruct an outdoor scene in code from calibrated views? We study multi-view procedural 3D modeling, in which…" />
+    <meta name="keywords" content="Coding / SWE, Coding agents, agent benchmark, LLM agent, arXiv, 2611.40692" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40692.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Can a coding agent reconstruct an outdoor scene in code from calibrated views? We study multi-view procedural 3D modeling, in which…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40692.html" />
+    <meta property="article:published_time" content="2026-11-30T08:39:45Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Can a coding agent reconstruct an outdoor scene in code from calibrated views? We study multi-view procedural 3D modeling, in which…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes",
+  "name": "SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes",
+  "abstract": "Can a coding agent reconstruct an outdoor scene in code from calibrated views? We study multi-view procedural 3D modeling, in which an agent writes Blender code to build class-labeled entities in the metric frame of posed cameras. Existing evaluations fall short in this setting: scoring 2D rendered views can hide flawed 3D geometry, while aligning predicted meshes to ground truth leaves pose and scale untested. We introduce SceneWright, a benchmark of 50 script-built outdoor scenes paired with exact Blender ground truth. Each scene is posed as both a sparse-view image task and a dense survey-video task, for 100 tasks in total. Submitted scenes are scored directly against ground truth across four dimensions: layout, semantic composition, and geometric and visual fidelity. We test 11 models, each under its vendor CLI and under OpenCode, for 22 configurations. Our results show that the underlying model largely dictates the performance tier, while the effect of the agent harness varies from model to model, and higher token spend does not translate to better reconstructions. Agents differ far more in metric structure than in surface appearance, and under the current interface they gain little from a dense survey video over sparse views, using under 1% of its frames. Finally, turning the inspection, iterative refinement, and photogrammetric practices of top-performing agents into harness skills lifts two weaker models without weight updates, pointing to the harness as a lever worth exploring.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yuning Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haotian Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yangmiao Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tiexin Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuanbin Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaosong Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Binxuan Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Linxi Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Weikai Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinke Li"
+    }
+  ],
+  "datePublished": "2026-11-30T08:39:45Z",
+  "dateModified": "2026-11-30T08:39:45Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40692.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.40692.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.40692v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2611.40692"
+  },
+  "keywords": [
+    "Coding / SWE",
+    "Coding agents",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Coding / SWE"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2611.40692v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2611.40692"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes</h1>
+        <div class="meta">
+          Yuning Zhang, Haotian Chen, Yangmiao Zhang, Tiexin Li, Yuanbin Zhu, Xiaosong Gao, Binxuan Hu, Linxi Yu, Weikai Huang, Xinke Li
+          · 2611.40692
+          · <time datetime="2026-11-30">2026-11-30</time>
+          · Coding / SWE
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Can a coding agent reconstruct an outdoor scene in code from calibrated views? We study multi-view procedural 3D modeling, in which an agent writes Blender code to build class-labeled entities in the metric frame of posed cameras. Existing evaluations fall short in this setting: scoring 2D rendered views can hide flawed 3D geometry, while aligning predicted meshes to ground truth leaves pose and scale untested. We introduce SceneWright, a benchmark of 50 script-built outdoor scenes paired with exact Blender ground truth. Each scene is posed as both a sparse-view image task and a dense survey-video task, for 100 tasks in total. Submitted scenes are scored directly against ground truth across four dimensions: layout, semantic composition, and geometric and visual fidelity. We test 11 models, each under its vendor CLI and under OpenCode, for 22 configurations. Our results show that the underlying model largely dictates the performance tier, while the effect of the agent harness varies from model to model, and higher token spend does not translate to better reconstructions. Agents differ far more in metric structure than in surface appearance, and under the current interface they gain little from a dense survey video over sparse views, using under 1% of its frames. Finally, turning the inspection, iterative refinement, and photogrammetric practices of top-performing agents into harness skills lifts two weaker models without weight updates, pointing to the harness as a lever worth exploring.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2611.40692v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2611.40692v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2611.40692" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Coding / SWE benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2611.41298.html"><strong>AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing</strong></a> <span>2026-11-30</span></li>
+          <li><a href="2611.39988.html"><strong>FrontierVideo: Benchmarking Coding Agents for Professional Video Production</strong></a> <span>2026-11-29</span></li>
+          <li><a href="2611.39717.html"><strong>CSBench: Evaluating Project-Level System Construction in Computer Science</strong></a> <span>2026-11-29</span></li>
+          <li><a href="2611.39516.html"><strong>GameSWE: Evaluating Coding Agents in Live Game Runtimes</strong></a> <span>2026-11-29</span></li>
+          <li><a href="2611.38759.html"><strong>SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces</strong></a> <span>2026-11-28</span></li>
+          <li><a href="2611.38660.html"><strong>VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions</strong></a> <span>2026-11-28</span></li>
+          <li><a href="2611.38125.html"><strong>Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.37936.html"><strong>Bench the Weights: Can AI Agents Debug Neural Networks?</strong></a> <span>2026-11-27</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
