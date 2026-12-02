@@ -5,7 +5,7 @@
   <link href="https://xbsleepy.github.io/daily-agent-benchmarks/" />
   <link rel="self" href="https://xbsleepy.github.io/daily-agent-benchmarks/feed.xml" />
   <id>https://xbsleepy.github.io/daily-agent-benchmarks/</id>
-  <updated>2026-12-02T12:21:26Z</updated>
+  <updated>2026-12-02T22:00:16Z</updated>
   <entry>
     <title>The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.02409.html" />
@@ -203,6 +203,17 @@
     <author><name>Zhenghan Chen, Zekai Shao, Leting Cheng, Xin Lin, Siming Chen</name></author>
     <category term="Coding / SWE" />
     <summary>Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines. Advances in multimodal agents have made such editing increasingly practical, requiring the integration of multimodal understanding, instruction following, temporal reasoning, and programmatic reconstruction. Yet existing code-based video benchmarks primarily focus on video generation or visual-only reconstruction in specific domains, leaving these combined capabilities insufficiently evaluated in audio-video editing. We introduce AVCodeEdit, a benchmark comprising 1,026 editing tasks with 3,024 editing goals, accompanied by 35,048 fine-grained checklist items. The benchmark spans 11 video categories and 28 subtypes and defines a comprehensive taxonomy of 38 editing operations across joint audio-video, video-only, non-speech audio, and speech editing, covering both local and global modifications across varying video lengths and complexity levels. Our dual-level evaluation combines objective and subjective metrics. Objective evaluation measures video and audio quality, cross-modal correspondence and synchronization, and output validity. Subjective evaluation uses checklists to evaluate edit correctness and the reconstruction fidelity of content outside the requested modifications, alongside five dimensions of audiovisual quality. Evaluations of 13 proprietary and open-weight model configurations reveal persistent challenges in edit correctness, reconstruction fidelity, and overall audiovisual quality, particularly for audio and cross-modal requirements. Code and dataset are released at https://avcodeedit.github.io.</summary>
+  </entry>
+  <entry>
+    <title>Benchmarking LLM Trading Agents on Multimodal Financial Data</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.01126.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.01126v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.01126.html</id>
+    <published>2026-12-01T06:55:17Z</published>
+    <updated>2026-12-01T06:55:17Z</updated>
+    <author><name>Jianing Hou</name></author><author><name>Yuting Song</name></author><author><name>Kun Gao</name></author>
+    <category term="Multimodal" />
+    <summary>We replay month-end trades for seven U.S. stocks from 2021 to 2025. Does the same type of report help a single analyst and a team? We compare adding a report to an analyst&#x27;s price and volume history with retaining the specialist&#x27;s inputs in a team that reads several reports. Across eight models and ten report types, the two protocols agree on the direction of the change in annualized portfolio return for 37 of 80 pairs (46.25\%). Independently pairing the signs at their observed frequencies would give 45.31\% agreement. For Claude, adding an earnings transcript report changes 106 of 413 actions. Of these switches, 42 improve the five-day return on the position. In a separate comparison with identical reports, the team earns a higher annualized return than the single agent for all ten models. On the same holding schedule, 20-day momentum outperforms all 11 trading configurations before costs. Three validators recover the team&#x27;s hidden action by majority vote in 69.78\% of decisions.</summary>
   </entry>
   <entry>
     <title>MExAS: Measuring Exhaustive Agentic Search</title>
@@ -544,16 +555,5 @@
     <author><name>Haoyu Yao, Chenguo Lin, Yike Xiang, Ruize Du, Fengyuan Ran, Qingmiao Hu, Xuesong Duan, Yadong Mu</name></author>
     <category term="Coding / SWE" />
     <summary>Programmatic dynamic visual artifacts, such as animations, simulations, and interactive visualizations, are specified by executable programs, which makes them parametric, controllable, and reproducible. In practice, coding agents are often tasked with editing these artifacts given only a rendered video and an underspecified natural language instruction that states the primary modification while leaving its structural, quantitative, and temporal consequences implicit. We formulate this task as video-conditioned programmatic editing from undescribed instructions: without access to the original source code, an agent must reconstruct the underlying scene, execute the explicit edit, propagate its implicit consequences over time, and preserve all unaffected content and dynamics. To evaluate this capability, we introduce VEDIT-Bench, which comprises 678 editing tasks across 226 source scenes spanning seven domains and three program families. These tasks are organized into three escalating difficulty tiers, namely L1 for local edits, L2 for linked updates, and L3 for rule or structural changes, and are paired with time-anchored Direct, Derived, and Invariant metrics. Evaluating eight frontier coding agents reveals that while local edits barely differentiate models, performance degrades sharply on L3 tasks, accompanied by a substantial rank reshuffle and a pronounced drop in dependent updates. These results indicate that current coding agents can execute the stated change and preserve the rest of the video, but struggle to infer the latent intent of an instruction and carry its consequences into the program. The project page is https://haoyuyao.github.io/VEDIT-Bench.</summary>
-  </entry>
-  <entry>
-    <title>EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.38648.html" />
-    <link rel="related" href="https://arxiv.org/abs/2611.38648" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2611.38648.html</id>
-    <published>2026-12-01T05:00:00Z</published>
-    <updated>2026-12-01T05:00:00Z</updated>
-    <author><name>Bolong Feng, Tianyu He, Pengfei Zhou, Zeyu Liang, Wenbo Yuan, Yihan Ma, Guanfei Duan, Kaixing Li, Ruizhi Qiu, Dakai Wang, Yuanfan Yang, Wei Wang, Wangbo Zhao</name></author>
-    <category term="RSI / AI4AI" />
-    <summary>Recent advances in LLM-based agents have enabled code-driven 3D modeling. Existing benchmarks evaluate diverse modeling tasks using geometric, structural, and visual metrics. However, they primarily focus on individual task outcomes, leaving skill acquisition from feedback, cross-task transfer, and multi-skill composition largely unexplored. We introduce \textbf{EvoSkill3D}, a unified benchmark and recursive self-improvement framework for studying skill evolution in 3D coding agents. EvoSkill3D-Bench comprises 1,000 reconstruction tasks organized around five foundational modeling skills, including challenging multi-skill scenarios. By integrating skill-oriented task organization with ground-truth-based evaluation, it provides fine-grained geometric feedback to diagnose modeling deficiencies and guide skill refinement. Building on this design, we develop EvoSkill3D-RSI, an Actor--Evaluator--Evolver framework that enables agents to learn from experience and accumulate reusable skills across tasks. These skills are maintained in a hierarchical Library--Tree--Graph structure to support skill organization, reuse, and cross-skill interaction. To assess these capabilities, EvoSkill3D-Bench further establishes evaluation protocols for skill acquisition, cross-task transfer, and multi-skill composition. Together, EvoSkill3D provides a unified testbed for evaluating and advancing self-improving 3D coding agents.</summary>
   </entry>
 </feed>

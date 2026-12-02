@@ -6,20 +6,20 @@
     "count": 36,
     "themes": [
       {
+        "id": "multimodal",
+        "count": 12,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
         "id": "tool-use",
         "count": 12,
         "en": "Tool use",
         "zh": "工具使用"
       },
       {
-        "id": "multimodal",
-        "count": 11,
-        "en": "Multimodal",
-        "zh": "多模态"
-      },
-      {
         "id": "coding",
-        "count": 10,
+        "count": 9,
         "en": "Coding agents",
         "zh": "代码智能体"
       },
@@ -56,7 +56,7 @@
     ],
     "en": {
       "headline": "36 new agent benchmarks",
-      "summary": "On December 1, 2026, arXiv listed 36 new agent benchmarks. Work clustered around Tool use (12), Multimodal (11), Coding agents (10), and Planning / reasoning (6).",
+      "summary": "On December 1, 2026, arXiv listed 36 new agent benchmarks. Work clustered around Multimodal (12), Tool use (12), Coding agents (9), and Planning / reasoning (6).",
       "highlights": [
         {
           "id": "2611.40424",
@@ -77,7 +77,7 @@
     },
     "zh": {
       "headline": "新增 36 篇 Agent Benchmark",
-      "summary": "2026年12月1日，arXiv 新增 36 篇 Agent Benchmark。当日主题集中在工具使用（12）、多模态（11）、代码智能体（10）、规划 / 推理（6）。",
+      "summary": "2026年12月1日，arXiv 新增 36 篇 Agent Benchmark。当日主题集中在多模态（12）、工具使用（12）、代码智能体（9）、规划 / 推理（6）。",
       "highlights": [
         {
           "id": "2611.40424",
@@ -98,6 +98,37 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.01126",
+      "title": "Benchmarking LLM Trading Agents on Multimodal Financial Data",
+      "abstract": "We replay month-end trades for seven U.S. stocks from 2021 to 2025. Does the same type of report help a single analyst and a team? We compare adding a report to an analyst's price and volume history with retaining the specialist's inputs in a team that reads several reports. Across eight models and ten report types, the two protocols agree on the direction of the change in annualized portfolio return for 37 of 80 pairs (46.25\\%). Independently pairing the signs at their observed frequencies would give 45.31\\% agreement. For Claude, adding an earnings transcript report changes 106 of 413 actions. Of these switches, 42 improve the five-day return on the position. In a separate comparison with identical reports, the team earns a higher annualized return than the single agent for all ten models. On the same holding schedule, 20-day momentum outperforms all 11 trading configurations before costs. Three validators recover the team's hidden action by majority vote in 69.78\\% of decisions.",
+      "authors": [
+        "Jianing Hou",
+        "Yuting Song",
+        "Kun Gao"
+      ],
+      "categories": [
+        "cs.CE"
+      ],
+      "primary_category": "cs.CE",
+      "published": "2026-12-01T06:55:17Z",
+      "updated": "2026-12-01T06:55:17Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.01126v1",
+        "pdf": "https://arxiv.org/pdf/2612.01126v1",
+        "html": "https://arxiv.org/html/2612.01126"
+      },
+      "score": 5,
+      "tags": [
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
     {
       "id": "2611.41869",
       "title": "MExAS: Measuring Exhaustive Agentic Search",
@@ -1033,36 +1064,6 @@
         "coding"
       ],
       "field": "coding",
-      "citations": 0
-    },
-    {
-      "id": "2611.38648",
-      "title": "EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents",
-      "abstract": "Recent advances in LLM-based agents have enabled code-driven 3D modeling. Existing benchmarks evaluate diverse modeling tasks using geometric, structural, and visual metrics. However, they primarily focus on individual task outcomes, leaving skill acquisition from feedback, cross-task transfer, and multi-skill composition largely unexplored. We introduce \\textbf{EvoSkill3D}, a unified benchmark and recursive self-improvement framework for studying skill evolution in 3D coding agents. EvoSkill3D-Bench comprises 1,000 reconstruction tasks organized around five foundational modeling skills, including challenging multi-skill scenarios. By integrating skill-oriented task organization with ground-truth-based evaluation, it provides fine-grained geometric feedback to diagnose modeling deficiencies and guide skill refinement. Building on this design, we develop EvoSkill3D-RSI, an Actor--Evaluator--Evolver framework that enables agents to learn from experience and accumulate reusable skills across tasks. These skills are maintained in a hierarchical Library--Tree--Graph structure to support skill organization, reuse, and cross-skill interaction. To assess these capabilities, EvoSkill3D-Bench further establishes evaluation protocols for skill acquisition, cross-task transfer, and multi-skill composition. Together, EvoSkill3D provides a unified testbed for evaluating and advancing self-improving 3D coding agents.",
-      "authors": [
-        "Bolong Feng, Tianyu He, Pengfei Zhou, Zeyu Liang, Wenbo Yuan, Yihan Ma, Guanfei Duan, Kaixing Li, Ruizhi Qiu, Dakai Wang, Yuanfan Yang, Wei Wang, Wangbo Zhao"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-01T05:00:00Z",
-      "updated": "2026-12-01T05:00:00Z",
-      "announced_date": "2026-12-01",
-      "first_seen": "2026-11-28",
-      "comment": "",
-      "doi": "",
-      "links": {
-        "abs": "https://arxiv.org/abs/2611.38648",
-        "pdf": "https://arxiv.org/pdf/2611.38648",
-        "html": "https://arxiv.org/html/2611.38648"
-      },
-      "score": 15,
-      "tags": [
-        "coding",
-        "rsi"
-      ],
-      "field": "rsi",
       "citations": 0
     },
     {
