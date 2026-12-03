@@ -1,10 +1,16 @@
 {
   "date": "2026-12-02",
-  "count": 18,
+  "count": 19,
   "report": {
     "date": "2026-12-02",
-    "count": 18,
+    "count": 19,
     "themes": [
+      {
+        "id": "coding",
+        "count": 6,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
       {
         "id": "planning",
         "count": 5,
@@ -16,12 +22,6 @@
         "count": 5,
         "en": "Tool use",
         "zh": "工具使用"
-      },
-      {
-        "id": "coding",
-        "count": 5,
-        "en": "Coding agents",
-        "zh": "代码智能体"
       },
       {
         "id": "safety",
@@ -55,8 +55,8 @@
       }
     ],
     "en": {
-      "headline": "18 new agent benchmarks",
-      "summary": "On December 2, 2026, arXiv listed 18 new agent benchmarks. Work clustered around Planning / reasoning (5), Tool use (5), Coding agents (5), and Safety (4).",
+      "headline": "19 new agent benchmarks",
+      "summary": "On December 2, 2026, arXiv listed 19 new agent benchmarks. Work clustered around Coding agents (6), Planning / reasoning (5), Tool use (5), and Safety (4).",
       "highlights": [
         {
           "id": "2612.01540",
@@ -76,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 18 篇 Agent Benchmark",
-      "summary": "2026年12月2日，arXiv 新增 18 篇 Agent Benchmark。当日主题集中在规划 / 推理（5）、工具使用（5）、代码智能体（5）、安全（4）。",
+      "headline": "新增 19 篇 Agent Benchmark",
+      "summary": "2026年12月2日，arXiv 新增 19 篇 Agent Benchmark。当日主题集中在代码智能体（6）、规划 / 推理（5）、工具使用（5）、安全（4）。",
       "highlights": [
         {
           "id": "2612.01540",
@@ -635,6 +635,46 @@
         "coding",
         "planning",
         "multimodal"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.03065",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "abstract": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-Training, Reinforcement Learning (RL) Training, and Serving, spanning 4 engineering scopes---Implementation Optimization, Joint Optimization, Model Adaptation, and Open Build. We evaluate 9 agents in 216 runs under a 2-hour development budget per task, analyzing correctness and performance improvement. Our study yields 3 findings: (1) Agents can already optimize supplied implementations, integrate new models, and independently build complete infrastructure, yet these scopes test distinct engineering capabilities---agents show different strengths in correct delivery and speedup across Pre-Training, RL Training, and Serving. (2) Development trajectories reveal agents choosing system architectures, diagnosing bottlenecks and correctness bugs, and using runtime feedback to validate or revise their designs. (3) Performance optimization often changes how computation, state transitions, and execution dependencies are implemented, and agents still struggle to achieve real speedups while preserving correctness. This weakness is particularly pronounced in RL Training, where model computation, training updates, weight transfer, and subsequent generation must be correctly integrated. https://ascendinfrabench.github.io/",
+      "authors": [
+        "Zechao Chen",
+        "Sijie Wang",
+        "Zheng Bian",
+        "Xiang Li",
+        "Runping Chen",
+        "Dabiao Huang",
+        "Zeyong Cai",
+        "Jianshe Zhang",
+        "Zhe Liu",
+        "Jiayu Pan",
+        "Yonghan Dong",
+        "Yaoyuan Wang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-02T03:22:47Z",
+      "updated": "2026-12-02T03:22:47Z",
+      "announced_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.03065v1",
+        "pdf": "https://arxiv.org/pdf/2612.03065v1",
+        "html": "https://arxiv.org/html/2612.03065"
+      },
+      "score": 14,
+      "tags": [
+        "coding"
       ],
       "field": "coding",
       "citations": 0
