@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of…" />
+    <meta name="keywords" content="Multi-agent, agent benchmark, LLM agent, arXiv, 2612.03355" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.03355.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems" />
+    <meta property="og:description" content="Daily Agent Benchmarks: While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.03355.html" />
+    <meta property="article:published_time" content="2026-12-02T08:03:36Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+  "name": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+  "abstract": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce \\textbf{LatentCommBench}, an evaluation benchmark with targeted mechanism analyses that compares seven representative training-free and learned latent communication methods. Experiments are conducted in two distinct settings: \\textbf{shared-input collaboration} and \\textbf{private-evidence transfer}. Specifically, we report task performance together with end-to-end latency and communication payload, thereby placing accuracy and efficiency under a unified accounting. Under these controlled comparisons, no latent method surpasses the single-model or text-based baselines in average score in either setting, and the top-performing learned interface trails text communication between the same agents by 11.81 points while transmitting approximately 12,700 times its payload. Furthermore, targeted mechanism analyses identify four factors that partially explain these shortfalls, i.e., receivers that largely ignore sample-specific message content, contextual contamination from transferred caches, numerical fragility of continuous recursion, and a low signal-to-noise ratio of the transmitted evidence. These findings call for text-anchored and causally verified evaluation of latent communication in scenarios where multi-agent collaboration is itself beneficial, and provide guidance for designing future latent channels.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yicheng Tao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yitian Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haotian Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongteng Xu"
+    }
+  ],
+  "datePublished": "2026-12-02T08:03:36Z",
+  "dateModified": "2026-12-02T08:03:36Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.03355.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.03355.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.03355v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.03355"
+  },
+  "keywords": [
+    "Multi-agent",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Multi-agent"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.03355v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.03355"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems</h1>
+        <div class="meta">
+          Yicheng Tao, Yitian Wang, Haotian Liu, Hongteng Xu
+          · 2612.03355
+          · <time datetime="2026-12-02">2026-12-02</time>
+          · Multi-agent
+        </div>
+        <div class="themes"><span class="chip">Multi-agent</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce \textbf{LatentCommBench}, an evaluation benchmark with targeted mechanism analyses that compares seven representative training-free and learned latent communication methods. Experiments are conducted in two distinct settings: \textbf{shared-input collaboration} and \textbf{private-evidence transfer}. Specifically, we report task performance together with end-to-end latency and communication payload, thereby placing accuracy and efficiency under a unified accounting. Under these controlled comparisons, no latent method surpasses the single-model or text-based baselines in average score in either setting, and the top-performing learned interface trails text communication between the same agents by 11.81 points while transmitting approximately 12,700 times its payload. Furthermore, targeted mechanism analyses identify four factors that partially explain these shortfalls, i.e., receivers that largely ignore sample-specific message content, contextual contamination from transferred caches, numerical fragility of continuous recursion, and a low signal-to-noise ratio of the transmitted evidence. These findings call for text-anchored and causally verified evaluation of latent communication in scenarios where multi-agent collaboration is itself beneficial, and provide guidance for designing future latent channels.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.03355v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.03355v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.03355" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Multi-agent benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.03735.html"><strong>PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2611.36849.html"><strong>SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.33242.html"><strong>CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.31063.html"><strong>From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.28787.html"><strong>DiscernBench: Evaluating Cooperative Discernment of LLM Agents in Institutional Settings</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.28671.html"><strong>The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.27468.html"><strong>Communication-constrained multiagent risk estimation: a simulation benchmark for adult sore throat</strong></a> <span>2026-11-20</span></li>
+          <li><a href="2611.23258.html"><strong>EnvAgent: Multi-Agent Approach to Building Science Environments in the Clouds</strong></a> <span>2026-11-19</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

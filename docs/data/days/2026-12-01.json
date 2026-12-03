@@ -7,7 +7,7 @@
     "themes": [
       {
         "id": "multimodal",
-        "count": 12,
+        "count": 13,
         "en": "Multimodal",
         "zh": "多模态"
       },
@@ -56,7 +56,7 @@
     ],
     "en": {
       "headline": "36 new agent benchmarks",
-      "summary": "On December 1, 2026, arXiv listed 36 new agent benchmarks. Work clustered around Multimodal (12), Tool use (12), Coding agents (9), and Planning / reasoning (6).",
+      "summary": "On December 1, 2026, arXiv listed 36 new agent benchmarks. Work clustered around Multimodal (13), Tool use (12), Coding agents (9), and Planning / reasoning (6).",
       "highlights": [
         {
           "id": "2611.40424",
@@ -77,7 +77,7 @@
     },
     "zh": {
       "headline": "新增 36 篇 Agent Benchmark",
-      "summary": "2026年12月1日，arXiv 新增 36 篇 Agent Benchmark。当日主题集中在多模态（12）、工具使用（12）、代码智能体（9）、规划 / 推理（6）。",
+      "summary": "2026年12月1日，arXiv 新增 36 篇 Agent Benchmark。当日主题集中在多模态（13）、工具使用（12）、代码智能体（9）、规划 / 推理（6）。",
       "highlights": [
         {
           "id": "2611.40424",
@@ -98,6 +98,49 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.02042",
+      "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
+      "abstract": "Multimodal search agents gather evidence from the open web and reason over incomplete observations. While recent benchmarks heavily involve image retrieval and inspection, visual evidence often serves as a superficial component rather than a driver for compositional or cross-modal validation reasoning. As a result, agents can succeed without intensive reasoning, leaving intermediate inference untested. To bridge this gap, we introduce CruxSearch, a benchmark of 223 tasks featuring a Reasoning-in-the-Loop design that demands intensive reasoning throughout the search process. The benchmark spans four task families: Correction, Reduction, Clue Unification, and X-View Closure. These tasks respectively involve correcting factual image edits through web-based verification, narrowing candidate sets via visual constraints, connecting independent clues through shared entities or events, and aligning complementary views. Experiments across 19 proprietary and open-source models show that current agents remain far from solving reasoning-intensive multimodal search, with even the top-performing Claude-Opus-5.5 achieving only 62.78% accuracy. These results underscore persistent challenges in iterative visual seeking, candidate refinement, and cross-modal verification.",
+      "authors": [
+        "Minhao Sun",
+        "Eric Tao",
+        "Li Huang",
+        "Liyan Liu",
+        "Zhijing Wu",
+        "Xiaohan Yu",
+        "Lang Mei",
+        "Chao Feng",
+        "Jinchao Ma",
+        "Sichen Kang",
+        "Siyu Mo",
+        "Ziao Ma",
+        "Ying Wang",
+        "Chong Chen"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-01T15:33:12Z",
+      "updated": "2026-12-02T12:01:07Z",
+      "announced_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "comment": "Project page: https://cruxsearch.github.io",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.02042v2",
+        "pdf": "https://arxiv.org/pdf/2612.02042v2",
+        "html": "https://arxiv.org/html/2612.02042"
+      },
+      "score": 14,
+      "tags": [
+        "planning",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
     {
       "id": "2612.01126",
       "title": "Benchmarking LLM Trading Agents on Multimodal Financial Data",
@@ -848,36 +891,6 @@
         "coding"
       ],
       "field": "coding",
-      "citations": 0
-    },
-    {
-      "id": "2611.39488",
-      "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
-      "abstract": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DOMINO, a training-free, cause-and-effect-aware graph-based agent for physically plausible multi-turn image editing. Our framework consists of two stages: cause-and-effect-aware planning (Stage 1) and physically plausible image editing (Stage 2). In Stage 1, Weaver builds a scene graph of physical states and interactions to support reasoning about physical consequences. Using this graph, Forecaster infers these consequences and constructs an editing plan specifying which attributes to update or preserve. Sentinel reviews the plan for physical plausibility and conflicts between update and preservation requirements, providing feedback for refinement. In Stage 2, Consequence-to-Region Attention (CRA) translates the reviewed plan into spatial guidance for a frozen editor. Each edited image provides the scene state for planning the next turn. We further construct DOMINO-Bench, a real-world benchmark comprising 151 editing sequences with single- and mixed-physics scenarios. It uses photographed outcomes to evaluate physical consequences and cause-and-effect continuity, testing how earlier changes affect later outcomes. Together, the framework and benchmark connect physical reasoning, spatial edit control, and real-world evaluation of state consistency across successive edits.",
-      "authors": [
-        "Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-01T05:00:00Z",
-      "updated": "2026-12-01T05:00:00Z",
-      "announced_date": "2026-12-01",
-      "first_seen": "2026-11-29",
-      "comment": "",
-      "doi": "",
-      "links": {
-        "abs": "https://arxiv.org/abs/2611.39488",
-        "pdf": "https://arxiv.org/pdf/2611.39488",
-        "html": "https://arxiv.org/html/2611.39488"
-      },
-      "score": 8,
-      "tags": [
-        "planning"
-      ],
-      "field": "other",
       "citations": 0
     },
     {
