@@ -1,27 +1,27 @@
 {
   "date": "2026-12-02",
-  "count": 27,
+  "count": 30,
   "report": {
     "date": "2026-12-02",
-    "count": 27,
+    "count": 30,
     "themes": [
       {
         "id": "tool-use",
-        "count": 8,
+        "count": 9,
         "en": "Tool use",
         "zh": "工具使用"
+      },
+      {
+        "id": "planning",
+        "count": 7,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
       },
       {
         "id": "coding",
         "count": 7,
         "en": "Coding agents",
         "zh": "代码智能体"
-      },
-      {
-        "id": "planning",
-        "count": 6,
-        "en": "Planning / reasoning",
-        "zh": "规划 / 推理"
       },
       {
         "id": "safety",
@@ -55,8 +55,8 @@
       }
     ],
     "en": {
-      "headline": "27 new agent benchmarks",
-      "summary": "On December 2, 2026, arXiv listed 27 new agent benchmarks. Work clustered around Tool use (8), Coding agents (7), Planning / reasoning (6), and Safety (5).",
+      "headline": "30 new agent benchmarks",
+      "summary": "On December 2, 2026, arXiv listed 30 new agent benchmarks. Work clustered around Tool use (9), Planning / reasoning (7), Coding agents (7), and Safety (5).",
       "highlights": [
         {
           "id": "2612.01540",
@@ -76,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 27 篇 Agent Benchmark",
-      "summary": "2026年12月2日，arXiv 新增 27 篇 Agent Benchmark。当日主题集中在工具使用（8）、代码智能体（7）、规划 / 推理（6）、安全（5）。",
+      "headline": "新增 30 篇 Agent Benchmark",
+      "summary": "2026年12月2日，arXiv 新增 30 篇 Agent Benchmark。当日主题集中在工具使用（9）、规划 / 推理（7）、代码智能体（7）、安全（5）。",
       "highlights": [
         {
           "id": "2612.01540",
@@ -98,6 +98,72 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.04598",
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "abstract": "Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible turn-level evaluation across tool use, state tracking, ambiguity handling, knowledge grounding, and instruction following. An LLM judge compares model outputs against golden tool calls, task state, and knowledge bases, using realignment and penalty absorption to avoid double-counting cascading errors. We evaluate seven realtime voice agent systems across 420 continuous session runs. The top model achieves an 80.3% average pass rate, but the top four models have overlapping 95% confidence intervals, and no model leads on more than two tasks. Across 408 runs and 14,907 judged turns, tool use accuracy on action-bearing turns peaks at 61.4% and drops to 32.3% on a confusable-name scheduling task. Errors cascade by up to 3.15x in stateful tasks, and tool use accuracy on a 30-turn grocery task falls by 40.5 percentage points between halves. Scoring only action-bearing turns reduces apparent tool use accuracy by 22-44 percentage points across models. Additional text/ASR and open-weight audio baselines also exhibit an action bottleneck. AudioAgentBench identifies action, state, and recovery failures that final success metrics obscure.",
+      "authors": [
+        "Gardenia Liu",
+        "Yi-Hao Peng",
+        "Kamryn Ohly",
+        "Oliver Johansson",
+        "Hileamlak Yitayew",
+        "Jaden Zhang",
+        "Grace Li"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-02T20:21:39Z",
+      "updated": "2026-12-02T20:21:39Z",
+      "announced_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "comment": "Code: https://github.com/Design-Arena/audio-agent-bench. Dataset: https://huggingface.co/datasets/arcada-labs/audio-agent-bench-suite",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.04598v1",
+        "pdf": "https://arxiv.org/pdf/2612.04598v1",
+        "html": "https://arxiv.org/html/2612.04598"
+      },
+      "score": 10,
+      "tags": [
+        "tool-use",
+        "planning"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.04538",
+      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "abstract": "LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole tasks, focus on adversarial requests, or rely on labels from LLM annotators. They do not directly measure whether an agent identifies when an individual banking action requires human review. We introduce a pipeline that translates regulatory and policy clauses into executable rules and use it to build BankGateBench, a benchmark of 558 synthetic scenarios organized into 83 perturbation sets. The benchmark includes 65 applicable rules drawn from U.S. regulations, card-network and investor requirements, and bank policies, plus 39 non-applicable EU and UK rules as distractors. We evaluate three language models using each bank's rulebook, counting a set as solved only when every scenario in it is labeled correctly. Averaged across three runs, the best model solves 46.6% of sets. The strongest models make different errors: one misses 26.7% of actions requiring approval, while another escalates 25.5% of actions that may proceed. These results show that models perform less consistently across related cases than on individual scenarios.",
+      "authors": [
+        "Abdalla Mohamed",
+        "Ahmed Abdelmoneim",
+        "Shahir Daya",
+        "Alexandre Boulenger"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-02T19:17:07Z",
+      "updated": "2026-12-02T19:17:07Z",
+      "announced_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.04538v1",
+        "pdf": "https://arxiv.org/pdf/2612.04538v1",
+        "html": "https://arxiv.org/html/2612.04538"
+      },
+      "score": 13,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
     {
       "id": "2612.04357",
       "title": "Grounded Policy Learning for Computer Use Agents",
@@ -169,6 +235,47 @@
         "html": "https://arxiv.org/html/2612.04217"
       },
       "score": 9,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
+      "authors": [
+        "Yingpeng Ma",
+        "Yifei Leng",
+        "Yixin Huang",
+        "Yurun Chen",
+        "Chiyu Song",
+        "Shudong Liu",
+        "Jianing Zhao",
+        "Pu Shi",
+        "Xinyi Yang",
+        "Yafu Li",
+        "Jianhao Yan",
+        "Yun Luo",
+        "Dehan Kong",
+        "Derek F. Wong"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-02T17:29:39Z",
+      "updated": "2026-12-02T17:29:39Z",
+      "announced_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "comment": "45 pages, 16 figures, 12 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.04464v1",
+        "pdf": "https://arxiv.org/pdf/2612.04464v1",
+        "html": "https://arxiv.org/html/2612.04464"
+      },
+      "score": 14,
       "tags": [],
       "field": "other",
       "citations": 0

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires…" />
+    <meta name="keywords" content="Tool use, Planning / reasoning, agent benchmark, LLM agent, arXiv, 2612.04598" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.04598.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.04598.html" />
+    <meta property="article:published_time" content="2026-12-02T20:21:39Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+  "name": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+  "abstract": "Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible turn-level evaluation across tool use, state tracking, ambiguity handling, knowledge grounding, and instruction following. An LLM judge compares model outputs against golden tool calls, task state, and knowledge bases, using realignment and penalty absorption to avoid double-counting cascading errors. We evaluate seven realtime voice agent systems across 420 continuous session runs. The top model achieves an 80.3% average pass rate, but the top four models have overlapping 95% confidence intervals, and no model leads on more than two tasks. Across 408 runs and 14,907 judged turns, tool use accuracy on action-bearing turns peaks at 61.4% and drops to 32.3% on a confusable-name scheduling task. Errors cascade by up to 3.15x in stateful tasks, and tool use accuracy on a 30-turn grocery task falls by 40.5 percentage points between halves. Scoring only action-bearing turns reduces apparent tool use accuracy by 22-44 percentage points across models. Additional text/ASR and open-weight audio baselines also exhibit an action bottleneck. AudioAgentBench identifies action, state, and recovery failures that final success metrics obscure.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Gardenia Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi-Hao Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Kamryn Ohly"
+    },
+    {
+      "@type": "Person",
+      "name": "Oliver Johansson"
+    },
+    {
+      "@type": "Person",
+      "name": "Hileamlak Yitayew"
+    },
+    {
+      "@type": "Person",
+      "name": "Jaden Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Grace Li"
+    }
+  ],
+  "datePublished": "2026-12-02T20:21:39Z",
+  "dateModified": "2026-12-02T20:21:39Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.04598.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.04598.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.04598v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.04598"
+  },
+  "keywords": [
+    "Tool use",
+    "Planning / reasoning",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.04598v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.04598"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks</h1>
+        <div class="meta">
+          Gardenia Liu, Yi-Hao Peng, Kamryn Ohly, Oliver Johansson, Hileamlak Yitayew, Jaden Zhang, Grace Li
+          · 2612.04598
+          · <time datetime="2026-12-02">2026-12-02</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Planning / reasoning</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often score final database state or per-call tool accuracy, obscuring cascading errors. We introduce AudioAgentBench, a fixed-trace benchmark with six multi-turn tasks, 221 turns of prerecorded audio, golden tool calls, tool schemas, knowledge bases, and matched TTS and human-recorded variants. Fixed audio traces enable reproducible turn-level evaluation across tool use, state tracking, ambiguity handling, knowledge grounding, and instruction following. An LLM judge compares model outputs against golden tool calls, task state, and knowledge bases, using realignment and penalty absorption to avoid double-counting cascading errors. We evaluate seven realtime voice agent systems across 420 continuous session runs. The top model achieves an 80.3% average pass rate, but the top four models have overlapping 95% confidence intervals, and no model leads on more than two tasks. Across 408 runs and 14,907 judged turns, tool use accuracy on action-bearing turns peaks at 61.4% and drops to 32.3% on a confusable-name scheduling task. Errors cascade by up to 3.15x in stateful tasks, and tool use accuracy on a 30-turn grocery task falls by 40.5 percentage points between halves. Scoring only action-bearing turns reduces apparent tool use accuracy by 22-44 percentage points across models. Additional text/ASR and open-weight audio baselines also exhibit an action bottleneck. AudioAgentBench identifies action, state, and recovery failures that final success metrics obscure.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.04598v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.04598v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.04598" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.03266.html"><strong>DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2612.00963.html"><strong>SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2611.41440.html"><strong>SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.41327.html"><strong>What Does Tool Ablation Measure? A Text-to-SQL Agent Study</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40585.html"><strong>When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40526.html"><strong>PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40397.html"><strong>LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.39113.html"><strong>Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation</strong></a> <span>2026-12-01</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
