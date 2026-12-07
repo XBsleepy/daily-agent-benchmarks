@@ -1,15 +1,27 @@
 {
   "date": "2026-12-03",
-  "count": 8,
+  "count": 9,
   "report": {
     "date": "2026-12-03",
-    "count": 8,
+    "count": 9,
     "themes": [
       {
         "id": "planning",
-        "count": 4,
+        "count": 5,
         "en": "Planning / reasoning",
         "zh": "规划 / 推理"
+      },
+      {
+        "id": "tool-use",
+        "count": 2,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "multimodal",
+        "count": 2,
+        "en": "Multimodal",
+        "zh": "多模态"
       },
       {
         "id": "coding",
@@ -30,18 +42,6 @@
         "zh": "GUI 智能体"
       },
       {
-        "id": "multimodal",
-        "count": 1,
-        "en": "Multimodal",
-        "zh": "多模态"
-      },
-      {
-        "id": "tool-use",
-        "count": 1,
-        "en": "Tool use",
-        "zh": "工具使用"
-      },
-      {
         "id": "multi-agent",
         "count": 1,
         "en": "Multi-agent",
@@ -55,8 +55,8 @@
       }
     ],
     "en": {
-      "headline": "8 new agent benchmarks",
-      "summary": "On December 3, 2026, arXiv listed 8 new agent benchmarks. Work clustered around Planning / reasoning (4), Coding agents (2), Safety (1), and GUI agents (1).",
+      "headline": "9 new agent benchmarks",
+      "summary": "On December 3, 2026, arXiv listed 9 new agent benchmarks. Work clustered around Planning / reasoning (5), Tool use (2), Multimodal (2), and Coding agents (2).",
       "highlights": [
         {
           "id": "2612.05675",
@@ -69,15 +69,15 @@
           "blurb": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC)."
         },
         {
-          "id": "2612.05041",
-          "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
-          "blurb": "Not every context-dependent request requires an LLM agent to ask for clarification, and not every clear request gives the agent enough information to act."
+          "id": "2612.06609",
+          "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+          "blurb": "Surgeons improve by reviewing recorded operations, and the questions they ask there can rarely be answered from a single frame: Did the capsulorhexis stay controlled?"
         }
       ]
     },
     "zh": {
-      "headline": "新增 8 篇 Agent Benchmark",
-      "summary": "2026年12月3日，arXiv 新增 8 篇 Agent Benchmark。当日主题集中在规划 / 推理（4）、代码智能体（2）、安全（1）、GUI 智能体（1）。",
+      "headline": "新增 9 篇 Agent Benchmark",
+      "summary": "2026年12月3日，arXiv 新增 9 篇 Agent Benchmark。当日主题集中在规划 / 推理（5）、工具使用（2）、多模态（2）、代码智能体（2）。",
       "highlights": [
         {
           "id": "2612.05675",
@@ -90,14 +90,51 @@
           "blurb": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC)."
         },
         {
-          "id": "2612.05041",
-          "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
-          "blurb": "Not every context-dependent request requires an LLM agent to ask for clarification, and not every clear request gives the agent enough information to act."
+          "id": "2612.06609",
+          "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+          "blurb": "Surgeons improve by reviewing recorded operations, and the questions they ask there can rarely be answered from a single frame: Did the capsulorhexis stay controlled?"
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.06609",
+      "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
+      "abstract": "Surgeons improve by reviewing recorded operations, and the questions they ask there can rarely be answered from a single frame: Did the capsulorhexis stay controlled? When did the complication begin? How long did each step take? Answering them means searching a long procedure for a brief moment, inspecting and measuring what happens there, and judging it against how the operation should unfold. Tool-using agents are built for exactly this kind of active investigation, yet no benchmark tests whether they can carry it out on surgical video. We introduce SURGENT, a benchmark for tool-using agents on surgical video, developed with surgeons and built on cataract surgery, one of the most common operations worldwide. SURGENT contains 1,905 tasks that probe situation awareness, surgical technique, intraoperative events, and temporal reasoning. Every task comes with a clinician-verified, executable trajectory over 20 diverse tools for temporal search, perception, spatial localization, measurement, and knowledge retrieval, totalling 9,198 verified steps. We evaluate agents in three complementary modes: predicting each next step from a verified history, solving each task end to end with live tool outputs, and auditing whether their reasoning is grounded in evidence and consistent with the surgical workflow. Benchmarking 17 general, medical, and proprietary vision-language models, we find that the strongest agents answer fewer than half of the questions (46.0%) and open- weight agents at most 31.4%. When given oracle clinician- verified evidence, open-weight agents gain up to 48 points, indicating that finding the evidence, rather than reasoning over it, is the main bottleneck. Code and data are available at https://github.com/Tajamul21/SURGENT",
+      "authors": [
+        "Tajamul Ashraf",
+        "Tomas A. Cort",
+        "Ibrahim Dehshini Ali",
+        "Shameema Sikder",
+        "S. Swaroop Vedula",
+        "Daniel Khashabi",
+        "Vishal M. Patel"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T22:47:24Z",
+      "updated": "2026-12-03T22:47:24Z",
+      "announced_date": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "comment": "Webpage: https://tajamul21.github.io/SURGENT/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.06609v1",
+        "pdf": "https://arxiv.org/pdf/2612.06609v1",
+        "html": "https://arxiv.org/html/2612.06609"
+      },
+      "score": 20,
+      "tags": [
+        "tool-use",
+        "planning",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
     {
       "id": "2612.06106",
       "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
@@ -286,7 +323,7 @@
     },
     {
       "id": "2612.05127",
-      "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+      "title": "How to Create a Benchmark: Best Practices in the Agentic Era",
       "abstract": "Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent benchmarks, including brittle or incomplete verifiers, exploitable execution harnesses, data contamination, and missing statistical tests. Combining recent evaluation standards, surveys, and security audits with direct benchmark-building experience, this paper outlines a lifecycle methodology for designing agentic benchmarks. We defend four positions: tasks should reflect genuine business and industrial value, be authored and/or specified by domain experts, sit inside the frontier difficulty band, and produce diagnostic outputs rather than only an aggregate mean. We examine two primary engineering bottlenecks in detail: stateful reinforcement-learning (RL) execution environments (tool validity, state isolation, the time-invariance trade-off, and security hardening) and agentic rubric design. For rubrics, we introduce an orthogonal Four-Axis Agentic Rubric Taxonomy (Evaluation Surface, Verification Mechanism, Scoring Semantics, and Criterion Origin), paired with fairness rules, human-judge pilot validation, and control-submission quality assurance. Finally, we illustrate promising directions in practice through ExpertCrowd-SWE (executable multi-file software engineering) and Top-MC (advisory management consulting), and summarize our recommendations in a Five-Stage Agentic Benchmark Blueprint.",
       "authors": [
         "Josip Vrdoljak",
@@ -302,14 +339,14 @@
       ],
       "primary_category": "cs.AI",
       "published": "2026-12-03T07:11:43Z",
-      "updated": "2026-12-03T07:11:43Z",
+      "updated": "2026-12-04T15:05:33Z",
       "announced_date": "2026-12-03",
       "first_seen": "2026-12-03",
       "comment": "",
       "doi": "",
       "links": {
-        "abs": "https://arxiv.org/abs/2612.05127v1",
-        "pdf": "https://arxiv.org/pdf/2612.05127v1",
+        "abs": "https://arxiv.org/abs/2612.05127v2",
+        "pdf": "https://arxiv.org/pdf/2612.05127v2",
         "html": "https://arxiv.org/html/2612.05127"
       },
       "score": 15,

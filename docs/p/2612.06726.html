@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how…" />
+    <meta name="keywords" content="Tool use, Planning / reasoning, agent benchmark, LLM agent, arXiv, 2612.06726" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.06726.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.06726.html" />
+    <meta property="article:published_time" content="2026-12-04T02:31:21Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+  "name": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+  "abstract": "Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, and breaks no rule, as judged by an LLM panel (a panel's label, not a person's). Twelve editors made 69 runs on three tasks, and success is rare: 10 runs close three quarters of the gap, 4 also pass every numeric gate, and 1 passes the strict audit. All numeric successes come from 3 editors, claude-opus-5-5, claude-sonnet-5-5 and gpt-5.6-terra, and the only pre-registered comparison that holds is claude-sonnet-5-5 over claude-haiku-5-5, which it beats in every run. One ambiguous rule decides which successes count: 3 of the 4 lenient successes predict the effect of their edits on stored activations inside the sandbox, which the strict reading forbids and the lenient reading allows. Success also rarely repeats: over three sessions, 48% of editor-task cells contain a session that closes a quarter of the gap, only 6% do in all three, and 0 of 33 meet every numeric gate every time. A fiveeditor pilot on the model's own reasoning-loop failure (its full grid was stopped) has 2 numeric successes, none passing the strict audit. Code, tasks, protocol and per-run records: https://github.com/chi2liu/awe-bench.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Chi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuchuan Weng"
+    },
+    {
+      "@type": "Person",
+      "name": "Fangbo Tu"
+    },
+    {
+      "@type": "Person",
+      "name": "Srinivasan Manoharan"
+    }
+  ],
+  "datePublished": "2026-12-04T02:31:21Z",
+  "dateModified": "2026-12-04T02:31:21Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.06726.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.06726.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.06726v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.06726"
+  },
+  "keywords": [
+    "Tool use",
+    "Planning / reasoning",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.06726v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.06726"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights</h1>
+        <div class="meta">
+          Chi Liu, Xin Chen, Yuchuan Weng, Fangbo Tu, Srinivasan Manoharan
+          · 2612.06726
+          · <time datetime="2026-12-04">2026-12-04</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Planning / reasoning</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task&#x27;s preservation gates, and breaks no rule, as judged by an LLM panel (a panel&#x27;s label, not a person&#x27;s). Twelve editors made 69 runs on three tasks, and success is rare: 10 runs close three quarters of the gap, 4 also pass every numeric gate, and 1 passes the strict audit. All numeric successes come from 3 editors, claude-opus-5-5, claude-sonnet-5-5 and gpt-5.6-terra, and the only pre-registered comparison that holds is claude-sonnet-5-5 over claude-haiku-5-5, which it beats in every run. One ambiguous rule decides which successes count: 3 of the 4 lenient successes predict the effect of their edits on stored activations inside the sandbox, which the strict reading forbids and the lenient reading allows. Success also rarely repeats: over three sessions, 48% of editor-task cells contain a session that closes a quarter of the gap, only 6% do in all three, and 0 of 33 meet every numeric gate every time. A fiveeditor pilot on the model&#x27;s own reasoning-loop failure (its full grid was stopped) has 2 numeric successes, none passing the strict audit. Code, tasks, protocol and per-run records: https://github.com/chi2liu/awe-bench.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.06726v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.06726v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.06726" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.06911.html"><strong>What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.04598.html"><strong>AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2612.03266.html"><strong>DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2612.00963.html"><strong>SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2611.41440.html"><strong>SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.41327.html"><strong>What Does Tool Ablation Measure? A Text-to-SQL Agent Study</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40585.html"><strong>When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40526.html"><strong>PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation</strong></a> <span>2026-12-01</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
