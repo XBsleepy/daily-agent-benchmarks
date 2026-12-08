@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds? | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the…" />
+    <meta name="keywords" content="Embodied / robotics, Planning / reasoning, agent benchmark, LLM agent, arXiv, 2612.08593" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.08593.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?" />
+    <meta property="og:description" content="Daily Agent Benchmarks: AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.08593.html" />
+    <meta property="article:published_time" content="2026-12-05T05:45:18Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+  "name": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+  "abstract": "AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the agent reads it, a conveyor keeps moving while it plans a pick, and a match goes on while it chooses a move. Benchmarks for these agents, whether they operate computers or control robots, almost always freeze the world between actions, and the few that let the clock run use worlds built for the test and grade only pass or fail at a single speed. We introduce LiveWorldBench, a benchmark that asks whether agents can operate in real time. Its tasks run on the world's own clock in real software, real games and live robot physics, and each outcome is checked by a task-specific verifier rather than a judge model. A gateway places every look, every input and every world event on one clock, so tasks can also be run at several tempos and under a paused control. We evaluate 18 configurations of frontier and open-weight models, including faster inference tiers and a sweep of reasoning effort. Only 3.7% of trials pass, most tasks are solved by no configuration, and no open-weight model passes a single trial. Agents mostly fail on pace: in 60% of frontier trials the agent acts too late or too rarely for the world. A tempo sweep confirms it: on the tasks that support it, closed models pass 22.9% of trials under the paused control, 12.2% at half speed, 7.6% at native speed and 0.3% at double speed. Faster inference helps only models that already decide well, and more reasoning does not help at all.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Prince Zizhuang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuding Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yingtao Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Zelong Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Aojie Yuan"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaolin Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Xueying Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenhao Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haiyue Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Chaorui Yao"
+    },
+    {
+      "@type": "Person",
+      "name": "Defu Cao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifu Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuhang Yao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiyue Qian"
+    },
+    {
+      "@type": "Person",
+      "name": "Yue Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiyang Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuli Jiang"
+    }
+  ],
+  "datePublished": "2026-12-05T05:45:18Z",
+  "dateModified": "2026-12-05T05:45:18Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.08593.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.08593.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.08593v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.08593"
+  },
+  "keywords": [
+    "Embodied / robotics",
+    "Planning / reasoning",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Embodied / robotics"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.08593v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.08593"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</h1>
+        <div class="meta">
+          Prince Zizhuang Wang, Yuding Wang, Yingtao Luo, Zelong Xu, Aojie Yuan, Xiaolin Zhou, Xueying Ding, Chenhao Liang, Haiyue Zhang, Chaorui Yao, Defu Cao, Yifu Lu, Yuhang Yao, Yiyue Qian, Yue Zhao, Xiyang Hu, Shuli Jiang
+          · 2612.08593
+          · <time datetime="2026-12-05">2026-12-05</time>
+          · Embodied / robotics
+        </div>
+        <div class="themes"><span class="chip">Embodied / robotics</span><span class="chip">Planning / reasoning</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the agent reads it, a conveyor keeps moving while it plans a pick, and a match goes on while it chooses a move. Benchmarks for these agents, whether they operate computers or control robots, almost always freeze the world between actions, and the few that let the clock run use worlds built for the test and grade only pass or fail at a single speed. We introduce LiveWorldBench, a benchmark that asks whether agents can operate in real time. Its tasks run on the world&#x27;s own clock in real software, real games and live robot physics, and each outcome is checked by a task-specific verifier rather than a judge model. A gateway places every look, every input and every world event on one clock, so tasks can also be run at several tempos and under a paused control. We evaluate 18 configurations of frontier and open-weight models, including faster inference tiers and a sweep of reasoning effort. Only 3.7% of trials pass, most tasks are solved by no configuration, and no open-weight model passes a single trial. Agents mostly fail on pace: in 60% of frontier trials the agent acts too late or too rarely for the world. A tempo sweep confirms it: on the tasks that support it, closed models pass 22.9% of trials under the paused control, 12.2% at half speed, 7.6% at native speed and 0.3% at double speed. Faster inference helps only models that already decide well, and more reasoning does not help at all.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.08593v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.08593v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.08593" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Embodied / robotics benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.04935.html"><strong>PingParty: Real-Time Coordination of Embodied Agent Teams</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2611.41406.html"><strong>Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40424.html"><strong>PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.37053.html"><strong>EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.37041.html"><strong>RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.31022.html"><strong>OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.30120.html"><strong>AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events</strong></a> <span>2026-11-24</span></li>
+          <li><a href="2611.23855.html"><strong>RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop</strong></a> <span>2026-11-19</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
