@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly…" />
+    <meta name="keywords" content="General, Planning / reasoning, agent benchmark, LLM agent, arXiv, 2612.10624" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10624.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence" />
+    <meta property="og:description" content="Daily Agent Benchmarks: DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10624.html" />
+    <meta property="article:published_time" content="2026-12-07T08:52:58Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+  "name": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+  "abstract": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum and BSC. We evaluate seven frontier AI agent configurations on autonomous on-chain root cause analysis, covering GPT-5 High, GPT-5.3-Codex, GPT-5.4 (High/XHigh), Claude Sonnet 4.6, and Claude Opus 4.6 (High/Max). Each agent receives only a transaction hash and can query blockchain APIs, with no access to web search or off-chain context. Two independent LLM judges score all 490 runs (inter-judge $κ= 0.58$). Both rank Claude Opus 4.6 Max first and GPT-5 High last, despite differences of 15 to 29 percentage points in absolute success rates. With success defined as a score of at least 5 out of 7, Opus 4.6 Max succeeds on 72.9% of cases under the Opus judge and 48.6% under the stricter GPT-5.4 judge. GPT-5 High reaches 35.7%. Raising the reasoning effort of Opus 4.6 from High to Max increases its success rate by 8.6 percentage points. Failure analysis attributes 67% of errors to confusion at the boundaries between vulnerability categories. High-profile cases score no higher than low-profile ones, providing evidence against memorization-driven score inflation.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Xiaohai Xu"
+    }
+  ],
+  "datePublished": "2026-12-07T08:52:58Z",
+  "dateModified": "2026-12-07T08:52:58Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10624.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10624.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.10624v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.10624"
+  },
+  "keywords": [
+    "General",
+    "Planning / reasoning",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "General"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.10624v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.10624"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence</h1>
+        <div class="meta">
+          Xiaohai Xu
+          · 2612.10624
+          · <time datetime="2026-12-07">2026-12-07</time>
+          · General
+        </div>
+        <div class="themes"><span class="chip">Planning / reasoning</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum and BSC. We evaluate seven frontier AI agent configurations on autonomous on-chain root cause analysis, covering GPT-5 High, GPT-5.3-Codex, GPT-5.4 (High/XHigh), Claude Sonnet 4.6, and Claude Opus 4.6 (High/Max). Each agent receives only a transaction hash and can query blockchain APIs, with no access to web search or off-chain context. Two independent LLM judges score all 490 runs (inter-judge $κ= 0.58$). Both rank Claude Opus 4.6 Max first and GPT-5 High last, despite differences of 15 to 29 percentage points in absolute success rates. With success defined as a score of at least 5 out of 7, Opus 4.6 Max succeeds on 72.9% of cases under the Opus judge and 48.6% under the stricter GPT-5.4 judge. GPT-5 High reaches 35.7%. Raising the reasoning effort of Opus 4.6 from High to Max increases its success rate by 8.6 percentage points. Failure analysis attributes 67% of errors to confusion at the boundaries between vulnerability categories. High-profile cases score no higher than low-profile ones, providing evidence against memorization-driven score inflation.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.10624v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.10624v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.10624" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More General benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.08699.html"><strong>Ordinally Referenced Image Editing: ORIE-Bench and the MorEdit Verification-Guided Agent</strong></a> <span>2026-12-05</span></li>
+          <li><a href="2612.07180.html"><strong>AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.06827.html"><strong>Beyond Source Records: Benchmarking Memory Control in LLM Agents</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.06106.html"><strong>PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2612.06015.html"><strong>CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2612.05041.html"><strong>MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2612.04538.html"><strong>BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents</strong></a> <span>2026-12-02</span></li>
+          <li><a href="2612.04464.html"><strong>ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</strong></a> <span>2026-12-02</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

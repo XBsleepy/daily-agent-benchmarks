@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted…" />
+    <meta name="keywords" content="Coding / SWE, Coding agents, Tool use, Planning / reasoning, agent benchmark, LLM agent, arXiv, 2612.10299" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10299.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans" />
+    <meta property="og:description" content="Daily Agent Benchmarks: LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10299.html" />
+    <meta property="article:published_time" content="2026-12-07T04:09:14Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
+  "name": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
+  "abstract": "LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted. Recovering these surfaces requires identifying their physical presence, metric location, and finite boundaries by combining evidence across views. Existing methods predict missing geometry from images or partial point clouds, or recover it through geometric pipelines tailored to specific structures. Coding agents offer a flexible way to combine visual evidence and geometric computation by inspecting observations, choosing reconstruction strategies for different structures, executing code, and revising results using visual feedback. To evaluate how reliably these agents recover missing surfaces from real scans, we introduce ScanRepair, a benchmark comprising eight complex real-world scenes, with calibrated multi-view RGB, colored LiDAR, and annotated surface instances. We also provide geometric tools for measurement, reconstruction, and verification. Experiments across 18 agent configurations and conventional reconstruction baselines show the promise of agentic surface recovery, while tool benefits vary across models. However, agents still miss surfaces and recover inaccurate boundaries, motivating agent frameworks with better observation planning and result verification.{Project~page: https://chjx395.github.io/ScanRepair/.}}",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Chen Jiaxing"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Guanying"
+    },
+    {
+      "@type": "Person",
+      "name": "Xu Zhiyong"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Yijing"
+    },
+    {
+      "@type": "Person",
+      "name": "Qiu Lingteng"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhang Yuqi"
+    },
+    {
+      "@type": "Person",
+      "name": "Huang Chuan"
+    },
+    {
+      "@type": "Person",
+      "name": "Cui Shuguang"
+    }
+  ],
+  "datePublished": "2026-12-07T04:09:14Z",
+  "dateModified": "2026-12-07T04:09:14Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10299.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.10299.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.10299v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.10299"
+  },
+  "keywords": [
+    "Coding / SWE",
+    "Coding agents",
+    "Tool use",
+    "Planning / reasoning",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Coding / SWE"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.10299v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.10299"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans</h1>
+        <div class="meta">
+          Chen Jiaxing, Chen Guanying, Xu Zhiyong, Chen Yijing, Qiu Lingteng, Zhang Yuqi, Huang Chuan, Cui Shuguang
+          · 2612.10299
+          · <time datetime="2026-12-07">2026-12-07</time>
+          · Coding / SWE
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span><span class="chip">Tool use</span><span class="chip">Planning / reasoning</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted. Recovering these surfaces requires identifying their physical presence, metric location, and finite boundaries by combining evidence across views. Existing methods predict missing geometry from images or partial point clouds, or recover it through geometric pipelines tailored to specific structures. Coding agents offer a flexible way to combine visual evidence and geometric computation by inspecting observations, choosing reconstruction strategies for different structures, executing code, and revising results using visual feedback. To evaluate how reliably these agents recover missing surfaces from real scans, we introduce ScanRepair, a benchmark comprising eight complex real-world scenes, with calibrated multi-view RGB, colored LiDAR, and annotated surface instances. We also provide geometric tools for measurement, reconstruction, and verification. Experiments across 18 agent configurations and conventional reconstruction baselines show the promise of agentic surface recovery, while tool benefits vary across models. However, agents still miss surfaces and recover inaccurate boundaries, motivating agent frameworks with better observation planning and result verification.{Project~page: https://chjx395.github.io/ScanRepair/.}}</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.10299v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.10299v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.10299" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Coding / SWE benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.10884.html"><strong>DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.10226.html"><strong>OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.07307.html"><strong>GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.06948.html"><strong>SoK: Security Benchmarking for Autonomous AI Agents</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.06816.html"><strong>Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.05675.html"><strong>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2612.05127.html"><strong>How to Create a Benchmark: Best Practices in the Agentic Era</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2612.03381.html"><strong>ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?</strong></a> <span>2026-12-02</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

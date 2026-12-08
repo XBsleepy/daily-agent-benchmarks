@@ -1,9 +1,9 @@
 {
   "date": "2026-12-05",
-  "count": 4,
+  "count": 5,
   "report": {
     "date": "2026-12-05",
-    "count": 4,
+    "count": 5,
     "themes": [
       {
         "id": "planning",
@@ -13,7 +13,7 @@
       },
       {
         "id": "tool-use",
-        "count": 1,
+        "count": 2,
         "en": "Tool use",
         "zh": "工具使用"
       },
@@ -49,9 +49,14 @@
       }
     ],
     "en": {
-      "headline": "4 new agent benchmarks",
-      "summary": "On December 5, 2026, arXiv listed 4 new agent benchmarks. Work clustered around Planning / reasoning (3), Tool use (1), Memory (1), and Multimodal (1).",
+      "headline": "5 new agent benchmarks",
+      "summary": "On December 5, 2026, arXiv listed 5 new agent benchmarks. Work clustered around Planning / reasoning (3), Tool use (2), Memory (1), and Multimodal (1).",
       "highlights": [
+        {
+          "id": "2612.09252",
+          "title": "GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis",
+          "blurb": "AI agents can now operate engineering software through tool protocols, but existing benchmarks are tied to one program, score the code an agent writes or cover one class of problem."
+        },
         {
           "id": "2612.08699",
           "title": "Ordinally Referenced Image Editing: ORIE-Bench and the MorEdit Verification-Guided Agent",
@@ -61,18 +66,18 @@
           "id": "2612.09085",
           "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
           "blurb": "Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs."
-        },
-        {
-          "id": "2612.08634",
-          "title": "ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations",
-          "blurb": "Constructing reliable chemical-process simulations from natural-language requirements requires coordinated decisions about flowsheet topology, thermodynamic models, degrees of freedom, and numerical initialization."
         }
       ]
     },
     "zh": {
-      "headline": "新增 4 篇 Agent Benchmark",
-      "summary": "2026年12月5日，arXiv 新增 4 篇 Agent Benchmark。当日主题集中在规划 / 推理（3）、工具使用（1）、记忆（1）、多模态（1）。",
+      "headline": "新增 5 篇 Agent Benchmark",
+      "summary": "2026年12月5日，arXiv 新增 5 篇 Agent Benchmark。当日主题集中在规划 / 推理（3）、工具使用（2）、记忆（1）、多模态（1）。",
       "highlights": [
+        {
+          "id": "2612.09252",
+          "title": "GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis",
+          "blurb": "AI agents can now operate engineering software through tool protocols, but existing benchmarks are tied to one program, score the code an agent writes or cover one class of problem."
+        },
         {
           "id": "2612.08699",
           "title": "Ordinally Referenced Image Editing: ORIE-Bench and the MorEdit Verification-Guided Agent",
@@ -82,16 +87,43 @@
           "id": "2612.09085",
           "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
           "blurb": "Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs."
-        },
-        {
-          "id": "2612.08634",
-          "title": "ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations",
-          "blurb": "Constructing reliable chemical-process simulations from natural-language requirements requires coordinated decisions about flowsheet topology, thermodynamic models, degrees of freedom, and numerical initialization."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.09252",
+      "title": "GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis",
+      "abstract": "AI agents can now operate engineering software through tool protocols, but existing benchmarks are tied to one program, score the code an agent writes or cover one class of problem. We present GeoFEM-Bench, a benchmark of 54 geotechnical tasks stated as an engineer would state them and naming no program, so that any finite element code and any agent framework can be tested. The tasks span elasticity, soil-structure interaction, plasticity and stability, critical state element tests, consolidation, seepage, dynamics and three field case histories, and their references fall into three tiers: closed-form solutions, published results and field measurements. Each reported quantity scores fully inside an engineering tolerance, with partial credit up to twice the tolerance, and an optional LLM judge reviews the engineering report and its integrity. In a first blind test, Claude Opus 5.5 drove the three-dimensional program Tellus3D through MCP on all 54 tasks, seeing only the task statements, with web tools disabled. It scored 0.79 (95% bootstrap interval 0.67 to 0.89), and 0.97 on the 44 tasks it answered with a median error of 0.3% on exact and published references, whereas 10 tasks ran out of time. The time-outs followed the fit between problem and program rather than difficulty: 5 of 11 axisymmetric tasks timed out against 5 of the other 43 (Fisher p = 0.021). The field cases scored 0.56, because judgements such as vacuum transfer along drains are left to the agent. Time-stamped transcripts show that the agent was never told its time limit and that single calculations on refined meshes outlasted the remaining time, and the run exposed a fault in two references, both corrected in version 0.2.1. At API list prices the run cost USD 2.97 per task. The benchmark, graders and all run records are open at https://github.com/Sompote/GeoFEM-Bench.",
+      "authors": [
+        "Sompote Youwai",
+        "Kosit Jariyatatsakorn",
+        "Thawatwong Phatsaka",
+        "Tipok Kitkobsin"
+      ],
+      "categories": [
+        "cs.CE"
+      ],
+      "primary_category": "cs.CE",
+      "published": "2026-12-05T23:49:32Z",
+      "updated": "2026-12-05T23:49:32Z",
+      "announced_date": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09252v1",
+        "pdf": "https://arxiv.org/pdf/2612.09252v1",
+        "html": "https://arxiv.org/html/2612.09252"
+      },
+      "score": 15,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
     {
       "id": "2612.09085",
       "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",

@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews | Daily Agent Benchmarks</title>
+    <title>GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews | Daily Agent Benchmarks</title>
     <meta name="description" content="Daily Agent Benchmarks: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models…" />
     <meta name="keywords" content="Coding / SWE, Coding agents, agent benchmark, LLM agent, arXiv, 2612.07307" />
     <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.07307.html" />
     <meta property="og:site_name" content="Daily Agent Benchmarks" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews" />
+    <meta property="og:title" content="GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews" />
     <meta property="og:description" content="Daily Agent Benchmarks: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models…" />
     <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.07307.html" />
     <meta property="article:published_time" content="2026-12-04T11:20:05Z" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews" />
+    <meta name="twitter:title" content="GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews" />
     <meta name="twitter:description" content="Daily Agent Benchmarks: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models…" />
     <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
@@ -29,8 +29,8 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "headline": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-  "name": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+  "headline": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+  "name": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
   "abstract": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present ReviewBench-M, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 models (1,300 runs), 90.1% of patches compile and keep existing tests passing. Yet keeping tests green does not resolve the review: 51.9% of test-passing patches fail maintainability review due to partial migrations, thin wrappers, or silent bugs on untested paths. Only 43.3% of runs earn unanimous three-judge approval, led by Claude Fable 5.2 (72%) and GPT-6.1 Terra (71%), while open-weight Kimi-K3 hits 40% and models keeping tests green on over 95% of tasks score as low as 26%.",
   "author": [
     {
@@ -59,11 +59,11 @@
     }
   ],
   "datePublished": "2026-12-04T11:20:05Z",
-  "dateModified": "2026-12-04T11:20:05Z",
+  "dateModified": "2026-12-07T04:56:52Z",
   "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.07307.html",
   "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.07307.html",
   "sameAs": [
-    "https://arxiv.org/abs/2612.07307v1"
+    "https://arxiv.org/abs/2612.07307v2"
   ],
   "identifier": {
     "@type": "PropertyValue",
@@ -87,7 +87,7 @@
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
-    "contentUrl": "https://arxiv.org/pdf/2612.07307v1"
+    "contentUrl": "https://arxiv.org/pdf/2612.07307v2"
   }
 }
     </script>
@@ -110,7 +110,7 @@
     <main id="main" class="paper-page">
       <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
       <article class="paper paper--full">
-        <h1>ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</h1>
+        <h1>GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</h1>
         <div class="meta">
           Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye
           · 2612.07307
@@ -122,8 +122,8 @@
           <p>LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present ReviewBench-M, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 models (1,300 runs), 90.1% of patches compile and keep existing tests passing. Yet keeping tests green does not resolve the review: 51.9% of test-passing patches fail maintainability review due to partial migrations, thin wrappers, or silent bugs on untested paths. Only 43.3% of runs earn unanimous three-judge approval, led by Claude Fable 5.2 (72%) and GPT-6.1 Terra (71%), while open-weight Kimi-K3 hits 40% and models keeping tests green on over 95% of tasks score as low as 26%.</p>
         </div>
         <div class="links">
-          <a href="https://arxiv.org/abs/2612.07307v1" target="_blank" rel="noopener">Abstract page</a>
-          <a href="https://arxiv.org/pdf/2612.07307v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2612.07307v2" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.07307v2" target="_blank" rel="noopener">PDF</a>
           <a href="https://arxiv.org/html/2612.07307" target="_blank" rel="noopener">HTML</a>
         </div>
       </article>
@@ -131,14 +131,14 @@
     <nav class="paper-page related" aria-label="Related benchmarks">
       <h2>More Coding / SWE benchmarks</h2>
       <ol class="highlights">
+          <li><a href="2612.10884.html"><strong>DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.10299.html"><strong>ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.10226.html"><strong>OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data</strong></a> <span>2026-12-07</span></li>
           <li><a href="2612.06948.html"><strong>SoK: Security Benchmarking for Autonomous AI Agents</strong></a> <span>2026-12-04</span></li>
           <li><a href="2612.06816.html"><strong>Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent</strong></a> <span>2026-12-04</span></li>
           <li><a href="2612.05675.html"><strong>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</strong></a> <span>2026-12-03</span></li>
           <li><a href="2612.05127.html"><strong>How to Create a Benchmark: Best Practices in the Agentic Era</strong></a> <span>2026-12-03</span></li>
           <li><a href="2612.03381.html"><strong>ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?</strong></a> <span>2026-12-02</span></li>
-          <li><a href="2612.03065.html"><strong>AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs</strong></a> <span>2026-12-02</span></li>
-          <li><a href="2612.01540.html"><strong>MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents</strong></a> <span>2026-12-02</span></li>
-          <li><a href="2612.00957.html"><strong>RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?</strong></a> <span>2026-12-02</span></li>
       </ol>
     </nav>
     <footer class="colophon">

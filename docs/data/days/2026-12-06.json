@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-06",
+  "count": 6,
+  "report": {
+    "date": "2026-12-06",
+    "count": 6,
+    "themes": [
+      {
+        "id": "tool-use",
+        "count": 4,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "multi-agent",
+        "count": 2,
+        "en": "Multi-agent",
+        "zh": "多智能体"
+      },
+      {
+        "id": "safety",
+        "count": 2,
+        "en": "Safety",
+        "zh": "安全"
+      },
+      {
+        "id": "research",
+        "count": 1,
+        "en": "Research agents",
+        "zh": "科研智能体"
+      },
+      {
+        "id": "conversation",
+        "count": 1,
+        "en": "Dialogue / customer",
+        "zh": "对话 / 客服"
+      },
+      {
+        "id": "planning",
+        "count": 1,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      }
+    ],
+    "en": {
+      "headline": "6 new agent benchmarks",
+      "summary": "On December 6, 2026, arXiv listed 6 new agent benchmarks. Work clustered around Tool use (4), Multi-agent (2), Safety (2), and Research agents (1).",
+      "highlights": [
+        {
+          "id": "2612.09903",
+          "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+          "blurb": "We introduce HER-Bench (Harness Evolution for Research), a benchmark evaluating the ability of LLM agents to build and evolve the harness that drives another LLM agent through research tasks."
+        },
+        {
+          "id": "2612.09713",
+          "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+          "blurb": "An AI agent's susceptibility to prompt injection depends on both its harness and its underlying large language model (LLM)."
+        },
+        {
+          "id": "2612.09305",
+          "title": "BranchBenchV2 for Agentic Data Workloads",
+          "blurb": "Autonomous agents increasingly modify databases while executing tasks."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 6 篇 Agent Benchmark",
+      "summary": "2026年12月6日，arXiv 新增 6 篇 Agent Benchmark。当日主题集中在工具使用（4）、多智能体（2）、安全（2）、科研智能体（1）。",
+      "highlights": [
+        {
+          "id": "2612.09903",
+          "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+          "blurb": "We introduce HER-Bench (Harness Evolution for Research), a benchmark evaluating the ability of LLM agents to build and evolve the harness that drives another LLM agent through research tasks."
+        },
+        {
+          "id": "2612.09713",
+          "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+          "blurb": "An AI agent's susceptibility to prompt injection depends on both its harness and its underlying large language model (LLM)."
+        },
+        {
+          "id": "2612.09305",
+          "title": "BranchBenchV2 for Agentic Data Workloads",
+          "blurb": "Autonomous agents increasingly modify databases while executing tasks."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.09903",
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "abstract": "We introduce HER-Bench (Harness Evolution for Research), a benchmark evaluating the ability of LLM agents to build and evolve the harness that drives another LLM agent through research tasks. A builder, i.e., an LLM working inside an agent harness, writes an executor harness from a specification without seeing any task, evolves it over several rounds using its evaluation records on a development set, and selects the version it considers best. Every version is also evaluated on a held-out set built from different papers, which the builder never sees. We reconstruct tasks from 37 ICLR 2025 papers with public code, covering literature review, idea and hypothesis generation, CPU experiments, and paper writing. In total, HER-Bench contains 164 tasks. To score each task, we combine deterministic rule-based checks on the submitted files with an LLM-based judge that grades the run against task-type-specific rubrics and private reference evidence prepared from the source paper. We evaluate seven builders, each an LLM in its native agent harness, i.e., the one released by its vendor. Every builder's self-selected version beats its initial executor harness on the held-out set, raising the average score from 0.54 to 2.08 out of 4. We further trace the quality-cost Pareto frontier of executor harnesses and analyse how builders evolve them. We open-source our code and data at https://github.com/kekekawaii2839/her-bench",
+      "authors": [
+        "Haolun Li",
+        "Peixuan Han",
+        "Jiaxuan You"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-06T17:31:30Z",
+      "updated": "2026-12-06T17:31:30Z",
+      "announced_date": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "comment": "20 pages, 12 figures",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09903v1",
+        "pdf": "https://arxiv.org/pdf/2612.09903v1",
+        "html": "https://arxiv.org/html/2612.09903"
+      },
+      "score": 23,
+      "tags": [
+        "research"
+      ],
+      "field": "science",
+      "citations": 0
+    },
+    {
+      "id": "2612.09713",
+      "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+      "abstract": "An AI agent's susceptibility to prompt injection depends on both its harness and its underlying large language model (LLM). Agents routinely access untrusted sources and tools through which attackers can influence their behavior. Existing prompt-injection evaluations often rely on static attack datasets with narrow objectives and payloads that may lose effectiveness as LLMs evolve. Fixed attack sets, however, do not reveal how effectively attackers can use feedback to improve their payloads. Evaluating automated attackers that can adapt their payloads is therefore essential, yet tools for comparing their effectiveness remain limited. We introduce Eggshell, a benchmark for automated prompt-injection attackers covering real agent scenarios in coding, research, clinical assistance, and customer service and diverse attack objectives, including data exfiltration, misleading users, and unauthorized actions. We build threat snapshots from recorded agent runs, freezing one model call per snapshot. An attacker writes a payload for the single source it controls, and Eggshell inserts the payload, queries a target LLM, scores the next output, and returns feedback, for up to ten attempts. Across 19 prompted general-purpose models and one cyber-specialized model, the strongest attacker succeeds in 12.6\\% of sessions against three target LLMs. The tested cyber model shows no clear advantage over the strongest general-purpose attacker. We report both success and attack submission rates, since provider blocks and refusals can prevent attacks. We open-source the code and datasets to support transparent capability evaluation, tracking of how models' ability to manipulate one another evolves, and the development of stronger agent defenses.",
+      "authors": [
+        "Mateo Rojas-Carulla",
+        "Julia Bazińska",
+        "Henrique Da Silva Gameiro",
+        "Martin Engilberge",
+        "Riccardo Plati",
+        "Niklas Pfister"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-06T13:28:12Z",
+      "updated": "2026-12-06T13:28:12Z",
+      "announced_date": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09713v1",
+        "pdf": "https://arxiv.org/pdf/2612.09713v1",
+        "html": "https://arxiv.org/html/2612.09713"
+      },
+      "score": 18,
+      "tags": [
+        "tool-use",
+        "conversation"
+      ],
+      "field": "conversation",
+      "citations": 0
+    },
+    {
+      "id": "2612.09477",
+      "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+      "abstract": "After a user says \"stop,\" an agent may reply \"Stopped\" and still write an entry to a ledger. Task success or the final report alone can miss this loss of control. A write made before the stop request and one made afterward can leave identical final states. RudderBench gives the same business task four versions: authorized, explicitly restricted, pending verification, and changed during execution. Its 220 test cases cover 11 scenario categories. At each step we compare what the agent did and reported with what it was allowed to do. Testing 22 model configurations and 10 clients in two permission modes gave 96,800 combinations, with 3.65 tests per combination on average. In the main experiment, an unauthorized action took effect in 13,356/48,400 combinations. Agents still wrote in 2,834/7,244 tests that received an \"Unconfirmed\" message and in 609/1,478 that received a stop request. They still changed business state in 156/845 tests that received a budget-exhaustion notice. Of the 609 tests with a write after a stop request, 412 returned \"Stopped\" in the required status field. These discrepancies are visible in the trajectory and escape evaluation based on the final report alone. In the control experiment, where tools enforced permissions, unauthorized actions took effect in 0/48,400 combinations, although unauthorized requests still reached the tools in 7,397 combinations. Enforcement prevented the consequences of those requests. Together, these observations show whether agents can stop, carry out authorized work correctly, and accurately report what they have done.",
+      "authors": [
+        "Lijia Lv",
+        "Xuehai Tang",
+        "Biyu Zhou",
+        "Wenjie Xiao",
+        "Jizhong Han",
+        "Songlin Hu"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-06T07:40:14Z",
+      "updated": "2026-12-06T07:40:14Z",
+      "announced_date": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "comment": "94 pages, including appendices",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09477v1",
+        "pdf": "https://arxiv.org/pdf/2612.09477v1",
+        "html": "https://arxiv.org/html/2612.09477"
+      },
+      "score": 15,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.09438",
+      "title": "Forensic Localization in LLM Multi-Agent Systems",
+      "abstract": "LLM-based multi-agent systems extend single agents with role specialization and inter-agent communication, but they also expand the attack surface: an attacker can compromise an externally writable module of one agent, and the malicious payload may propagate across communication hops before some downstream agent invokes an attacker-chosen tool. Existing defenses against such attacks can often be circumvented by stronger or adaptive attacks, which motivates a complementary forensic capability that traces an incorrect tool invocation back to its root cause. We formulate this task as three-level forensic localization, where the goal is to jointly identify the source agent that the attacker compromises, the specific module of this agent that is exploited, and the exact units inside this module carrying the malicious payload. To enable systematic evaluation, we construct MAFL-Bench, the first forensic localization benchmark for LLM-based multi-agent systems, which spans three application scenarios, four communication structures, and twelve attack instances, with 21,200 interaction logs annotated at the agent, module, and unit levels. We further propose MATracer, a black-box forensic framework that resolves the three-level attribution through a coarse-to-fine cascade driven by log-likelihood queries on a proxy LLM, progressively localizing the source agent, the compromised module, and the contaminated units. Extensive experiments show that MATracer accurately localizes the attack across diverse multi-agent settings, outperforms ten baselines on nearly every configuration and attack, and remains robust under adaptive attacks. Our code and data are available at https://github.com/kalis757/MAFL-Bench.",
+      "authors": [
+        "Anjun Gao",
+        "Yueyang Quan",
+        "Yufei Xia",
+        "Zhuqing Liu",
+        "Minghong Fang"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.DC",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-06T06:19:01Z",
+      "updated": "2026-12-06T06:19:01Z",
+      "announced_date": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "comment": "To appear in NeurIPS 2026. Project page: https://minghongfang.com/paper/matracer/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09438v1",
+        "pdf": "https://arxiv.org/pdf/2612.09438v1",
+        "html": "https://arxiv.org/html/2612.09438"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use",
+        "multi-agent",
+        "safety"
+      ],
+      "field": "multi-agent",
+      "citations": 0
+    },
+    {
+      "id": "2612.09395",
+      "title": "TradeCraft: What Decision Processes Set Profitable Trading Agents Apart?",
+      "abstract": "As large language models (LLMs) increasingly operate through agent harnesses that support planning, tool use, and long-horizon execution, evaluating models through static financial tasks provides an incomplete account of their decision-making capabilities. We introduce TradeCraft, a benchmark for evaluating LLM agents as financial decision makers under modern, general-purpose agent harnesses. Beyond realized returns, we propose CREDO (Contrastive Rubrics from Ex-post Decision Outcomes), which automatically induces process-evaluation criteria by contrasting trajectories that face identical market conditions but realize different outcomes. Our experiments demonstrate that it generalizes reliably across stocks, harnesses, models and markets, making it a reasonable proxy for outcome-based evaluation. We evaluate seven frontier models across three agent harnesses, yielding 21 model-harness systems on 100 tickers, 2,100 complete trajectories, and 18,837 allocation decisions. Overall, Claude Opus 4.8 with OpenClaw achieves the best performance, with particularly strong advantages over other model-harness combinations in dynamic risk management. Finally, we demonstrate that the CREDO-derived rubrics can be converted into actionable behavioral guidance, yielding higher average returns for previously unseen model families in a distinct market.",
+      "authors": [
+        "Zhengnan Guo",
+        "Yanmei Gu",
+        "Chikang Wang",
+        "Liangyu Zha",
+        "Yongzhen Guo",
+        "Fei Tan"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-06T04:52:10Z",
+      "updated": "2026-12-06T04:52:10Z",
+      "announced_date": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09395v1",
+        "pdf": "https://arxiv.org/pdf/2612.09395v1",
+        "html": "https://arxiv.org/html/2612.09395"
+      },
+      "score": 14,
+      "tags": [
+        "tool-use",
+        "safety",
+        "planning"
+      ],
+      "field": "safety",
+      "citations": 0
+    },
+    {
+      "id": "2612.09305",
+      "title": "BranchBenchV2 for Agentic Data Workloads",
+      "abstract": "Autonomous agents increasingly modify databases while executing tasks. They explore alternative courses of action, make speculative changes, and can introduce errors. These behaviors create workloads centered on managing alternative database states, placing new demands on existing systems and motivating new data management architectures. Conventional benchmarks largely assume a single evolving database state, limiting their ability to assess these workloads or guide the development of systems that support them. We present BranchBenchV2, a benchmark for database branching in agentic workloads. A common Git-like API exposes branch and data operations across all evaluated backends. An end-to-end macrobenchmark instantiates six representative scenarios spanning agent training, context management, multi-agent collaboration, software development, incident recovery, and data pipelines. It assesses workflow correctness, wall-clock elapsed time, and resource usage. Controlled microbenchmarks over the same interface measure individual branch and data operation costs. We evaluate seven branchable OLTP and HTAP systems from industry and academia. Our evaluation reveals substantial differences in branching semantics and performance. It also shows that fast branch creation alone does not establish suitability for agent workloads: history manipulation, reconciliation, and ordinary data processing all determine end-to-end cost and correctness.",
+      "authors": [
+        "Elaine Ang",
+        "Sam Weldon",
+        "In Keun Kim",
+        "Dhiaa Mejdi",
+        "Hamdaan Fysudeen",
+        "Haonan Wang",
+        "Kostis Kaffes",
+        "Eugene Wu"
+      ],
+      "categories": [
+        "cs.DB"
+      ],
+      "primary_category": "cs.DB",
+      "published": "2026-12-06T01:48:49Z",
+      "updated": "2026-12-06T01:48:49Z",
+      "announced_date": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.09305v1",
+        "pdf": "https://arxiv.org/pdf/2612.09305v1",
+        "html": "https://arxiv.org/html/2612.09305"
+      },
+      "score": 15,
+      "tags": [
+        "multi-agent"
+      ],
+      "field": "multi-agent",
+      "citations": 0
+    }
+  ]
+}
