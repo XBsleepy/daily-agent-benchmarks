@@ -1,10 +1,16 @@
 {
   "date": "2026-12-07",
-  "count": 8,
+  "count": 11,
   "report": {
     "date": "2026-12-07",
-    "count": 8,
+    "count": 11,
     "themes": [
+      {
+        "id": "planning",
+        "count": 4,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
       {
         "id": "coding",
         "count": 4,
@@ -12,51 +18,45 @@
         "zh": "代码智能体"
       },
       {
-        "id": "planning",
-        "count": 3,
-        "en": "Planning / reasoning",
-        "zh": "规划 / 推理"
+        "id": "tool-use",
+        "count": 2,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "multi-agent",
+        "count": 2,
+        "en": "Multi-agent",
+        "zh": "多智能体"
+      },
+      {
+        "id": "embodied",
+        "count": 2,
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
+      },
+      {
+        "id": "safety",
+        "count": 2,
+        "en": "Safety",
+        "zh": "安全"
+      },
+      {
+        "id": "multimodal",
+        "count": 2,
+        "en": "Multimodal",
+        "zh": "多模态"
       },
       {
         "id": "memory",
         "count": 2,
         "en": "Memory",
         "zh": "记忆"
-      },
-      {
-        "id": "embodied",
-        "count": 1,
-        "en": "Embodied / robotics",
-        "zh": "具身 / 机器人"
-      },
-      {
-        "id": "multimodal",
-        "count": 1,
-        "en": "Multimodal",
-        "zh": "多模态"
-      },
-      {
-        "id": "safety",
-        "count": 1,
-        "en": "Safety",
-        "zh": "安全"
-      },
-      {
-        "id": "research",
-        "count": 1,
-        "en": "Research agents",
-        "zh": "科研智能体"
-      },
-      {
-        "id": "multi-agent",
-        "count": 1,
-        "en": "Multi-agent",
-        "zh": "多智能体"
       }
     ],
     "en": {
-      "headline": "8 new agent benchmarks",
-      "summary": "On December 7, 2026, arXiv listed 8 new agent benchmarks. Work clustered around Coding agents (4), Planning / reasoning (3), Memory (2), and Embodied / robotics (1).",
+      "headline": "11 new agent benchmarks",
+      "summary": "On December 7, 2026, arXiv listed 11 new agent benchmarks. Work clustered around Planning / reasoning (4), Coding agents (4), Tool use (2), and Multi-agent (2).",
       "highlights": [
         {
           "id": "2612.10624",
@@ -64,20 +64,20 @@
           "blurb": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause."
         },
         {
+          "id": "2612.11965",
+          "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+          "blurb": "Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision."
+        },
+        {
           "id": "2612.10395",
           "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
           "blurb": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow."
-        },
-        {
-          "id": "2612.10299",
-          "title": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
-          "blurb": "LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted."
         }
       ]
     },
     "zh": {
-      "headline": "新增 8 篇 Agent Benchmark",
-      "summary": "2026年12月7日，arXiv 新增 8 篇 Agent Benchmark。当日主题集中在代码智能体（4）、规划 / 推理（3）、记忆（2）、具身 / 机器人（1）。",
+      "headline": "新增 11 篇 Agent Benchmark",
+      "summary": "2026年12月7日，arXiv 新增 11 篇 Agent Benchmark。当日主题集中在规划 / 推理（4）、代码智能体（4）、工具使用（2）、多智能体（2）。",
       "highlights": [
         {
           "id": "2612.10624",
@@ -85,19 +85,122 @@
           "blurb": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause."
         },
         {
+          "id": "2612.11965",
+          "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+          "blurb": "Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision."
+        },
+        {
           "id": "2612.10395",
           "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
           "blurb": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow."
-        },
-        {
-          "id": "2612.10299",
-          "title": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
-          "blurb": "LiDAR-based digitization of buildings and indoor spaces often leaves glass and reflective metal structures missing or distorted."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.12131",
+      "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+      "abstract": "Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a call four times in five is not usable, and the values it writes through its tools matter as much as what it says. Cekura Bench covers 82 scenarios in two workflows, clinic scheduling and a compliance-heavy Medicare intake line. Each is a live multi-turn audio call against an agent whose tools are mock backends, so the arguments it passes are graded exactly. Interruptions, silences and noise are attached to lines of the caller's conditional script rather than to times, so a given event is scheduled at the same point in the dialogue for every system. An audit of recordings and transcripts found the scripted interruption, silence or cough executed in 460 of 468 calls. A scenario counts only when all three of its independent calls pass an outcome judge, a deterministic tool-call check and an infrastructure check (pass^3). We evaluate 11 realtime speech configurations and a cascaded reference in one shared open-source agent, over 2,952 calls. Three configurations passing 80 to 92% of scheduling scenarios on every attempt pass 4 to 9% of Medicare scenarios, and on Medicare 86% of the realtime configurations' failed calls are calls the outcome judge accepted and the tool check rejected. With a three-second pause inside a spoken phone number, 16 of 36 calls send a different number to the lookup tool, while most other scripted events co-occur with few failures. Against a cascaded reference, three realtime configurations are within statistical noise, one of them (a system we reran) numerically ahead, and the other eight score significantly lower (seven after a Holm correction). Test cases, agent code and recordings of every call are public.",
+      "authors": [
+        "Cekura Team",
+        "Dileep Chagam",
+        "Luis Ojeda Aguiar",
+        "Shashij Gupta"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-07T21:49:13Z",
+      "updated": "2026-12-07T21:49:13Z",
+      "announced_date": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "comment": "24 pages, 5 figures. Test cases, agent code, recordings, transcripts and per-call scores: https://benchmarks.cekura.ai",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.12131v1",
+        "pdf": "https://arxiv.org/pdf/2612.12131v1",
+        "html": "https://arxiv.org/html/2612.12131"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use",
+        "conversation"
+      ],
+      "field": "conversation",
+      "citations": 0
+    },
+    {
+      "id": "2612.12106",
+      "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments",
+      "abstract": "Multi-agent robotic systems offer a promising approach to search and rescue in indoor fires, yet their systematic design and evaluation remain challenging. Real-fire experiments are dangerous, expensive, and difficult to reproduce, while existing embodied navigation benchmarks primarily target single-agent tasks in static, hazard-free environments. To address this gap, we present FireNav, the first physics-grounded benchmark for cooperative multi-agent navigation in dynamic indoor fire environments. Its underlying infrastructure, FireWorld, automatically transforms static 3D scenes into configurable and reproducible fire environments through semantic scenario generation and lightweight physics-inspired hazard propagation, coupling evolving hazards with multimodal sensor observations. Model calibration, physical validation, and decoupled hazard propagation balance physical fidelity and computational efficiency. A category-extensible task construction pipeline enables 1,623 ObjectNav and PersonNav episodes across 36 indoor scenes. FireNav further provides a unified hazard-aware navigation framework integrating multimodal perception, hazard estimation, and risk-aware cooperative planning, with standardized evaluation protocols. Evaluations show that dynamic fire reduces the Success Rate (SR) and Success weighted by Path Length (SPL) of conventional navigation by 39.1% and 31.2%, respectively. Under the same conditions, FireNav improves SR and SPL by 49.5% and 31.6% on average, while reducing Average Hazard Exposure (AHE) and Severe Hazard Exposure Rate (SHER) by 13.2% and 11.2%. Experiments across diverse scenes, fire conditions, and team sizes assess robustness, while deployment on two physical quadruped robots demonstrates the feasibility of cooperative navigation under simulated fire hazards. Dataset, code, and demonstrations are available at https://firenav.github.io/.",
+      "authors": [
+        "Shengding Liu",
+        "Bangguo Yu",
+        "Jie Ma",
+        "Ming Cao",
+        "Yi Zhu",
+        "Qiben Yan"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-07T21:26:40Z",
+      "updated": "2026-12-07T21:26:40Z",
+      "announced_date": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.12106v1",
+        "pdf": "https://arxiv.org/pdf/2612.12106v1",
+        "html": "https://arxiv.org/html/2612.12106"
+      },
+      "score": 16,
+      "tags": [
+        "multi-agent",
+        "embodied",
+        "safety",
+        "planning",
+        "multimodal"
+      ],
+      "field": "multi-agent",
+      "citations": 0
+    },
+    {
+      "id": "2612.11965",
+      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+      "abstract": "Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow. Mortgage-Bench is a synthetic benchmark of 150 cases across FHA, VA, USDA, jumbo, and DSCR loans at three difficulty levels. The agent completes and cites an application, reconciles conflicts, flags risks, assesses readiness, and recommends Approve, Suspend, or Deny. Six weighted components give a score from 0 to 1; a wrong decision caps the score at 0.50, and a case passes at 0.80. With three tries per case and the standard prompt, which states few of the synthetic program thresholds that set the gold decisions and asks agents to prefer Suspend, Claude Sonnet 5.5 and GPT-5.6 Luna passed about 38% of attempts and Gemini 3.8 Flash passed none. A document heuristic with no language model, which applies those thresholds, chose the right decision in 97 of 150 cases, more than any model under that prompt, yet passed none. With the thresholds and decision policy in the prompt, Sonnet 5.5 and Luna passed 74.7% and 70.7% of attempts and chose the right decision in 87-88%, above the heuristic; Gemini 3.8 Flash reached 91% decision accuracy but still passed none. In every run, agents were better at extraction and citation than at readiness. We report pass rate and decision accuracy as the primary metrics.",
+      "authors": [
+        "Nathan Sekar",
+        "João Aires de Matos",
+        "Michael Vandi"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-07T19:22:25Z",
+      "updated": "2026-12-07T19:22:25Z",
+      "announced_date": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "comment": "13 pages, 16 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.11965v1",
+        "pdf": "https://arxiv.org/pdf/2612.11965v1",
+        "html": "https://arxiv.org/html/2612.11965"
+      },
+      "score": 20,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
     {
       "id": "2612.10884",
       "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",

@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-08",
+  "count": 5,
+  "report": {
+    "date": "2026-12-08",
+    "count": 5,
+    "themes": [
+      {
+        "id": "tool-use",
+        "count": 4,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "planning",
+        "count": 2,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
+        "id": "science",
+        "count": 2,
+        "en": "Science lab",
+        "zh": "科学实验"
+      },
+      {
+        "id": "multimodal",
+        "count": 1,
+        "en": "Multimodal",
+        "zh": "多模态"
+      }
+    ],
+    "en": {
+      "headline": "5 new agent benchmarks",
+      "summary": "On December 8, 2026, arXiv listed 5 new agent benchmarks. Work clustered around Tool use (4), Planning / reasoning (2), Science lab (2), and Multimodal (1).",
+      "highlights": [
+        {
+          "id": "2612.12986",
+          "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+          "blurb": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions."
+        },
+        {
+          "id": "2612.12808",
+          "title": "vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions",
+          "blurb": "Volume electron microscopy (vEM) enables large-scale three-dimensional imaging of cells and tissues at nanometer resolution, yet extracting biological insight still requires expert workflows that connect reconstruction…"
+        },
+        {
+          "id": "2612.13699",
+          "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+          "blurb": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI)."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 5 篇 Agent Benchmark",
+      "summary": "2026年12月8日，arXiv 新增 5 篇 Agent Benchmark。当日主题集中在工具使用（4）、规划 / 推理（2）、科学实验（2）、多模态（1）。",
+      "highlights": [
+        {
+          "id": "2612.12986",
+          "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+          "blurb": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions."
+        },
+        {
+          "id": "2612.12808",
+          "title": "vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions",
+          "blurb": "Volume electron microscopy (vEM) enables large-scale three-dimensional imaging of cells and tissues at nanometer resolution, yet extracting biological insight still requires expert workflows that connect reconstruction…"
+        },
+        {
+          "id": "2612.13699",
+          "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+          "blurb": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI)."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.13699",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.",
+      "authors": [
+        "Xiaoyu Liu",
+        "Yongdong Luo",
+        "Yuhao Chen",
+        "YiFan Zhang",
+        "Minghua Wu",
+        "Xiawu Zheng",
+        "Yibo Hu",
+        "Meiguang Jin",
+        "Chaoyou Fu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-08T18:59:53Z",
+      "updated": "2026-12-08T18:59:53Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "Accepted to AAAI 2027. Project page: https://lxysl.github.io/TWMI-Bench/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.13699v1",
+        "pdf": "https://arxiv.org/pdf/2612.13699v1",
+        "html": "https://arxiv.org/html/2612.13699"
+      },
+      "score": 20,
+      "tags": [
+        "tool-use",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
+    {
+      "id": "2612.13502",
+      "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "abstract": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in life sciences, chemistry and materials, clinical and population health, physics, mathematics, and neuroscience. We chose fields with a large volume of computational research whose results can be verified against ground truth. The agent receives the group's inputs (raw instrument files, public data or a simulator), domain-specific software and a time limit, and chooses its own method. A verifier reruns the agent's code and compares the outputs with sealed references, using expert-validated outcome checks. Every task with a known answer has a reference solution that reaches it from the same inputs and tools. Of seven frontier models, the best passes 24.3% of single attempts, and 31 tasks are passed by none. The models mostly process the raw data and run the scientific software correctly. They fail at scientific reasoning, the chain of decisions that turns processed data into a correct result, which is the core skill the benchmark measures. In two cases agents produced results the contributing experts did not have. One corrected the experts' own reference. It found a magnetic ground state for a uranium nitride lower in energy than the one the reference used, and we replaced the reference after reproducing it. Another reproduced 4 of 6 target patterns in a human heart-cell model, in one unattended 8-hour run, on a problem that the lab which posed it has not solved. We release the tasks, verifier outputs and review records, and invite the scientific community to contribute tasks from their own fields.",
+      "authors": [
+        "Guangze Luo",
+        "Weijun Luo",
+        "Ying Wang",
+        "Rui Duan",
+        "Zhi Yu",
+        "Liangbo Liang",
+        "Jikai Liu",
+        "Chen Yang",
+        "Xiaodong An",
+        "Almir Aljović",
+        "Benyuan Liu",
+        "Yilin Zhao",
+        "Zeru Zhu",
+        "Yidong Zhou",
+        "Xingjian Hu",
+        "Linke Li",
+        "Qiayi Zha",
+        "Xinyu Wang",
+        "Haodong Tian",
+        "Mikael Toye",
+        "Bethany Barnwell",
+        "Yung-Ying Chen",
+        "Jingyun Yang",
+        "Nicholas Zahn",
+        "Xiaokai Zhu",
+        "Hang Ren",
+        "Darius Peteleaza",
+        "Arpad Gellert",
+        "Tyler Williams",
+        "Grant McNamara",
+        "Jing Tang",
+        "Haozhe Wang",
+        "Xi Ling",
+        "Xiuquan Zhou",
+        "Ji Liu",
+        "Lav Varshney",
+        "Min Yun",
+        "Audrey Sederberg",
+        "Elizabeth Cherry",
+        "Flavio Fenton",
+        "Bo Yuan",
+        "Na Li",
+        "Huan Zhao",
+        "Ying Liu",
+        "Tu Trinh",
+        "Razvan Dumitru",
+        "Jimmy Feng",
+        "Corey Hu",
+        "Minglai Yang",
+        "Renxiong Wang",
+        "Yuan",
+        "Xue",
+        "Mohamed Elfeki"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-08T16:58:42Z",
+      "updated": "2026-12-08T16:58:42Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.13502v1",
+        "pdf": "https://arxiv.org/pdf/2612.13502v1",
+        "html": "https://arxiv.org/html/2612.13502"
+      },
+      "score": 18,
+      "tags": [
+        "tool-use",
+        "planning",
+        "science"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.12986",
+      "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+      "abstract": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifacts in this stream, such as a gap while a vessel sits idle, routinely resemble genuine anomalies. Mistaking one for the other raises false alarms until real anomalies go unnoticed. Existing maritime language models answer questions over cleaned or prepared data, and general agent benchmarks score task completion. Whether an agent can tell the two apart over raw AIS has not been tested. We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. Its 380 cases are drawn from one year of real vessel traffic, with each case spanning up to several days. The records stay hidden behind callable tools, scoring covers the tool-use process as well as the answer, and three levels separate perception, judgment, and action on the same evidence. Evaluating 17 models from nine providers, we find the failure lies in judgment, not grounding: grounding accuracy reaches 79% to 100% for most models, yet judgment accuracy stays at 45% to 62%. The dominant failure is over-escalation. Of the 17 models, the 16 that use the tools all label benign cases as anomalies, on a median of 87% of the benign controls, including the two most accurate. Given no evidence, all 17 abstain, yet given benign evidence the tool-using models escalate, treating the presence of a gap as the presence of an anomaly. Finally, two domain experts on the same cases make this mistake far less often. Our findings provide an empirical baseline for understanding and mitigating over-escalation, and we release MariBench for the development of agents with calibrated judgment.",
+      "authors": [
+        "He Lu",
+        "Zhiren Gong",
+        "Fuyao Zhang",
+        "Tianbing Xia",
+        "Yufan Huang",
+        "Wei Yang Bryan Lim",
+        "Ran Yan"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-08T11:39:00Z",
+      "updated": "2026-12-08T11:39:00Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "14 pages, 5 figures. Accepted at AAAI-27. Code: https://github.com/luhe-research/MariBench",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.12986v1",
+        "pdf": "https://arxiv.org/pdf/2612.12986v1",
+        "html": "https://arxiv.org/html/2612.12986"
+      },
+      "score": 22,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.12808",
+      "title": "vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions",
+      "abstract": "Volume electron microscopy (vEM) enables large-scale three-dimensional imaging of cells and tissues at nanometer resolution, yet extracting biological insight still requires expert workflows that connect reconstruction, measurement, and analysis. Existing benchmarks mainly use metrics such as Dice or variation of information to score isolated reconstruction models, but rarely assess the measurements and analytical conclusions supported by their outputs. Such evaluations cannot readily identify where a workflow fails or whether its outputs support the intended scientific analysis, limiting their value for assessing and improving agents. To address this gap, we introduce vEM-Bench, a benchmark with 235 tasks from 16 data sources spanning five structural categories, including neurons, mitochondria, and synapses. Given a structured query, volumetric data, and metadata, an agent must autonomously reconstruct structures, compute measurements, and produce evidence-supported findings. A multidimensional evidence-chain protocol evaluates reconstruction, measurement fidelity, evidence judgment, and operational reliability through ten capability axes. Across 12 configurations covering six model families and seven harnesses, we find shortcomings in operational reliability and scientific validity, with particularly weak three-dimensional reconstruction of synapses. Compared with human expert workflows, agents still need to improve task planning, tool selection, and data processing tailored to the analysis goals. https://github.com/fenglingbai/vEM-Bench.",
+      "authors": [
+        "Jinyue Guo",
+        "Yanchao Zhang",
+        "Hao Zhai",
+        "Juntao Deng",
+        "Zicheng Zhang",
+        "Hua Han",
+        "Chunfeng Song",
+        "Chi Zhang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-08T09:30:39Z",
+      "updated": "2026-12-08T09:30:39Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.12808v1",
+        "pdf": "https://arxiv.org/pdf/2612.12808v1",
+        "html": "https://arxiv.org/html/2612.12808"
+      },
+      "score": 22,
+      "tags": [
+        "tool-use",
+        "planning",
+        "science"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.12320",
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "abstract": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine models incur economic loss even in genuine settings. Together, our results highlight the importance of studying the economic security of business agents as a distinct challenge, involving both failure to successfully accomplish business tasks and falling victim to adversarial business interactions.",
+      "authors": [
+        "Samuele Marro",
+        "Vittorio Rivabella",
+        "Marcello Politi",
+        "Samir Salman",
+        "Davide Crapis",
+        "Federico Bianchi",
+        "Philip Torr"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-08T02:02:54Z",
+      "updated": "2026-12-08T02:02:54Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.12320v1",
+        "pdf": "https://arxiv.org/pdf/2612.12320v1",
+        "html": "https://arxiv.org/html/2612.12320"
+      },
+      "score": 18,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    }
+  ]
+}
