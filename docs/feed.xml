@@ -5,7 +5,18 @@
   <link href="https://xbsleepy.github.io/daily-agent-benchmarks/" />
   <link rel="self" href="https://xbsleepy.github.io/daily-agent-benchmarks/feed.xml" />
   <id>https://xbsleepy.github.io/daily-agent-benchmarks/</id>
-  <updated>2026-12-10T04:58:19Z</updated>
+  <updated>2026-12-10T14:50:07Z</updated>
+  <entry>
+    <title>Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.15352.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.15352v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.15352.html</id>
+    <published>2026-12-09T17:36:59Z</published>
+    <updated>2026-12-09T17:36:59Z</updated>
+    <author><name>Jiaji Deng</name></author><author><name>Hao Chen</name></author><author><name>Yue Wu</name></author><author><name>Zhaoyang Liu</name></author><author><name>Bolin Ding</name></author>
+    <category term="Work / office" />
+    <summary>Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.</summary>
+  </entry>
   <entry>
     <title>CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.15236.html" />
@@ -544,16 +555,5 @@
     <author><name>Jiale Liu</name></author><author><name>Guanguan Ke</name></author><author><name>Shaokun Zhang</name></author><author><name>Xinchen Zhang</name></author><author><name>Huazheng Wang</name></author><author><name>Qingyun Wu</name></author>
     <category term="General" />
     <summary>Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, while an isolated rule-based verifier grades true-scale geometry and unseen load checks. We ground 200 public tasks in real industrial parts and published standards, perturbing dimensions to limit reliance on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM agents, finding that the strongest achieves 75.0% overall and different model families lead two different tracks. Trajectory analysis further reveals that dense drawings remain hard despite 3D rendering, whereas design agents overfit in-loop checks and fail the final judge. These findings provide practical guidance for the broader research community.</summary>
-  </entry>
-  <entry>
-    <title>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.05675.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.05675v1" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.05675.html</id>
-    <published>2026-12-03T13:26:12Z</published>
-    <updated>2026-12-03T13:26:12Z</updated>
-    <author><name>Tong Zheng</name></author><author><name>Yanshuo Chen</name></author><author><name>Xidong Wu</name></author><author><name>Zheng Zhang</name></author><author><name>Ruoqiao Wei</name></author><author><name>Meiqi Guo</name></author><author><name>Huiwen Bao</name></author><author><name>Rui Liu</name></author><author><name>Yisi Liu</name></author><author><name>Hance Su</name></author>
-    <category term="Coding / SWE" />
-    <summary>Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the \emph{open-book} setting and without access to those databases in the \emph{closed-book} setting. The best agents, Fable 5.2, achieve a mean GDT\_TS of 56.9 in the open-book setting and 24.1 in the closed-book setting. With database access, agents approach AlphaFold~3 on targets with close structural templates, while their mean GDT\_TS falls below half of AlphaFold~3&#x27;s on targets for which template search finds no match. We also find that the feedback from \textit{Rosetta} and the traditional force field barely outperforms random guessing when selecting the better of two attempts by the same agent during a session. Together, these results show that we have totally underestimated the power of coding agents on protein folding.</summary>
   </entry>
 </feed>

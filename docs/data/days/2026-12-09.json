@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
-  "count": 5,
+  "count": 6,
   "report": {
     "date": "2026-12-09",
-    "count": 5,
+    "count": 6,
     "themes": [
       {
         "id": "tool-use",
@@ -12,51 +12,51 @@
         "zh": "工具使用"
       },
       {
+        "id": "conversation",
+        "count": 2,
+        "en": "Dialogue / customer",
+        "zh": "对话 / 客服"
+      },
+      {
+        "id": "multimodal",
+        "count": 2,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
         "id": "computer-use",
         "count": 2,
         "en": "Computer use",
         "zh": "计算机使用"
       },
       {
-        "id": "conversation",
+        "id": "embodied",
         "count": 1,
-        "en": "Dialogue / customer",
-        "zh": "对话 / 客服"
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
       },
       {
-        "id": "multimodal",
+        "id": "memory",
         "count": 1,
-        "en": "Multimodal",
-        "zh": "多模态"
+        "en": "Memory",
+        "zh": "记忆"
+      },
+      {
+        "id": "workplace",
+        "count": 1,
+        "en": "Work / office",
+        "zh": "职场 / 办公"
       },
       {
         "id": "safety",
         "count": 1,
         "en": "Safety",
         "zh": "安全"
-      },
-      {
-        "id": "science",
-        "count": 1,
-        "en": "Science lab",
-        "zh": "科学实验"
-      },
-      {
-        "id": "gui",
-        "count": 1,
-        "en": "GUI agents",
-        "zh": "GUI 智能体"
-      },
-      {
-        "id": "coding",
-        "count": 1,
-        "en": "Coding agents",
-        "zh": "代码智能体"
       }
     ],
     "en": {
-      "headline": "5 new agent benchmarks",
-      "summary": "On December 9, 2026, arXiv listed 5 new agent benchmarks. Work clustered around Tool use (3), Computer use (2), Dialogue / customer (1), and Multimodal (1).",
+      "headline": "6 new agent benchmarks",
+      "summary": "On December 9, 2026, arXiv listed 6 new agent benchmarks. Work clustered around Tool use (3), Dialogue / customer (2), Multimodal (2), and Computer use (2).",
       "highlights": [
         {
           "id": "2612.14340",
@@ -76,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 5 篇 Agent Benchmark",
-      "summary": "2026年12月9日，arXiv 新增 5 篇 Agent Benchmark。当日主题集中在工具使用（3）、计算机使用（2）、对话 / 客服（1）、多模态（1）。",
+      "headline": "新增 6 篇 Agent Benchmark",
+      "summary": "2026年12月9日，arXiv 新增 6 篇 Agent Benchmark。当日主题集中在工具使用（3）、对话 / 客服（2）、多模态（2）、计算机使用（2）。",
       "highlights": [
         {
           "id": "2612.14340",
@@ -98,6 +98,44 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.15352",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+      "authors": [
+        "Jiaji Deng",
+        "Hao Chen",
+        "Yue Wu",
+        "Zhaoyang Liu",
+        "Bolin Ding"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09T17:36:59Z",
+      "updated": "2026-12-09T17:36:59Z",
+      "announced_date": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "comment": "Project Page: www.robot-daily-exam.com",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.15352v1",
+        "pdf": "https://arxiv.org/pdf/2612.15352v1",
+        "html": "https://arxiv.org/html/2612.15352"
+      },
+      "score": 9,
+      "tags": [
+        "embodied",
+        "memory",
+        "conversation",
+        "multimodal",
+        "workplace"
+      ],
+      "field": "workplace",
+      "citations": 0
+    },
     {
       "id": "2612.15236",
       "title": "CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures",
