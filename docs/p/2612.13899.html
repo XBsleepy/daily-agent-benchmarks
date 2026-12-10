@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs…" />
+    <meta name="keywords" content="Embodied / robotics, Coding agents, Safety, agent benchmark, LLM agent, arXiv, 2612.13899" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13899.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13899.html" />
+    <meta property="article:published_time" content="2026-12-08T19:25:34Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+  "name": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+  "abstract": "Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. However, this emerging programming paradigm introduces a new security risk: attacks against a temporary software-development agent can produce persistent, safety-critical defects in autonomous physical systems, even when the generated programs complete their assigned tasks. Such defects can arise from tampered information encountered during development. Alternatively, discrepancies between development and adversarial deployment environments can also invalidate program assumptions, leading to unsafe robotic behavior. Existing works evaluate task completion, robotic model safety, or coding-agent security in software environments. However, they overlook how attacks during program development or physical deployment compromise the safety of autonomously executed robot programs. We present CaP-Safe, an adversarial robustness benchmark with 11 manipulation tasks in Isaac Sim, each pairing a task objective with a physical safety-protected property grounded in ISO-12100. Each task is evaluated: under no attack, under the development attack (on textual context or simulated scene), and under the deployment attack (on its environment). Across eight agentic models from three providers, the mean safety score falls by 28% under development attacks and 32% under deployment attacks. We further find that attacked programs rarely carry their defects to a new embodiment, but pass them to a VLA policy through the training data they generate. Our findings demonstrate that task success does not guarantee physical safety, highlighting the need to evaluate robot safety throughout the development-to-deployment pipeline.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zijian Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhen Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhongshu Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Sandeep Pisharody"
+    }
+  ],
+  "datePublished": "2026-12-08T19:25:34Z",
+  "dateModified": "2026-12-08T19:25:34Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13899.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13899.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.13899v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.13899"
+  },
+  "keywords": [
+    "Embodied / robotics",
+    "Coding agents",
+    "Safety",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Embodied / robotics"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.13899v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.13899"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs</h1>
+        <div class="meta">
+          Zijian Zhang, Zhen Zeng, Zhongshu Gu, Sandeep Pisharody
+          · 2612.13899
+          · <time datetime="2026-12-08">2026-12-08</time>
+          · Embodied / robotics
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span><span class="chip">Embodied / robotics</span><span class="chip">Safety</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. However, this emerging programming paradigm introduces a new security risk: attacks against a temporary software-development agent can produce persistent, safety-critical defects in autonomous physical systems, even when the generated programs complete their assigned tasks. Such defects can arise from tampered information encountered during development. Alternatively, discrepancies between development and adversarial deployment environments can also invalidate program assumptions, leading to unsafe robotic behavior. Existing works evaluate task completion, robotic model safety, or coding-agent security in software environments. However, they overlook how attacks during program development or physical deployment compromise the safety of autonomously executed robot programs. We present CaP-Safe, an adversarial robustness benchmark with 11 manipulation tasks in Isaac Sim, each pairing a task objective with a physical safety-protected property grounded in ISO-12100. Each task is evaluated: under no attack, under the development attack (on textual context or simulated scene), and under the deployment attack (on its environment). Across eight agentic models from three providers, the mean safety score falls by 28% under development attacks and 32% under deployment attacks. We further find that attacked programs rarely carry their defects to a new embodiment, but pass them to a VLA policy through the training data they generate. Our findings demonstrate that task success does not guarantee physical safety, highlighting the need to evaluate robot safety throughout the development-to-deployment pipeline.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.13899v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.13899v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.13899" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Embodied / robotics benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.10561.html"><strong>RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.08593.html"><strong>LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?</strong></a> <span>2026-12-05</span></li>
+          <li><a href="2612.04935.html"><strong>PingParty: Real-Time Coordination of Embodied Agent Teams</strong></a> <span>2026-12-03</span></li>
+          <li><a href="2611.41406.html"><strong>Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.40424.html"><strong>PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.37053.html"><strong>EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.37041.html"><strong>RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies</strong></a> <span>2026-11-27</span></li>
+          <li><a href="2611.31022.html"><strong>OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?</strong></a> <span>2026-11-24</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program…" />
+    <meta name="keywords" content="Coding / SWE, Coding agents, agent benchmark, LLM agent, arXiv, 2612.13254" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13254.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13254.html" />
+    <meta property="article:published_time" content="2026-12-08T14:17:54Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+  "name": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+  "abstract": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases into the 1,962 capabilities in the dataset, we measure model performance on the benchmark using the functional completion rate (FCR), the fraction of capabilities that pass all test cases. A large-scale evaluation of six frontier language models on Spec2Repo tests each model under two agent scaffolds. The best-performing model is able to solve 73.2% of the capabilities in the dataset and resolves only 8.7% of the problems. Our results show that models miss only one or two behaviors of a capability at the hand-offs between components, where in most cases the code for the requirement exists in the submission but is wrong. Agents check the correctness of the generated code using unit tests written from the same reading of the specification as the implementation, so they stop once they pass the unit tests and not when the generated code is correct.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Chuan Xiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengbo Jiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiming Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Juanxi Tian"
+    },
+    {
+      "@type": "Person",
+      "name": "Weiwei Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Bingxiang He"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongyu Xian"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhikang Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenhang Cui"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiadong Hou"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiqian Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Junming Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Tailai Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxin Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yanghao Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiahao Ni"
+    },
+    {
+      "@type": "Person",
+      "name": "Yangfu Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yanhan Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenyu Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zijian Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Kaijie Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Weidong Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Qinglong Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianle Pu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lingxiao Jing"
+    },
+    {
+      "@type": "Person",
+      "name": "Bofan Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zifan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianyi Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Baojie Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haizhao Fan"
+    },
+    {
+      "@type": "Person",
+      "name": "Fushun Cui"
+    },
+    {
+      "@type": "Person",
+      "name": "Qinlei Xie"
+    },
+    {
+      "@type": "Person",
+      "name": "De Hua"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenxu Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jianghan Shen"
+    },
+    {
+      "@type": "Person",
+      "name": "Haitian Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Mingyu Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Shanyu Rong"
+    },
+    {
+      "@type": "Person",
+      "name": "Wanhua Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhijiang Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Mouxiang Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Qi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingyuan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Wei Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Bing Zhao"
+    }
+  ],
+  "datePublished": "2026-12-08T14:17:54Z",
+  "dateModified": "2026-12-09T05:55:11Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13254.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.13254.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.13254v2"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.13254"
+  },
+  "keywords": [
+    "Coding / SWE",
+    "Coding agents",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Coding / SWE"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.13254v2"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.13254"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications</h1>
+        <div class="meta">
+          Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian, Weiwei Xu, Bingxiang He, Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, Jiadong Hou, Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, Wanhua Li, Zhijiang Guo, Mouxiang Chen, Qi Wang, Jingyuan Zhang, Wei Wang, Bing Zhao
+          · 2612.13254
+          · <time datetime="2026-12-08">2026-12-08</time>
+          · Coding / SWE
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases into the 1,962 capabilities in the dataset, we measure model performance on the benchmark using the functional completion rate (FCR), the fraction of capabilities that pass all test cases. A large-scale evaluation of six frontier language models on Spec2Repo tests each model under two agent scaffolds. The best-performing model is able to solve 73.2% of the capabilities in the dataset and resolves only 8.7% of the problems. Our results show that models miss only one or two behaviors of a capability at the hand-offs between components, where in most cases the code for the requirement exists in the submission but is wrong. Agents check the correctness of the generated code using unit tests written from the same reading of the specification as the implementation, so they stop once they pass the unit tests and not when the generated code is correct.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.13254v2" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.13254v2" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.13254" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Coding / SWE benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.14340.html"><strong>AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?</strong></a> <span>2026-12-09</span></li>
+          <li><a href="2612.10884.html"><strong>DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.10299.html"><strong>ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.10226.html"><strong>OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.07307.html"><strong>GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.06948.html"><strong>SoK: Security Benchmarking for Autonomous AI Agents</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.06816.html"><strong>Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent</strong></a> <span>2026-12-04</span></li>
+          <li><a href="2612.05675.html"><strong>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</strong></a> <span>2026-12-03</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

@@ -1,15 +1,33 @@
 {
   "date": "2026-12-08",
-  "count": 5,
+  "count": 8,
   "report": {
     "date": "2026-12-08",
-    "count": 5,
+    "count": 8,
     "themes": [
       {
         "id": "tool-use",
-        "count": 4,
+        "count": 5,
         "en": "Tool use",
         "zh": "工具使用"
+      },
+      {
+        "id": "science",
+        "count": 3,
+        "en": "Science lab",
+        "zh": "科学实验"
+      },
+      {
+        "id": "safety",
+        "count": 2,
+        "en": "Safety",
+        "zh": "安全"
+      },
+      {
+        "id": "coding",
+        "count": 2,
+        "en": "Coding agents",
+        "zh": "代码智能体"
       },
       {
         "id": "planning",
@@ -18,10 +36,10 @@
         "zh": "规划 / 推理"
       },
       {
-        "id": "science",
-        "count": 2,
-        "en": "Science lab",
-        "zh": "科学实验"
+        "id": "embodied",
+        "count": 1,
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
       },
       {
         "id": "multimodal",
@@ -31,8 +49,8 @@
       }
     ],
     "en": {
-      "headline": "5 new agent benchmarks",
-      "summary": "On December 8, 2026, arXiv listed 5 new agent benchmarks. Work clustered around Tool use (4), Planning / reasoning (2), Science lab (2), and Multimodal (1).",
+      "headline": "8 new agent benchmarks",
+      "summary": "On December 8, 2026, arXiv listed 8 new agent benchmarks. Work clustered around Tool use (5), Science lab (3), Safety (2), and Coding agents (2).",
       "highlights": [
         {
           "id": "2612.12986",
@@ -52,8 +70,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 5 篇 Agent Benchmark",
-      "summary": "2026年12月8日，arXiv 新增 5 篇 Agent Benchmark。当日主题集中在工具使用（4）、规划 / 推理（2）、科学实验（2）、多模态（1）。",
+      "headline": "新增 8 篇 Agent Benchmark",
+      "summary": "2026年12月8日，arXiv 新增 8 篇 Agent Benchmark。当日主题集中在工具使用（5）、科学实验（3）、安全（2）、代码智能体（2）。",
       "highlights": [
         {
           "id": "2612.12986",
@@ -74,6 +92,77 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.14029",
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "abstract": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings.",
+      "authors": [
+        "Yang Zhang",
+        "Chengquan Guo",
+        "Qichang Liu",
+        "Bo Li"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-08T22:07:00Z",
+      "updated": "2026-12-08T22:07:00Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.14029v1",
+        "pdf": "https://arxiv.org/pdf/2612.14029v1",
+        "html": "https://arxiv.org/html/2612.14029"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use",
+        "safety",
+        "science"
+      ],
+      "field": "science",
+      "citations": 0
+    },
+    {
+      "id": "2612.13899",
+      "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+      "abstract": "Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. However, this emerging programming paradigm introduces a new security risk: attacks against a temporary software-development agent can produce persistent, safety-critical defects in autonomous physical systems, even when the generated programs complete their assigned tasks. Such defects can arise from tampered information encountered during development. Alternatively, discrepancies between development and adversarial deployment environments can also invalidate program assumptions, leading to unsafe robotic behavior. Existing works evaluate task completion, robotic model safety, or coding-agent security in software environments. However, they overlook how attacks during program development or physical deployment compromise the safety of autonomously executed robot programs. We present CaP-Safe, an adversarial robustness benchmark with 11 manipulation tasks in Isaac Sim, each pairing a task objective with a physical safety-protected property grounded in ISO-12100. Each task is evaluated: under no attack, under the development attack (on textual context or simulated scene), and under the deployment attack (on its environment). Across eight agentic models from three providers, the mean safety score falls by 28% under development attacks and 32% under deployment attacks. We further find that attacked programs rarely carry their defects to a new embodiment, but pass them to a VLA policy through the training data they generate. Our findings demonstrate that task success does not guarantee physical safety, highlighting the need to evaluate robot safety throughout the development-to-deployment pipeline.",
+      "authors": [
+        "Zijian Zhang",
+        "Zhen Zeng",
+        "Zhongshu Gu",
+        "Sandeep Pisharody"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CR",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-08T19:25:34Z",
+      "updated": "2026-12-08T19:25:34Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.13899v1",
+        "pdf": "https://arxiv.org/pdf/2612.13899v1",
+        "html": "https://arxiv.org/html/2612.13899"
+      },
+      "score": 11,
+      "tags": [
+        "coding",
+        "embodied",
+        "safety"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
     {
       "id": "2612.13699",
       "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
@@ -193,6 +282,81 @@
         "science"
       ],
       "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.13254",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "abstract": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate code for a software repository across 150 tasks in five programming languages from a behavioral specification and an empty workspace. The test suite contains a total of 16,597 test cases to verify the correctness of a submission through the declared public interface alone, checking requirements individually and across components. Grouping the test cases into the 1,962 capabilities in the dataset, we measure model performance on the benchmark using the functional completion rate (FCR), the fraction of capabilities that pass all test cases. A large-scale evaluation of six frontier language models on Spec2Repo tests each model under two agent scaffolds. The best-performing model is able to solve 73.2% of the capabilities in the dataset and resolves only 8.7% of the problems. Our results show that models miss only one or two behaviors of a capability at the hand-offs between components, where in most cases the code for the requirement exists in the submission but is wrong. Agents check the correctness of the generated code using unit tests written from the same reading of the specification as the implementation, so they stop once they pass the unit tests and not when the generated code is correct.",
+      "authors": [
+        "Chuan Xiao",
+        "Zhengbo Jiao",
+        "Yiming Cheng",
+        "Juanxi Tian",
+        "Weiwei Xu",
+        "Bingxiang He",
+        "Hongyu Xian",
+        "Zhikang Chen",
+        "Chenhang Cui",
+        "Rui Huang",
+        "Jiadong Hou",
+        "Zhiqian Li",
+        "Junming Liu",
+        "Tailai Chen",
+        "Yuxin Tang",
+        "Yanghao Zhou",
+        "Jiahao Ni",
+        "Yangfu Li",
+        "Yanhan Zhou",
+        "Chenyu Liu",
+        "Zijian Zhou",
+        "Kaijie Zhang",
+        "Weidong Tang",
+        "Xin Yan",
+        "Qinglong Wang",
+        "Tianle Pu",
+        "Lingxiao Jing",
+        "Bofan Zhu",
+        "Zifan Zhang",
+        "Tianyi Jiang",
+        "Baojie Wang",
+        "Haizhao Fan",
+        "Fushun Cui",
+        "Qinlei Xie",
+        "De Hua",
+        "Chenxu Zhang",
+        "Jianghan Shen",
+        "Haitian Li",
+        "Mingyu Luo",
+        "Shanyu Rong",
+        "Wanhua Li",
+        "Zhijiang Guo",
+        "Mouxiang Chen",
+        "Qi Wang",
+        "Jingyuan Zhang",
+        "Wei Wang",
+        "Bing Zhao"
+      ],
+      "categories": [
+        "cs.SE"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-08T14:17:54Z",
+      "updated": "2026-12-09T05:55:11Z",
+      "announced_date": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "comment": "41 pages, 15 figures, 13 tables. Project page: https://openenvision.github.io/Spec2Repo",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.13254v2",
+        "pdf": "https://arxiv.org/pdf/2612.13254v2",
+        "html": "https://arxiv.org/html/2612.13254"
+      },
+      "score": 14,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
       "citations": 0
     },
     {
