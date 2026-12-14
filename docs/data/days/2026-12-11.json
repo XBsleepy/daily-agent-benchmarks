@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-11",
+  "count": 6,
+  "report": {
+    "date": "2026-12-11",
+    "count": 6,
+    "themes": [
+      {
+        "id": "multimodal",
+        "count": 3,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
+        "id": "coding",
+        "count": 2,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "memory",
+        "count": 2,
+        "en": "Memory",
+        "zh": "记忆"
+      },
+      {
+        "id": "multi-agent",
+        "count": 1,
+        "en": "Multi-agent",
+        "zh": "多智能体"
+      },
+      {
+        "id": "planning",
+        "count": 1,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
+        "id": "safety",
+        "count": 1,
+        "en": "Safety",
+        "zh": "安全"
+      }
+    ],
+    "en": {
+      "headline": "6 new agent benchmarks",
+      "summary": "On December 11, 2026, arXiv listed 6 new agent benchmarks. Work clustered around Multimodal (3), Coding agents (2), Memory (2), and Multi-agent (1).",
+      "highlights": [
+        {
+          "id": "2612.19026",
+          "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+          "blurb": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user."
+        },
+        {
+          "id": "2612.18102",
+          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "blurb": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing sy…"
+        },
+        {
+          "id": "2612.18048",
+          "title": "Benchmarking Agentic Protein Design across Model Development and Candidate Screening",
+          "blurb": "Building a specialized protein design model and deciding which candidates to test are distinct capabilities."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 6 篇 Agent Benchmark",
+      "summary": "2026年12月11日，arXiv 新增 6 篇 Agent Benchmark。当日主题集中在多模态（3）、代码智能体（2）、记忆（2）、多智能体（1）。",
+      "highlights": [
+        {
+          "id": "2612.19026",
+          "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+          "blurb": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user."
+        },
+        {
+          "id": "2612.18102",
+          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "blurb": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing sy…"
+        },
+        {
+          "id": "2612.18048",
+          "title": "Benchmarking Agentic Protein Design across Model Development and Candidate Screening",
+          "blurb": "Building a specialized protein design model and deciding which candidates to test are distinct capabilities."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.19026",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "abstract": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
+      "authors": [
+        "Dheeraj Vattikonda",
+        "Michael Noukhovitch",
+        "Haolun Wu",
+        "Quan Shi",
+        "Aaron Courville",
+        "Christopher Pal",
+        "Siva Reddy",
+        "Laurent Charlin",
+        "Victor Barres",
+        "Emiliano Penaloza"
+      ],
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "primary_category": "cs.MA",
+      "published": "2026-12-11T18:58:44Z",
+      "updated": "2026-12-11T18:58:44Z",
+      "announced_date": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "comment": "40 pages, 22 figures, 11 tables. Code: https://github.com/dvattk/AtauA-bench",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.19026v1",
+        "pdf": "https://arxiv.org/pdf/2612.19026v1",
+        "html": "https://arxiv.org/html/2612.19026"
+      },
+      "score": 28,
+      "tags": [
+        "multi-agent"
+      ],
+      "field": "multi-agent",
+      "citations": 0
+    },
+    {
+      "id": "2612.18471",
+      "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+      "abstract": "Pathologists find a lesion by viewing a small part of a slide at changing magnifications, whereas most models read every high-magnification tile. Navigation models are proliferating, but they were tested on different data and tasks and cannot be compared with one another or with pathologists. We formulate whole-slide navigation as a sequential decision problem on the image pyramid: an agent pans and zooms from a starting window to a tumour tile at twenty-fold magnification, and its cost is the number of tiles it views. We present HistoGym, an open benchmark with verified-solvable episodes at nine starting-window sizes and three lesion sizes on public breast-cancer lymph-node slides. It compares six families of methods with the recorded viewing of nineteen pathologists on the same slides. The results reveal a divide. Methods that score candidate regions with a tile-level tumour classifier find more lesions the more they view, reaching 87% near the budget at which pathologists bring the lesion into view in 77% of readings. Agents trained by reinforcement or imitation learning, or driven by vision-language models, find at most 24% of lesions from the whole slide, and all fall below 50% once the starting window reaches 8 mm. One low-magnification view shows whether tumour lies below it but not which way to move; direction comes from comparing candidates, which these agents do not learn. As this explanation predicts, scoring every tile at a magnification where small lesions are visible raises classifier-guided search from 34% to 87%. HistoGym is available on GitHub (https://github.com/zhibo-liu/histogym).",
+      "authors": [
+        "Zhi-Bo Liu",
+        "Yuchen Zhang",
+        "Jia Shen",
+        "Jizhao Wang",
+        "Qidong Liu",
+        "Chen Li"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-11T13:11:15Z",
+      "updated": "2026-12-11T13:11:15Z",
+      "announced_date": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "comment": "10 pages, 6 figures, 6 tables. Code: https://github.com/zhibo-liu/histogym",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.18471v1",
+        "pdf": "https://arxiv.org/pdf/2612.18471v1",
+        "html": "https://arxiv.org/html/2612.18471"
+      },
+      "score": 7,
+      "tags": [
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
+    {
+      "id": "2612.18142",
+      "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+      "abstract": "Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams, charts, and 3D scenes) and assess them with format-specific metrics. Consequently, they cannot directly compare coding agents against image generative models (IGMs), leaving open whether coding agents can take over the job of IGMs on open-ended, high-quality image synthesis and where their strengths and limitations lie. In this work, we introduce EaselBench, a 1,000-task benchmark for evaluating coding agents and IGMs within a unified framework. Its tasks span diverse scenarios, from icons and information graphics to posters and photorealistic images, and from single-turn creation to multi-turn editing chains. Coding agents draw through a harness, and existing coding harnesses are predominantly built for software engineering rather than image creation. We therefore present DrawTrace, a harness for programmatic image generation that combines adaptive selection and composition of drawing representations, on-demand multimodal memory for intermediate evidence, and Render-Grounded Revision guided by an independent visual critic. Notably, on GPT-6.1 Sol, DrawTrace reduces token usage by 76.3% relative to Codex while improving the overall score by 1.78%. Our comprehensive evaluation of 10 MLLMs and 3 IGMs yields clear findings: while some coding agents outperform Seedream on information graphics and screen-like visuals, they trail it on art and photographic imagery, with the largest gap in aesthetic quality, and typically cost far more than IGMs. Overall, coding agents trail IGMs in aggregate quality and generation cost, while their strengths in information graphics and long-horizon editing motivate further exploration of hybrid image-generation systems.",
+      "authors": [
+        "Tianqi You",
+        "Yueyang Ding",
+        "Hongmin Zhan",
+        "Qiang Zhang",
+        "Lifeng Chen",
+        "Sen Tao",
+        "Jiawei Liu",
+        "Zheng-Jun Zha"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-11T08:22:32Z",
+      "updated": "2026-12-11T08:22:32Z",
+      "announced_date": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.18142v1",
+        "pdf": "https://arxiv.org/pdf/2612.18142v1",
+        "html": "https://arxiv.org/html/2612.18142"
+      },
+      "score": 11,
+      "tags": [
+        "coding",
+        "memory",
+        "multimodal"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.18117",
+      "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+      "abstract": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities. We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. We organize the benchmark into 11 tasks across three dimensions: retrieval, reasoning, and management. Its questions require task-relevant multimodal evidence, reducing the chance of answering them from text alone. We construct the benchmark through a human-in-the-loop pipeline. Human experts create evidence, distractors, questions, and answers from real-world multimodal materials, while language models summarize topics and adapt context from open-source datasets into multi-session conversations. Human reviewers then check the resulting examples for evidence grounding, consistency, ambiguity, and answer leakage. Beyond Recall contains 1,163 long-term conversation trajectories, 1,269 question-answer pairs, and 23,775 timestamped sessions. We evaluate agent-memory frameworks, retrieval-augmented pipelines, and full-context baselines under a unified protocol. Performance varies greatly across memory abilities, and no single method performs best on all tasks. Across the evaluated retrieval and memory systems, complete evidence access averages 70.0%, yet average answer accuracy on these cases is only 40.7%. Together with our error analysis, this gap shows that current systems still struggle to use multimodal evidence effectively and combine information across sessions.",
+      "authors": [
+        "Chenyu Wang",
+        "Junkai Chen",
+        "Zhongkai Xue",
+        "Zhetao Guo",
+        "Shu Wu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-11T07:56:48Z",
+      "updated": "2026-12-11T07:56:48Z",
+      "announced_date": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "comment": "Accepted to AAAI-27 (Main Track). 32 pages including references and appendices. Project website: https://beyond-recall.github.io/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.18117v1",
+        "pdf": "https://arxiv.org/pdf/2612.18117v1",
+        "html": "https://arxiv.org/html/2612.18117"
+      },
+      "score": 10,
+      "tags": [
+        "memory",
+        "planning",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
+    {
+      "id": "2612.18102",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+      "authors": [
+        "Yiyang Chen",
+        "Longfei Chen",
+        "Junjie Li",
+        "Zihan Wang",
+        "Keyun Luo",
+        "Jiaming Wang",
+        "Long Wang",
+        "XiaoFeng Wang",
+        "Chao Zhang"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-11T07:42:52Z",
+      "updated": "2026-12-11T07:42:52Z",
+      "announced_date": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "comment": "34 pages, 12 figures, 22 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.18102v1",
+        "pdf": "https://arxiv.org/pdf/2612.18102v1",
+        "html": "https://arxiv.org/html/2612.18102"
+      },
+      "score": 15,
+      "tags": [
+        "coding",
+        "safety"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.18048",
+      "title": "Benchmarking Agentic Protein Design across Model Development and Candidate Screening",
+      "abstract": "Building a specialized protein design model and deciding which candidates to test are distinct capabilities. We introduce the Protein Design Benchmark (PDBench) to evaluate them separately. In the model development track, nine agent configurations curated their own training data and adapted a shared ProteinMPNN checkpoint across eight design tasks, subject to task-specific data-source restrictions and mandatory sequence deduplication. All 72 runs produced evaluable models. One configuration exceeded the aggregate reference score set by published specialist models (54.55 versus 50.00) and outperformed the corresponding specialist on the primary metric in five of eight tasks. In a separate retrospective evaluation, agents ranked candidates within 24 pools comprising 12,970 designs experimentally tested by the original studies, with assay outcomes withheld. Across all 24 pools, all nine configurations beat random ranking on average, achieving Ranking Scores of 13.36--23.04\\% of the available improvement over chance, yet five pools accounted for 66\\% of the net gain. These results show that agents can build reusable models that compete with published specialists on computational benchmarks, while their gains in retrospective candidate ranking remain modest and uneven.",
+      "authors": [
+        "Junde Xu",
+        "Yuansheng Huang",
+        "Haodong Li",
+        "Gang Du",
+        "Jinghao Wang",
+        "Yuhan Chen",
+        "Fang Zhen",
+        "Yu Kang",
+        "Yuzhi XU",
+        "Weihao Xuan",
+        "Hanqun Cao",
+        "Pheng Ann Heng"
+      ],
+      "categories": [
+        "cs.CE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CE",
+      "published": "2026-12-11T06:44:42Z",
+      "updated": "2026-12-11T06:44:42Z",
+      "announced_date": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "comment": "preprint",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.18048v1",
+        "pdf": "https://arxiv.org/pdf/2612.18048v1",
+        "html": "https://arxiv.org/html/2612.18048"
+      },
+      "score": 13,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    }
+  ]
+}

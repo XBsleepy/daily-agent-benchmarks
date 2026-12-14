@@ -1,15 +1,27 @@
 {
   "date": "2026-12-10",
-  "count": 9,
+  "count": 11,
   "report": {
     "date": "2026-12-10",
-    "count": 9,
+    "count": 11,
     "themes": [
       {
         "id": "tool-use",
         "count": 5,
         "en": "Tool use",
         "zh": "工具使用"
+      },
+      {
+        "id": "web",
+        "count": 2,
+        "en": "Web agents",
+        "zh": "网页智能体"
+      },
+      {
+        "id": "safety",
+        "count": 2,
+        "en": "Safety",
+        "zh": "安全"
       },
       {
         "id": "planning",
@@ -36,27 +48,15 @@
         "zh": "记忆"
       },
       {
-        "id": "research",
+        "id": "embodied",
         "count": 1,
-        "en": "Research agents",
-        "zh": "科研智能体"
-      },
-      {
-        "id": "rsi",
-        "count": 1,
-        "en": "RSI / AI4AI",
-        "zh": "RSI / AI4AI"
-      },
-      {
-        "id": "coding",
-        "count": 1,
-        "en": "Coding agents",
-        "zh": "代码智能体"
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
       }
     ],
     "en": {
-      "headline": "9 new agent benchmarks",
-      "summary": "On December 10, 2026, arXiv listed 9 new agent benchmarks. Work clustered around Tool use (5), Planning / reasoning (2), Multimodal (2), and Science lab (2).",
+      "headline": "11 new agent benchmarks",
+      "summary": "On December 10, 2026, arXiv listed 11 new agent benchmarks. Work clustered around Tool use (5), Web agents (2), Safety (2), and Planning / reasoning (2).",
       "highlights": [
         {
           "id": "2612.17347",
@@ -76,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 9 篇 Agent Benchmark",
-      "summary": "2026年12月10日，arXiv 新增 9 篇 Agent Benchmark。当日主题集中在工具使用（5）、规划 / 推理（2）、多模态（2）、科学实验（2）。",
+      "headline": "新增 11 篇 Agent Benchmark",
+      "summary": "2026年12月10日，arXiv 新增 11 篇 Agent Benchmark。当日主题集中在工具使用（5）、网页智能体（2）、安全（2）、规划 / 推理（2）。",
       "highlights": [
         {
           "id": "2612.17347",
@@ -98,6 +98,83 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.17741",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "abstract": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com.",
+      "authors": [
+        "William Watson",
+        "Nicole Cho",
+        "Chip Huyen",
+        "Brian Jabarian",
+        "Niloofar Mireshghallah"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-10T22:34:03Z",
+      "updated": "2026-12-10T22:34:03Z",
+      "announced_date": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.17741v1",
+        "pdf": "https://arxiv.org/pdf/2612.17741v1",
+        "html": "https://arxiv.org/html/2612.17741"
+      },
+      "score": 13,
+      "tags": [
+        "web",
+        "safety"
+      ],
+      "field": "web",
+      "citations": 0
+    },
+    {
+      "id": "2612.17605",
+      "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+      "abstract": "Physics advances through two complementary pillars: theory and experiment. Existing efforts to evaluate large language model (LLM) agents for physical law discovery largely focus on the theoretical pillar, where agents solve textbook problems or infer governing equations from pre-collected data. Those that involve experiments typically rely on idealized simulators accessed through programmatic interfaces, leaving unexamined whether frontier agents can conduct a physics experiment under real-world constraints. To fill this gap, we introduce Physics First Exam (PFE), a benchmark of 110 foundational experiments from five disciplines, each reconstructed as an interactive 3D laboratory driven by code. PFE reconstructs each laboratory with visual, physical, and interaction fidelity: the laboratory reproduces the appearance of real apparatus, evolves under its governing laws with realistic measurement errors, and is operated solely through a unified visual interface without privileged access. Given only an experimental goal, agents must therefore carry out the entire experimental procedure themselves, from designing the experiment to obtaining a reliable measurement. In selected laboratories we further alter known physical constants, so that target quantities must be measured and cannot be recalled from textbook knowledge. Across nine frontier model-harness pairs, even the strongest configuration, GPT-6-Astra with Codex, completes only 50% of the experiments, while all open-weight models remain below 12%. Failure attribution further shows that weaker models fail mainly at visual perception and embodied control, whereas stronger ones fail at experimental practice, most often by leaving measurement errors uncorrected. These results indicate that reliable experimentation under real-world constraints, a prerequisite for discovering physical laws, remains beyond current agents.",
+      "authors": [
+        "Zhengzhou Cai",
+        "Yuxin Chen",
+        "Jiazhou Xu",
+        "Shugui Liu",
+        "Rui Wang",
+        "Xierui Song",
+        "Xiangnan He",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CE"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-10T19:51:49Z",
+      "updated": "2026-12-10T19:51:49Z",
+      "announced_date": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.17605v1",
+        "pdf": "https://arxiv.org/pdf/2612.17605v1",
+        "html": "https://arxiv.org/html/2612.17605"
+      },
+      "score": 5,
+      "tags": [
+        "embodied"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
     {
       "id": "2612.17347",
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
