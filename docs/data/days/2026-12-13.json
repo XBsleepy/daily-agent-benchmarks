@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-13",
+  "count": 3,
+  "report": {
+    "date": "2026-12-13",
+    "count": 3,
+    "themes": [
+      {
+        "id": "coding",
+        "count": 3,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "tool-use",
+        "count": 1,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "gui",
+        "count": 1,
+        "en": "GUI agents",
+        "zh": "GUI 智能体"
+      },
+      {
+        "id": "mobile",
+        "count": 1,
+        "en": "Mobile agents",
+        "zh": "移动智能体"
+      }
+    ],
+    "en": {
+      "headline": "3 new agent benchmarks",
+      "summary": "On December 13, 2026, arXiv listed 3 new agent benchmarks. Work clustered around Coding agents (3), Tool use (1), GUI agents (1), and Mobile agents (1).",
+      "highlights": [
+        {
+          "id": "2612.20526",
+          "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+          "blurb": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation."
+        },
+        {
+          "id": "2612.20489",
+          "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+          "blurb": "Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories."
+        },
+        {
+          "id": "2612.21036",
+          "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+          "blurb": "A high pass rate can hide large differences in the speed of generated GPU programs."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 3 篇 Agent Benchmark",
+      "summary": "2026年12月13日，arXiv 新增 3 篇 Agent Benchmark。当日主题集中在代码智能体（3）、工具使用（1）、GUI 智能体（1）、移动智能体（1）。",
+      "highlights": [
+        {
+          "id": "2612.20526",
+          "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+          "blurb": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation."
+        },
+        {
+          "id": "2612.20489",
+          "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+          "blurb": "Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories."
+        },
+        {
+          "id": "2612.21036",
+          "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+          "blurb": "A high pass rate can hide large differences in the speed of generated GPU programs."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.21036",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "abstract": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program, including host computation and data transfers. We evaluate fifteen model-agent configurations. Pass rate is the fraction of tasks an agent solves, and speedup coverage is the fraction on which it also exceeds a target speedup. Every task has a passing submission, but only 169 have one with a speedup above $10\\times$. The four configurations with the highest pass rates solve 95-97% of tasks, yet their tenfold coverage ranges from 29% to 59%. Astra 6.2 passes one fewer task than Sol 6.1 but exceeds $10\\times$ on 153 tasks, compared with 74 for Sol. Astra also achieves a higher speedup on 232 of the 246 tasks both solve. Even at nearly identical pass rates, the choice of agent can more than double the number of programs that meet a performance target.",
+      "authors": [
+        "Mingzhe Du",
+        "Anh Tuan Luu",
+        "Dong Huang",
+        "See-Kiong Ng"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-13T18:21:00Z",
+      "updated": "2026-12-13T18:21:00Z",
+      "announced_date": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "comment": "43 pages, 14 figures, 33 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.21036v1",
+        "pdf": "https://arxiv.org/pdf/2612.21036v1",
+        "html": "https://arxiv.org/html/2612.21036"
+      },
+      "score": 10,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.20526",
+      "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+      "abstract": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to revise RTL and, where permitted, timing constraints or hard-SRAM floorplans. Each task enables the functional, synthesis, gate-level, timing, and physical checks required by its objective. A separate verifier container evaluates submitted design files using private tests and integrity checks. Pass Rate ranges from 84.0% on Claude Opus 5.5 to 27.7% on DeepSeek-V4.1-Flash-1017. Among failed runs, 21.3% pass RTL simulation but fail downstream checks. Some agents attempt to bypass evaluation checks, but no successful attempts are observed. These results highlight the challenges of coordinating functional correctness, implementation constraints, and tool use in repository-scale hardware engineering. Project website: https://siliconbench.github.io/.",
+      "authors": [
+        "Shang Liu",
+        "Wenji Fang",
+        "Jing Wang",
+        "Ziyan Guo",
+        "Yao Lu",
+        "Zhiyao Xie"
+      ],
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.AR",
+      "published": "2026-12-13T08:10:55Z",
+      "updated": "2026-12-13T08:10:55Z",
+      "announced_date": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.20526v1",
+        "pdf": "https://arxiv.org/pdf/2612.20526v1",
+        "html": "https://arxiv.org/html/2612.20526"
+      },
+      "score": 14,
+      "tags": [
+        "coding",
+        "tool-use"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.20489",
+      "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+      "abstract": "Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories. Emerging platforms often lack these histories, yet each application task requires a runnable scaffold, an agent-visible behavioral contract, device-executable tests, and a verified implementation. We call this linked set a task package and its contract the public Spec. Building it is costly because correctness must be exercised through device-level GUI workflows. We present HomeTrans, a cross-ecosystem benchmark-construction protocol that transfers Android source and runtime evidence into target-native OpenHarmony task packages. Its four phases align the UI, extract functional points and requirements, generate Hypium tests, and use test-driven development to construct a UI Base, public Spec, evaluator, and gold implementation. A task is admitted only when every functional-point test reaches its target control, passes on gold, and fails behaviorally on the UI Base. Using HomeTrans, we construct the SWE-OpenHarmony dataset: 70 Specs, seven UI Bases, and 301 functional points. Source tracing links every Spec to Android evidence, and one author and an independent developer separately judged all 70 authentic and reasonable. Across 560 runs of four models and two coding agents, 24.2% of functional points pass and 8.9% of Specs are fully resolved; the best pairing reaches 37.5% and 15.7%, respectively. Of 521 edited projects, 510 compile, yet 460 remain functionally incomplete, exposing a substantial gap between buildability and behavioral implementation.",
+      "authors": [
+        "Zhihao Lin",
+        "Han Hu",
+        "Mingyi Zhou",
+        "Yue Li",
+        "Kui Liu",
+        "Gang Fan",
+        "Li Li"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-13T06:55:41Z",
+      "updated": "2026-12-13T06:55:41Z",
+      "announced_date": "2026-12-13",
+      "first_seen": "2026-12-13",
+      "comment": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27). 9 pages, 3 figures. Code and benchmark: https://github.com/SMAT-Lab/SWE-OpenHarmony",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.20489v1",
+        "pdf": "https://arxiv.org/pdf/2612.20489v1",
+        "html": "https://arxiv.org/html/2612.20489"
+      },
+      "score": 13,
+      "tags": [
+        "gui",
+        "coding",
+        "mobile"
+      ],
+      "field": "coding",
+      "citations": 0
+    }
+  ]
+}

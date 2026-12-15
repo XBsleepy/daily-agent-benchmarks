@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-12",
+  "count": 2,
+  "report": {
+    "date": "2026-12-12",
+    "count": 2,
+    "themes": [
+      {
+        "id": "tool-use",
+        "count": 2,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "coding",
+        "count": 1,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "planning",
+        "count": 1,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      }
+    ],
+    "en": {
+      "headline": "2 new agent benchmarks",
+      "summary": "On December 12, 2026, arXiv listed 2 new agent benchmarks. Work clustered around Tool use (2), Coding agents (1), and Planning / reasoning (1).",
+      "highlights": [
+        {
+          "id": "2612.19738",
+          "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+          "blurb": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation."
+        },
+        {
+          "id": "2612.19785",
+          "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+          "blurb": "Existing 3D agent benchmarks largely measure isolated operations or visual similarity rather than production readiness, even though visually plausible deliverables often violate topology, UV, material, rigging, deformati…"
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 2 篇 Agent Benchmark",
+      "summary": "2026年12月12日，arXiv 新增 2 篇 Agent Benchmark。当日主题集中在工具使用（2）、代码智能体（1）、规划 / 推理（1）。",
+      "highlights": [
+        {
+          "id": "2612.19738",
+          "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+          "blurb": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation."
+        },
+        {
+          "id": "2612.19785",
+          "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+          "blurb": "Existing 3D agent benchmarks largely measure isolated operations or visual similarity rather than production readiness, even though visually plausible deliverables often violate topology, UV, material, rigging, deformati…"
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.19785",
+      "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+      "abstract": "Existing 3D agent benchmarks largely measure isolated operations or visual similarity rather than production readiness, even though visually plausible deliverables often violate topology, UV, material, rigging, deformation, or exchange constraints required downstream. We introduce BlenderArena, a professional-pipeline benchmark evaluating 3D agents on end-to-end production handoffs within individual technical-art (TA) stages inside Blender. Spanning 7 Domains, 20 Tracks, and 202 Tasks across objects, scenes, and articulated characters, BlenderArena uses an Expert-in-the-Loop co-design protocol where TAs define scopes and seed tasks, AI assistants expand drafts, and expert review with reproducible package replay screens 416 candidates down to 202 tasks. Each task is graded solely on its final deliverable by a task-specific evaluator that stays open to diverse workflows while verifying structural, semantic, visual, and usability contracts. Evaluating seven frontier models across all 202 Tasks (1,414 runs, 77,872 tool calls) reveals sharp stage-level specialization rather than a uniform 3D ranking. Models excel on explicit modeling, shape editing, and standardization, yet hit steep ceilings on multi-constraint handoffs requiring implicit correspondence -- especially rigid-part assembly and cross-skeleton retargeting. Trajectory, failure, and ablation analyses expose two dominant stopping errors (analysis without commitment vs. commitment without verification), show task-dependent co-variation of feedback, wall time, delivery, and score, and find that intermediate visual observations on 154 non-reference-mandatory Tasks yield small positive point estimates (+2.65 without MCP, +0.36 with MCP; both 95% CIs spanning zero; largest gain in LookDev at +10.76) alongside a coupled Blender MCP intervention.",
+      "authors": [
+        "Mingjing Yi",
+        "Yu Zhu",
+        "Baolin Liu",
+        "Zongyuan Yang",
+        "Yuke Lou",
+        "Yang Han",
+        "Shimu Wang",
+        "Zhengdong Guo"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-12T09:09:50Z",
+      "updated": "2026-12-12T09:09:50Z",
+      "announced_date": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "comment": "19 pages, 12 figures, 15 tables. Project Page: https://www.seeles.ai/research/blender-arena ; Code: https://github.com/SeeleAI/BlenderArena ; Dataset: https://huggingface.co/datasets/SEELE-AI/BlenderArena",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.19785v1",
+        "pdf": "https://arxiv.org/pdf/2612.19785v1",
+        "html": "https://arxiv.org/html/2612.19785"
+      },
+      "score": 13,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.19738",
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "abstract": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are \\textbf{C}oding \\textbf{A}gents from building faithful, \\textbf{E}xecutable \\textbf{S}cene \\textbf{R}eplicas (CAESR) of target scenes? We introduce \\textbf{\\benchmark{}} (pronounced as ``Caesar Bench''), which independently assesses four complementary capabilities: \\textbf{Reconstruction}, \\textbf{Simulation}, \\textbf{Control}, and \\textbf{Diagnosis}, through twelve task families and sixty tasks across fifteen primary domains. Evaluation combines executable testing with quantitative measurements of geometry, appearance, motion, physical responses, and task outcomes under task-specific conditions, including novel inputs, without relying on subjective preferences or LLM judges. We evaluate eleven coding-agent systems over 1,320 runs, each with a one-hour development budget. GPT 6 Astra achieves the highest average score in each category, scoring 76.36/57.52/65.90/72.05 out of 100. The lowest scores are 39.16/14.99/2.89/17.81, revealing substantial gaps across agents. We further provide trace analysis to characterize tool use and development bottlenecks across capability categories. Our benchmark provides a comprehensive and systematic framework for assessing executable scene replication and inspiring future directions. Project webpage: https://caesr-bench.github.io/",
+      "authors": [
+        "Lin Zhang",
+        "Zhuoming Liu",
+        "Zhuoran Yu",
+        "Yue Fan",
+        "Xinyi Wang",
+        "Bangzheng Li",
+        "Zefan Cai",
+        "Yixuan Ren",
+        "Zhenggang Tang",
+        "Yin Li"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-12T07:51:26Z",
+      "updated": "2026-12-12T07:51:26Z",
+      "announced_date": "2026-12-12",
+      "first_seen": "2026-12-12",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.19738v1",
+        "pdf": "https://arxiv.org/pdf/2612.19738v1",
+        "html": "https://arxiv.org/html/2612.19738"
+      },
+      "score": 23,
+      "tags": [
+        "coding",
+        "tool-use",
+        "planning"
+      ],
+      "field": "coding",
+      "citations": 0
+    }
+  ]
+}
