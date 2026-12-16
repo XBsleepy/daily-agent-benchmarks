@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference…" />
+    <meta name="keywords" content="General, agent benchmark, LLM agent, arXiv, 2612.23724" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23724.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents" />
+    <meta property="og:description" content="Daily Agent Benchmarks: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23724.html" />
+    <meta property="article:published_time" content="2026-12-15T04:51:07Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+  "name": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+  "abstract": "GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant. To obtain a faithful model, it embeds Triton in Lean with a formal semantics, so developers can copy a kernel into Lean almost line by line and state its properties as theorems, e.g., correctness against a mathematical specification or equivalence to a reference kernel. To handle floating-point arithmetic, it proves equivalence modulo rewrite rules, where each rule is either proved in Lean or validated by statistical tests and kept as an explicit assumption. To reduce proof effort, we introduce TileProver, which equips LLM agents with reusable lemmas and specialized tactics for generating proofs that Lean checks. To evaluate VeriTile, we also construct VeriTileBench, a benchmark of 518 verification tasks from TritonBench-G, PyTorch and Triton issues, and pretraining workloads. On VeriTileBench, VeriTile formalizes 417 tasks, proves 176 of 177 real-arithmetic correctness goals, and settles 391 of 417 floating-point equivalence goals. The lemma library and tactics improve proof success rates for every LLM and agent harness that we evaluate. VeriTile is a step toward a future in which every GPU kernel, whether written by humans, compilers, or LLMs, comes with a machine-checked guarantee.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zenan Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziran Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Mike He"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhaoyu Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Aarti Gupta"
+    },
+    {
+      "@type": "Person",
+      "name": "Kaiyu Yang"
+    }
+  ],
+  "datePublished": "2026-12-15T04:51:07Z",
+  "dateModified": "2026-12-15T04:51:07Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23724.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23724.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.23724v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.23724"
+  },
+  "keywords": [
+    "General",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "General"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.23724v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.23724"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents</h1>
+        <div class="meta">
+          Zenan Li, Ziran Yang, Mike He, Zhaoyu Li, Aarti Gupta, Kaiyu Yang
+          · 2612.23724
+          · <time datetime="2026-12-15">2026-12-15</time>
+          · General
+        </div>
+        
+        <div class="abstract" data-collapsed="false">
+          <p>GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant. To obtain a faithful model, it embeds Triton in Lean with a formal semantics, so developers can copy a kernel into Lean almost line by line and state its properties as theorems, e.g., correctness against a mathematical specification or equivalence to a reference kernel. To handle floating-point arithmetic, it proves equivalence modulo rewrite rules, where each rule is either proved in Lean or validated by statistical tests and kept as an explicit assumption. To reduce proof effort, we introduce TileProver, which equips LLM agents with reusable lemmas and specialized tactics for generating proofs that Lean checks. To evaluate VeriTile, we also construct VeriTileBench, a benchmark of 518 verification tasks from TritonBench-G, PyTorch and Triton issues, and pretraining workloads. On VeriTileBench, VeriTile formalizes 417 tasks, proves 176 of 177 real-arithmetic correctness goals, and settles 391 of 417 floating-point equivalence goals. The lemma library and tactics improve proof success rates for every LLM and agent harness that we evaluate. VeriTile is a step toward a future in which every GPU kernel, whether written by humans, compilers, or LLMs, comes with a machine-checked guarantee.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.23724v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.23724v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.23724" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More General benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.25039.html"><strong>Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.24915.html"><strong>AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.22656.html"><strong>CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle</strong></a> <span>2026-12-14</span></li>
+          <li><a href="2612.22586.html"><strong>RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents</strong></a> <span>2026-12-14</span></li>
+          <li><a href="2612.22335.html"><strong>StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents</strong></a> <span>2026-12-14</span></li>
+          <li><a href="2612.22068.html"><strong>QuantModelBench: Can AI Agents Build Financial Models That Generalize?</strong></a> <span>2026-12-14</span></li>
+          <li><a href="2612.21511.html"><strong>Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</strong></a> <span>2026-12-14</span></li>
+          <li><a href="2612.18048.html"><strong>Benchmarking Agentic Protein Design across Model Development and Candidate Screening</strong></a> <span>2026-12-11</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
