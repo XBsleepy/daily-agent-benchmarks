@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies…" />
+    <meta name="keywords" content="Tool use, Planning / reasoning, Research agents, agent benchmark, LLM agent, arXiv, 2612.26367" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.26367.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies" />
+    <meta property="og:description" content="Daily Agent Benchmarks: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.26367.html" />
+    <meta property="article:published_time" content="2026-12-16T11:06:54Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+  "name": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+  "abstract": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing tolerances. Current benchmarks evaluate only the perfect, already-assembled model, omitting the design rules that ensure its practical feasibility. To close this gap, we introduce WatchYourSTEP, a benchmark comprising 20 open-ended design tasks, ranging from a hydraulic pump to a planetary drive, some with over 280 bodies. A deterministic validator judges each submission through 44 checks grounded in machine-design literature and standards, without needing a reference solution or an AI judge. We find that frontier agents are largely able to model mechanisms that work in principle but omit the engineering design rules that make designs work in reality: function categories pass in 63-86% of runs across four agents, design-rule categories only in 23-41%. A design-rule checklist raises design-rule pass rates from 42% to 73% for Claude Opus and from 32% to 44% for GPT-6 Astra, whereas higher reasoning effort and geometric tools barely help. We conclude that current agents can build machines that work in an idealized virtual setting but lack the engineering knowledge to produce designs that work in reality.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Maximilian Leutschafft"
+    },
+    {
+      "@type": "Person",
+      "name": "Angela Dai"
+    }
+  ],
+  "datePublished": "2026-12-16T11:06:54Z",
+  "dateModified": "2026-12-16T11:06:54Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.26367.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.26367.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.26367v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.26367"
+  },
+  "keywords": [
+    "Tool use",
+    "Planning / reasoning",
+    "Research agents",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.26367v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.26367"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies</h1>
+        <div class="meta">
+          Maximilian Leutschafft, Angela Dai
+          · 2612.26367
+          · <time datetime="2026-12-16">2026-12-16</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Planning / reasoning</span><span class="chip">Research agents</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing tolerances. Current benchmarks evaluate only the perfect, already-assembled model, omitting the design rules that ensure its practical feasibility. To close this gap, we introduce WatchYourSTEP, a benchmark comprising 20 open-ended design tasks, ranging from a hydraulic pump to a planetary drive, some with over 280 bodies. A deterministic validator judges each submission through 44 checks grounded in machine-design literature and standards, without needing a reference solution or an AI judge. We find that frontier agents are largely able to model mechanisms that work in principle but omit the engineering design rules that make designs work in reality: function categories pass in 63-86% of runs across four agents, design-rule categories only in 23-41%. A design-rule checklist raises design-rule pass rates from 42% to 73% for Claude Opus and from 32% to 44% for GPT-6 Astra, whereas higher reasoning effort and geometric tools barely help. We conclude that current agents can build machines that work in an idealized virtual setting but lack the engineering knowledge to produce designs that work in reality.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.26367v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.26367v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.26367" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.26972.html"><strong>StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.23640.html"><strong>Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.25601.html"><strong>AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.25288.html"><strong>Agentic Programming of Articulated Motion for Video Authoring and Editing</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.25276.html"><strong>Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.19785.html"><strong>BlenderArena: A Professional-Pipeline Benchmark for 3D Agents</strong></a> <span>2026-12-12</span></li>
+          <li><a href="2612.16865.html"><strong>From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents</strong></a> <span>2026-12-10</span></li>
+          <li><a href="2612.16092.html"><strong>MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment</strong></a> <span>2026-12-10</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

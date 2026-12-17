@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by…" />
+    <meta name="keywords" content="Tool use, agent benchmark, LLM agent, arXiv, 2612.25276" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25276.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks" />
+    <meta property="og:description" content="Daily Agent Benchmarks: A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25276.html" />
+    <meta property="article:published_time" content="2026-12-15T14:16:38Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks",
+  "name": "Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks",
+  "abstract": "A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by deterministic checks on a final state, a checker that examines too little of that state turns some wrong outcomes into reported successes, and those hide among the passes. We report an audit of one such grader on an 800-scenario benchmark for non-linear video editing, conducted during benchmark development after the evaluation runs had been collected. The audit modifies stored reference trajectories in five ways and asks whether the grader still passes them; a modification that still passes is a candidate, which a coding-agent workflow then judged against the instruction. The audit recorded 527 candidate sites; some led to added checks, some to a corrected stored reference trajectory, and some were left unchanged, most because the instruction leaves the value open. Re-executing comparisons on stored final states, without rerunning evaluated agents, shows changes in both directions: replacing only the scorer file turned 482 failures into passes and 412 passes into failures. The next comparison, changing the surrounding code while holding the scorer file and corpus constant, changed 673 verdicts. We suggest three checks for other final-state graders: inspect accepted outcomes as well as failures; record which scorer file and which code around it produced each verdict; and report fail-to-pass and pass-to-fail changes separately. The evidence comes from one domain and agent-generated semantic judgments without human validation.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Junha Jang"
+    }
+  ],
+  "datePublished": "2026-12-15T14:16:38Z",
+  "dateModified": "2026-12-15T14:16:38Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25276.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25276.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.25276v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.25276"
+  },
+  "keywords": [
+    "Tool use",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.25276v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.25276"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks</h1>
+        <div class="meta">
+          Junha Jang
+          · 2612.25276
+          · <time datetime="2026-12-15">2026-12-15</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by deterministic checks on a final state, a checker that examines too little of that state turns some wrong outcomes into reported successes, and those hide among the passes. We report an audit of one such grader on an 800-scenario benchmark for non-linear video editing, conducted during benchmark development after the evaluation runs had been collected. The audit modifies stored reference trajectories in five ways and asks whether the grader still passes them; a modification that still passes is a candidate, which a coding-agent workflow then judged against the instruction. The audit recorded 527 candidate sites; some led to added checks, some to a corrected stored reference trajectory, and some were left unchanged, most because the instruction leaves the value open. Re-executing comparisons on stored final states, without rerunning evaluated agents, shows changes in both directions: replacing only the scorer file turned 482 failures into passes and 412 passes into failures. The next comparison, changing the surrounding code while holding the scorer file and corpus constant, changed 673 verdicts. We suggest three checks for other final-state graders: inspect accepted outcomes as well as failures; record which scorer file and which code around it produced each verdict; and report fail-to-pass and pass-to-fail changes separately. The evidence comes from one domain and agent-generated semantic judgments without human validation.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.25276v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.25276v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.25276" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.26367.html"><strong>Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.23640.html"><strong>Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.25601.html"><strong>AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.25288.html"><strong>Agentic Programming of Articulated Motion for Video Authoring and Editing</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.19785.html"><strong>BlenderArena: A Professional-Pipeline Benchmark for 3D Agents</strong></a> <span>2026-12-12</span></li>
+          <li><a href="2612.16865.html"><strong>From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents</strong></a> <span>2026-12-10</span></li>
+          <li><a href="2612.16092.html"><strong>MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment</strong></a> <span>2026-12-10</span></li>
+          <li><a href="2612.13502.html"><strong>AI4Sci-Bench: End-To-End Science Tasks for AI Agents</strong></a> <span>2026-12-08</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

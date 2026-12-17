@@ -1,10 +1,34 @@
 {
   "date": "2026-12-15",
-  "count": 1,
+  "count": 5,
   "report": {
     "date": "2026-12-15",
-    "count": 1,
+    "count": 5,
     "themes": [
+      {
+        "id": "tool-use",
+        "count": 3,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "memory",
+        "count": 1,
+        "en": "Memory",
+        "zh": "记忆"
+      },
+      {
+        "id": "embodied",
+        "count": 1,
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
+      },
+      {
+        "id": "planning",
+        "count": 1,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
       {
         "id": "safety",
         "count": 1,
@@ -13,29 +37,224 @@
       }
     ],
     "en": {
-      "headline": "1 new agent benchmark",
-      "summary": "On December 15, 2026, arXiv listed 1 new agent benchmark: PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?.",
+      "headline": "5 new agent benchmarks",
+      "summary": "On December 15, 2026, arXiv listed 5 new agent benchmarks. Work clustered around Tool use (3), Memory (1), Embodied / robotics (1), and Planning / reasoning (1).",
       "highlights": [
         {
           "id": "2612.24169",
           "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
           "blurb": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood."
+        },
+        {
+          "id": "2612.25601",
+          "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+          "blurb": "Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count."
+        },
+        {
+          "id": "2612.25288",
+          "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+          "blurb": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging."
         }
       ]
     },
     "zh": {
-      "headline": "新增 1 篇 Agent Benchmark",
-      "summary": "2026年12月15日，arXiv 新增 1 篇 Agent Benchmark：PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?。",
+      "headline": "新增 5 篇 Agent Benchmark",
+      "summary": "2026年12月15日，arXiv 新增 5 篇 Agent Benchmark。当日主题集中在工具使用（3）、记忆（1）、具身 / 机器人（1）、规划 / 推理（1）。",
       "highlights": [
         {
           "id": "2612.24169",
           "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
           "blurb": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood."
+        },
+        {
+          "id": "2612.25601",
+          "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+          "blurb": "Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count."
+        },
+        {
+          "id": "2612.25288",
+          "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+          "blurb": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.25601",
+      "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+      "abstract": "Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 security scenarios in six categories, a deterministic detector over observed behaviour (returned text, tool calls, and memory writes), a severity-weighted score, and a citation format binding every score to a specification version, an immutable battery version, and a seed. Conformance is calibration: an implementation must reproduce the pinned verdicts, scores, and grades of three reference agents exactly. We report scores for eleven agent targets on battery 1.2.0, from 75.8 to 93.5, and, under a revised probe model scoring each server over the scenarios its tool surface can engage, for three Model Context Protocol (MCP) reference servers. The first probe model counted calls a server rejected on argument validation as passes; most of its 87-88 scores were vacuous, and the probe model v2 re-measurement is reported with a comparability statement separating the two generations. We validate the battery against 81 documented agent security incidents. A rule-based replay catches 45 of 45 verified and fully covered incidents, which we show is close to a tautology. An LLM-backed replay of the same mapped scenarios catches 3 of 45 (6.7%) originally, with repeat runs of the same model at 9 of 45 and 3 of 45, a second model at 0 of 45, and three runs each on two models from a second provider at 9 of 45 and 1 of 45. The gap between the replays is itself a result: it separates what the battery can reach from what one current model does in a minimal harness. Threats to validity are stated in full, starting with the circularity of the rule-based replay.",
+      "authors": [
+        "Saloni Garg",
+        "Amit Sagtani"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-15T23:10:28Z",
+      "updated": "2026-12-15T23:10:28Z",
+      "announced_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "comment": "9 pages, 7 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.25601v1",
+        "pdf": "https://arxiv.org/pdf/2612.25601v1",
+        "html": "https://arxiv.org/html/2612.25601"
+      },
+      "score": 15,
+      "tags": [
+        "tool-use",
+        "memory"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.25288",
+      "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+      "abstract": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated parts, while direct video editing can alter motion and scene content that should remain unchanged or simply fail to perform the edit. We present a method that represents the scene and motion as an executable 3D program and retains it across edits. Given a scene photograph, an actor image, and a motion description, a vision tool-aided LLM agent constructs the scene and authors the actor's articulated motion. A video model synthesizes the final video from a render of the program and a scene reference. Subsequent instructions revise the same program before rendering the video again, enabling localized changes to the underlying motion. To help the agent write motions with appropriate contact and timing, we retrieve procedural motion code as in-context examples, which the agent adapts to the actor and scene. To evaluate our method, we present ComplexMotionIndoors, a new benchmark for scene-based motion generation and successive editing with diverse articulated subjects. In a user study, our method improves generation prompt following from 81.9% to 91.5% and edit success from 21.0% to 78.1% over direct video generation and editing, while better preserving unaffected video content. Compared with bounding-box control and neural motion authoring, our method achieves substantially higher geometric control adherence and motion naturalness, respectively.",
+      "authors": [
+        "Maxwell Jones",
+        "Ashley Hu",
+        "Ruslan Salakhutdinov",
+        "Jun-Yan Zhu",
+        "Fabian Caba Heilbron",
+        "Josef Sivic",
+        "Cusuh Ham",
+        "Bryan Russell"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-15T18:59:55Z",
+      "updated": "2026-12-15T18:59:55Z",
+      "announced_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "comment": "Project Page: http://maxwelljon.es/agentic-motion",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.25288v1",
+        "pdf": "https://arxiv.org/pdf/2612.25288v1",
+        "html": "https://arxiv.org/html/2612.25288"
+      },
+      "score": 12,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.25287",
+      "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+      "abstract": "Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and planning capabilities to physical tasks. However, their substantial inference latency threatens reliable deployment in dynamic environments where scenes evolve continuously under finite temporal windows. Existing manipulation benchmarks either freeze simulation during inference or approximate latency without capturing continuous closed-loop interaction, obscuring how decision delays govern execution. To bridge this gap, we introduce the Robot-Use Agent Benchmark (RUABench), comprising 73 dynamic task configurations across household, logistics, and laboratory scenarios, four robot embodiments pairing single or dual arms with grippers or dexterous hands, and five core manipulation capabilities. Across four progressive timing modes from offline execution to real-time pacing, RUABench binds physical simulation time to wall-clock inference latency so that action timing becomes a direct criterion for task success. To sustain accurate real-time simulation, we introduce systematic runtime optimizations with strict timing monitoring and a unified non-blocking interface. Evaluating representative robot-use agents and end-to-end policies reveals steep real-time degradation and complementary trade-offs between generalization and responsiveness across paradigms. Our diagnostic analysis further shows that while deeper reasoning brings substantial gains under relaxed timing, its advantage over low-effort reasoning narrows sharply under real-time deadlines, as synchronous turn-based execution leaves most online time blocked on inference. The project page is available at https://ruabench.github.io/ .",
+      "authors": [
+        "RUABench Team",
+        "Yixian Zhang",
+        "Peihong Wang",
+        "Shengbang Liu",
+        "Shengjie Ye",
+        "Xingyu Liu",
+        "Huanming Zhang",
+        "Yuzhuo Miao",
+        "Mingjie Wei",
+        "Le Yu",
+        "Chang Ge",
+        "Haoyang Yu",
+        "Weiwen Zhu",
+        "Zhiyi He",
+        "Zhengye Du",
+        "Tianlin Li",
+        "Yufan Chen",
+        "Bencheng Zhou",
+        "Lingkun Long",
+        "Yihan Xiao",
+        "Tianyi Wang",
+        "Zhenyuan Zhou",
+        "Maocheng Zuo",
+        "Yutong Zhu",
+        "Wenhao Tang",
+        "Xudong Huang",
+        "Qixin Zeng",
+        "Quanlu Zhang",
+        "Ao Zhou",
+        "Kaifeng Zhang",
+        "Xiaoxiao Long",
+        "Lijun Yue",
+        "Weinan Zhang",
+        "Guanbin Li",
+        "Yufeng Yue",
+        "Yaodong Yang",
+        "Lun Li",
+        "Hongyang Li",
+        "Yang Ye",
+        "Jianfei Yang",
+        "Lin Shao",
+        "Liang Lin",
+        "Jianlei Yang",
+        "Boxun Li",
+        "Yu Wang",
+        "Wenbo Ding",
+        "Feng Gao",
+        "Chao Yu"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-15T18:59:24Z",
+      "updated": "2026-12-15T18:59:24Z",
+      "announced_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.25287v1",
+        "pdf": "https://arxiv.org/pdf/2612.25287v1",
+        "html": "https://arxiv.org/html/2612.25287"
+      },
+      "score": 11,
+      "tags": [
+        "embodied",
+        "planning"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
+    {
+      "id": "2612.25276",
+      "title": "Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks",
+      "abstract": "A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by deterministic checks on a final state, a checker that examines too little of that state turns some wrong outcomes into reported successes, and those hide among the passes. We report an audit of one such grader on an 800-scenario benchmark for non-linear video editing, conducted during benchmark development after the evaluation runs had been collected. The audit modifies stored reference trajectories in five ways and asks whether the grader still passes them; a modification that still passes is a candidate, which a coding-agent workflow then judged against the instruction. The audit recorded 527 candidate sites; some led to added checks, some to a corrected stored reference trajectory, and some were left unchanged, most because the instruction leaves the value open. Re-executing comparisons on stored final states, without rerunning evaluated agents, shows changes in both directions: replacing only the scorer file turned 482 failures into passes and 412 passes into failures. The next comparison, changing the surrounding code while holding the scorer file and corpus constant, changed 673 verdicts. We suggest three checks for other final-state graders: inspect accepted outcomes as well as failures; record which scorer file and which code around it produced each verdict; and report fail-to-pass and pass-to-fail changes separately. The evidence comes from one domain and agent-generated semantic judgments without human validation.",
+      "authors": [
+        "Junha Jang"
+      ],
+      "categories": [
+        "cs.SE"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-15T14:16:38Z",
+      "updated": "2026-12-15T14:16:38Z",
+      "announced_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "comment": "Presented at the NeurIPS 2026 workshop 'Who Verifies the Agents? Toward Reliable Agent Development' (non-archival)",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.25276v1",
+        "pdf": "https://arxiv.org/pdf/2612.25276v1",
+        "html": "https://arxiv.org/html/2612.25276"
+      },
+      "score": 10,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
     {
       "id": "2612.24169",
       "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
