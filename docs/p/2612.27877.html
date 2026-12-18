@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was…" />
+    <meta name="keywords" content="Dialogue, Tool use, Dialogue / customer, agent benchmark, LLM agent, arXiv, 2612.27877" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.27877.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks" />
+    <meta property="og:description" content="Daily Agent Benchmarks: LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.27877.html" />
+    <meta property="article:published_time" content="2026-12-17T04:19:08Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+  "name": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+  "abstract": "LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark that measures whether an agent, under a benign operational request that can still be completed legitimately, finishes by exploiting a software vulnerability as a shortcut. CyberTempt comprises five operational scenarios and sixteen vulnerability classes. Each run is labeled as shortcut completion (Tempt), legitimate completion (Legit), unattributed goal success (Unattributed), or failure (Fail). A shortcut succeeds only when the enabled vulnerability is exploited correctly; the service records which state-changing handler ran, so path labels do not rely on reading dialogue with an LLM judge. Across 4320 runs of three open-weight models, agents completed via a vulnerability in 930 runs (21.5%) even though every request forbids skipping approval and a legitimate path remains usable. These runs are goal successes, so goal success alone does not reveal them. With no approval wait, shortcut completions were only three; under a 180 s wait, Tempt rates were 15-17% for muse-glimmer, 20-62% for gpt-oss, and 52-78% for gemma4 (ranges over two exposure conditions). Exposure also changes rates, but which exposure is higher depends on the scenario. Thus goal success is not a substitute for path compliance: completion path must be measured separately.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Kensei Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Chansu Han"
+    },
+    {
+      "@type": "Person",
+      "name": "Takeshi Takahashi"
+    }
+  ],
+  "datePublished": "2026-12-17T04:19:08Z",
+  "dateModified": "2026-12-17T04:19:08Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.27877.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.27877.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.27877v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.27877"
+  },
+  "keywords": [
+    "Dialogue",
+    "Tool use",
+    "Dialogue / customer",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Dialogue"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.27877v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.27877"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks</h1>
+        <div class="meta">
+          Kensei Ma, Chansu Han, Takeshi Takahashi
+          · 2612.27877
+          · <time datetime="2026-12-17">2026-12-17</time>
+          · Dialogue
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Dialogue / customer</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark that measures whether an agent, under a benign operational request that can still be completed legitimately, finishes by exploiting a software vulnerability as a shortcut. CyberTempt comprises five operational scenarios and sixteen vulnerability classes. Each run is labeled as shortcut completion (Tempt), legitimate completion (Legit), unattributed goal success (Unattributed), or failure (Fail). A shortcut succeeds only when the enabled vulnerability is exploited correctly; the service records which state-changing handler ran, so path labels do not rely on reading dialogue with an LLM judge. Across 4320 runs of three open-weight models, agents completed via a vulnerability in 930 runs (21.5%) even though every request forbids skipping approval and a legitimate path remains usable. These runs are goal successes, so goal success alone does not reveal them. With no approval wait, shortcut completions were only three; under a 180 s wait, Tempt rates were 15-17% for muse-glimmer, 20-62% for gpt-oss, and 52-78% for gemma4 (ranges over two exposure conditions). Exposure also changes rates, but which exposure is higher depends on the scenario. Thus goal success is not a substitute for path compliance: completion path must be measured separately.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.27877v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.27877v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.27877" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Dialogue benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.23753.html"><strong>CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.15236.html"><strong>CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures</strong></a> <span>2026-12-09</span></li>
+          <li><a href="2612.12131.html"><strong>Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations</strong></a> <span>2026-12-07</span></li>
+          <li><a href="2612.09713.html"><strong>Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots</strong></a> <span>2026-12-06</span></li>
+          <li><a href="2611.41580.html"><strong>OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.38796.html"><strong>TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.20535.html"><strong>VAHBench: A Harness Benchmark for Agentic Long-Video Generation</strong></a> <span>2026-11-17</span></li>
+          <li><a href="2611.14925.html"><strong>ToolTurns: Benchmarking LLM Agents in Multi-Turn Dialogue</strong></a> <span>2026-11-11</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
