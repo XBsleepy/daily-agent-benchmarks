@@ -1,19 +1,19 @@
 {
   "date": "2026-12-17",
-  "count": 10,
+  "count": 11,
   "report": {
     "date": "2026-12-17",
-    "count": 10,
+    "count": 11,
     "themes": [
       {
         "id": "tool-use",
-        "count": 4,
+        "count": 5,
         "en": "Tool use",
         "zh": "工具使用"
       },
       {
         "id": "multimodal",
-        "count": 2,
+        "count": 3,
         "en": "Multimodal",
         "zh": "多模态"
       },
@@ -30,6 +30,18 @@
         "zh": "代码智能体"
       },
       {
+        "id": "safety",
+        "count": 1,
+        "en": "Safety",
+        "zh": "安全"
+      },
+      {
+        "id": "planning",
+        "count": 1,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
         "id": "web",
         "count": 1,
         "en": "Web agents",
@@ -40,17 +52,11 @@
         "count": 1,
         "en": "Memory",
         "zh": "记忆"
-      },
-      {
-        "id": "conversation",
-        "count": 1,
-        "en": "Dialogue / customer",
-        "zh": "对话 / 客服"
       }
     ],
     "en": {
-      "headline": "10 new agent benchmarks",
-      "summary": "On December 17, 2026, arXiv listed 10 new agent benchmarks. Work clustered around Tool use (4), Multimodal (2), Science lab (2), and Coding agents (2).",
+      "headline": "11 new agent benchmarks",
+      "summary": "On December 17, 2026, arXiv listed 11 new agent benchmarks. Work clustered around Tool use (5), Multimodal (3), Science lab (2), and Coding agents (2).",
       "highlights": [
         {
           "id": "2612.29183",
@@ -70,8 +76,8 @@
       ]
     },
     "zh": {
-      "headline": "新增 10 篇 Agent Benchmark",
-      "summary": "2026年12月17日，arXiv 新增 10 篇 Agent Benchmark。当日主题集中在工具使用（4）、多模态（2）、科学实验（2）、代码智能体（2）。",
+      "headline": "新增 11 篇 Agent Benchmark",
+      "summary": "2026年12月17日，arXiv 新增 11 篇 Agent Benchmark。当日主题集中在工具使用（5）、多模态（3）、科学实验（2）、代码智能体（2）。",
       "highlights": [
         {
           "id": "2612.29183",
@@ -92,6 +98,42 @@
     }
   },
   "papers": [
+    {
+      "id": "2612.29683",
+      "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+      "abstract": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's interpretation of contextual information, manipulating this information can induce contextually inappropriate tool invocations (tool hijacking). In agentic autonomous driving, untrusted environmental information (e.g., text on roadside displays) can manipulate driving agents into invoking safety-critical tools. In this work, we investigate tool hijacking in autonomous driving through indirect prompt injection, whereby adversarial environmental information induces contextually unjustified driving actions. To facilitate our investigation, we introduce DriveInject, a benchmark comprising 5,988 cases spanning 7 driving actions. In DriveInject, we pair adversarial messages with genuine counterparts to jointly assess security and operational utility. Using our benchmark, we evaluate the effectiveness of tool hijacking in autonomous driving with eight language models in the textual setting, with further evaluation of selected models in visual and closed-loop settings. Our results reveal susceptibility to tool hijacking across all eight models, with textual attack success rates of 12.8-33.9% among the five models evaluated on the full benchmark. In closed-loop experiments in CARLA, 49-55% of episodes with tool hijacking result in targeted driving actions. Our two proposed mitigation techniques, reasoning-based mitigation and adapter-based fine-tuning, improve security in textual cases. However, persistent vulnerabilities in closed-loop driving highlight the need for system-level safeguards beyond agent-level mitigations.",
+      "authors": [
+        "Fozle Rabbi Shafi",
+        "Mahdieh Safarzadehvahed",
+        "M. Anwar Hossain",
+        "Mohammad Zulkernine"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-17T21:21:42Z",
+      "updated": "2026-12-17T21:21:42Z",
+      "announced_date": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "comment": "Preprint. This manuscript is currently under peer review",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.29683v1",
+        "pdf": "https://arxiv.org/pdf/2612.29683v1",
+        "html": "https://arxiv.org/html/2612.29683"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use",
+        "safety",
+        "planning",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
     {
       "id": "2612.29424",
       "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",

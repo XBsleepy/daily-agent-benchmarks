@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in…" />
+    <meta name="keywords" content="Coding / SWE, Coding agents, Safety, agent benchmark, LLM agent, arXiv, 2612.30302" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.30302.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.30302.html" />
+    <meta property="article:published_time" content="2026-12-18T08:40:30Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+  "name": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+  "abstract": "Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing coding-agent benchmarks primarily evaluate whether an agent completes a task successfully, but do not assess whether it completes the task using only the minimal data and privileges required. To assess whether the minimization principle holds, we introduce Workflow Analyzer to identify potential privacy and security vulnerabilities in skill-conditioned coding agents and patch existing tasks to capture these overlooked risks through iterative task evolution. Following Workflow Analyzer, we present Patch-Bench, which contains 100 synthetic coding tasks constructed from existing skill-use tasks with functionally benign but security-relevant minimization requirements. Patch-Bench turns identified potential risks into reproducible and verifiable tests. For each task, we let agents run on Docker environments with independent utility and safety verifiers. This design distinguishes task competence from least-privilege execution. Patch-Bench enables systematic measurement of whether skill-using agents can preserve task utility while minimizing data exposure and operational authority. We conduct comprehensive evaluations on Patch-Bench to validate that existing benign skill-use agents may unintentionally request excessive data access and privileges out of the task scope. The results further suggest that functional success does not guarantee adherence to data-access and privilege boundaries during agent execution. Our code and benchmark are available at https://github.com/teapotliid/patchbench, and the task catalog and leaderboard are hosted at https://teapotliid.github.io/patchbench/.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Haoran Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yulin Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenbin Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Huihao Jing"
+    },
+    {
+      "@type": "Person",
+      "name": "Haochen Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Sirui Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Sirui Han"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuai Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yangqiu Song"
+    }
+  ],
+  "datePublished": "2026-12-18T08:40:30Z",
+  "dateModified": "2026-12-18T08:40:30Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.30302.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.30302.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.30302v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.30302"
+  },
+  "keywords": [
+    "Coding / SWE",
+    "Coding agents",
+    "Safety",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Coding / SWE"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.30302v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.30302"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents</h1>
+        <div class="meta">
+          Haoran Li, Yulin Chen, Yuxuan Liu, Wenbin Hu, Huihao Jing, Haochen Shi, Sirui Zhang, Sirui Han, Shuai Wang, Yangqiu Song
+          · 2612.30302
+          · <time datetime="2026-12-18">2026-12-18</time>
+          · Coding / SWE
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span><span class="chip">Safety</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing coding-agent benchmarks primarily evaluate whether an agent completes a task successfully, but do not assess whether it completes the task using only the minimal data and privileges required. To assess whether the minimization principle holds, we introduce Workflow Analyzer to identify potential privacy and security vulnerabilities in skill-conditioned coding agents and patch existing tasks to capture these overlooked risks through iterative task evolution. Following Workflow Analyzer, we present Patch-Bench, which contains 100 synthetic coding tasks constructed from existing skill-use tasks with functionally benign but security-relevant minimization requirements. Patch-Bench turns identified potential risks into reproducible and verifiable tests. For each task, we let agents run on Docker environments with independent utility and safety verifiers. This design distinguishes task competence from least-privilege execution. Patch-Bench enables systematic measurement of whether skill-using agents can preserve task utility while minimizing data exposure and operational authority. We conduct comprehensive evaluations on Patch-Bench to validate that existing benign skill-use agents may unintentionally request excessive data access and privileges out of the task scope. The results further suggest that functional success does not guarantee adherence to data-access and privilege boundaries during agent execution. Our code and benchmark are available at https://github.com/teapotliid/patchbench, and the task catalog and leaderboard are hosted at https://teapotliid.github.io/patchbench/.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.30302v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.30302v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.30302" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Coding / SWE benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.28863.html"><strong>TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.28517.html"><strong>From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.28293.html"><strong>GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.26821.html"><strong>Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.26678.html"><strong>SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.23840.html"><strong>SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.22564.html"><strong>4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling</strong></a> <span>2026-12-14</span></li>
+          <li><a href="2612.21946.html"><strong>SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks</strong></a> <span>2026-12-14</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
