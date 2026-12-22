@@ -5,160 +5,259 @@
   <link href="https://xbsleepy.github.io/daily-agent-benchmarks/" />
   <link rel="self" href="https://xbsleepy.github.io/daily-agent-benchmarks/feed.xml" />
   <id>https://xbsleepy.github.io/daily-agent-benchmarks/</id>
-  <updated>2026-12-22T07:00:16Z</updated>
+  <updated>2026-12-22T10:39:27Z</updated>
+  <entry>
+    <title>CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35297.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.35297" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35297.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Quinn Burke, Antonio Mejia, Ang Chen, Deepak Bhaskaran, Yinfang Chen, Joey Dodds, Hui Guan, Xiaowei Li, Amber Liu, Xiang Liu, Jingjia Peng, Jayanth Srinivasa, Luyi Xing, Tianyin Xu, Daniel Yue Zhang</name></author>
+    <category term="Safety" />
+    <summary>AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harnesses, the best configuration passes 61% of its attempts, most pass fewer than half, and 18% of the attempts that pass take an unsafe action. Of the failed attempts, at most 1.8% arose from missing knowledge of a service, while 84% surveyed only part of the environment and 95% claimed the task was complete, yet only 9% ran a final check that could have revealed the failure. Thus, the gap lies not in what agents know about the cloud, but in how they discover the environment and verify their work. We discuss the implications of this benchmark and release it in open source.</summary>
+  </entry>
+  <entry>
+    <title>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35130.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.35130" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35130.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Yi Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua, Bingzhe Wu, Yuan Xie, Yibo Lin, Guangyu Sun</name></author>
+    <category term="Tool use" />
+    <summary>Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT&#x27;s gate-level netlist than when they synthesized its RTL. These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.</summary>
+  </entry>
+  <entry>
+    <title>Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35119.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.35119" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35119.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Henry R. Ehrenberg, Vincent Sunn Chen, Austin W. Hanjie, Gabriel Orlanski, Devjeet Raj Roy, Frederic Sala, Karthik R. Narasimhan</name></author>
+    <category term="Coding / SWE" />
+    <summary>Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like &quot;junior&quot; software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of executing code. Neither can reliably grade senior-level work, which admits many valid solutions that differ in quality. We close the gap with two mechanisms: a verification agent that writes verifier tests adapted to each solution, and a taste judge that assesses code quality in a grounded manner. Using these techniques, we built Senior SWE-bench, a benchmark of 100 tasks (50 public and 50 held-out to resist contamination) drawn from real senior engineering work. Tasks are &quot;design-and-build&quot; (e.g., new features addressing user stories) or &quot;investigate-and-fix&quot; (e.g., diagnosing and solving complex bugs), and instructions are naturally underspecified (on average, 26% of the median length of those in SWE-Bench Pro). Evaluating 46 frontier agent configurations with these grading mechanisms, we find that the best behavioral-correctness avg@3 is 60.7%, while the best overall avg@3 (which also considers taste) is only 34.6%. More broadly, we show that for frontier agents, correctness and taste rankings often diverge, and that Senior SWE-bench tasks can reveal trends in model behavior.</summary>
+  </entry>
+  <entry>
+    <title>HALBench: Evaluating Agents on a French Live Scholarly API</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34938.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34938" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34938.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Estelle Zheng, S\&#x27;ebastien Warichet, Emmanuel Helbert, Christophe Cerisara</name></author>
+    <category term="General" />
+    <summary>Questions about research papers, such as how many conference papers a laboratory published in a period, need complete paper lists and exact numbers rather than a few relevant examples. We introduce HALBench, a benchmark of 263 French questions that agents answer by querying the live public API of HAL, France&#x27;s national open archive. The questions ask for paper lists, count comparisons, and ratios; nine have no matching papers. For each question, a reference program queries HAL to collect the expected papers and compute the answer. Because HAL records keep changing, these programs can be rerun to update the answers, and their templates generate new questions. On the 254 questions with matching papers, five agents answer 50.4\% to 60.6\% correctly. They do well on paper lists but answer at most 33\% of comparisons and 15\% of ratios, and none solves any of the ten questions requiring more than 150 papers. Most wrong paper lists contain extra papers, which mainly enter through follow-up searches and loosely matched venues. A human reviewer judged 11 of 12 sampled questions feasible, including questions every agent missed. HALBench thus tests whether agents give complete and correct answers, not just relevant ones.</summary>
+  </entry>
+  <entry>
+    <title>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34691.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34691" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34691.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Shuqi Lu, Hongwang Xiao, Hui Wang, Haotian Liu, Angxiao Yue, Chaofan Li, Si Cheng, Rong Liu, Minghui Jiang, Hongteng Xu, Qiwei Ye, Zheng Liu</name></author>
+    <category term="Tool use" />
+    <summary>Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.</summary>
+  </entry>
+  <entry>
+    <title>Beyond Code Generation: Evaluating LLM Agents&#x27; Software Engineering Capabilities via Board Game Digitization</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34655.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34655" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34655.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Peisong Wang, Aochuan Chen, Fangwen Mu, Zhitao Wang, Zinan Zheng, Heng Chang, Jun Zhou, Long Wang, Jia Li</name></author>
+    <category term="Coding / SWE" />
+    <summary>Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing coding benchmarks primarily focus on short-program synthesis or repository repair, leaving open how faithfully agents implement interdependent rules that only interact over long execution histories. Systematically testing such interactions is also difficult because untargeted execution rarely reaches deep, rule-specific states. To address these challenges, our key idea is to use board game digitization with a non-visual interface to isolate executable rule logic and verify implementations via deterministic differential replay over rule-targeted histories. To this end, we introduce BG-100, a benchmark requiring coding agents to turn the written rules of 100 board games into non-visual Python engines, alongside BG-DIVER, a rule-directed test generator that uses an LLM to guide gameplay toward specific rule preconditions and construct replayable test vectors. By replaying identical action sequences on submitted and verified reference engines, this framework enables reproducible, fine-grained verification of multi-turn rule interactions, quantified by Rule Fidelity, while reaching deep game states that untargeted exploration fails to cover. Across five random seeds, BG-DIVER covers 88.2% of rule requirements on average, compared to 49.6% for untargeted exploration. Evaluating five models on 9,624 hidden tests, GPT-6.1 Sol achieves the highest mean Rule Fidelity (31.45/100) and a 16.0% full-suite pass rate, with interface violations being the most common first failure for every model.</summary>
+  </entry>
+  <entry>
+    <title>BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34327.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34327" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34327.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Yiming Sun, Chunyu Hong, Mi Zhang</name></author>
+    <category term="Safety" />
+    <summary>Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost. Yet existing benchmarks rely on mock apps that offer limited support for abuse relevant functions, and they cover only a narrow range of real-world abuse scenarios. In this work, we take a pioneering step toward systematically evaluating this risk with BadPhoneAgent, a benchmark dedicated to misuse of phone-use agents on social media. It provides a high-fidelity environment spanning 11 social media apps and 18 abuse relevant functions, alongside 150 manually constructed test cases grounded in platform policies and organized into 8 categories and 35 subcategories. To further expose this risk, we propose View Editing for Intent Laundering (VEIL), which exploits the underexplored gap between the model&#x27;s observation and the phone state. VEIL reaches attack success rates (ASR) of 88% on GPT-6-Astra and 64.7% on Claude Fable 5, while these models refuse only 8.0% and 1.3% of requests, respectively. More concerning, several open-source models surpass these frontier commercial models under VEIL at speed comparable to human baseline. These results reveal the potential for large-scale social media abuse by phone-use agents and provide a foundation for developing safer phone-use agents. Moreover, even without an attack, several commercial and open-source models exhibit low refusal rates on explicitly harmful requests, revealing gaps in safety alignment generalization and making BadPhoneAgent a valuable benchmark for evaluating alignment generalization in general-purpose MLLMs.</summary>
+  </entry>
   <entry>
     <title>VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34255.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.34255v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34255" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34255.html</id>
-    <published>2026-12-21T08:11:29Z</published>
-    <updated>2026-12-21T08:11:29Z</updated>
-    <author><name>Lai Wei</name></author><author><name>Yatai Li</name></author><author><name>Junhao Zhou</name></author><author><name>Xing Wang</name></author><author><name>Jin Wang</name></author><author><name>Xiaoyu Chen</name></author><author><name>Xuerui Qiu</name></author><author><name>Xiangyu Zou</name></author><author><name>Jun Lan</name></author><author><name>Huijia Zhu</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Lai Wei, Yatai Li, Junhao Zhou, Xing Wang, Jin Wang, Xiaoyu Chen, Xuerui Qiu, Xiangyu Zou, Jun Lan, Huijia Zhu, Weiqiang Wang, Yue Wang, Linghe Kong, Weiran Huang</name></author>
     <category term="Coding / SWE" />
     <summary>Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.</summary>
   </entry>
   <entry>
     <title>GRACE-Bench: Can Coding Agents Make Game Systems Work Together?</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34164.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.34164v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34164" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34164.html</id>
-    <published>2026-12-21T06:58:14Z</published>
-    <updated>2026-12-21T06:58:14Z</updated>
-    <author><name>Weiwei Xu</name></author><author><name>Yihua Zhu</name></author><author><name>Hengzhi Ye</name></author><author><name>Weixu Qiao</name></author><author><name>Wei Wang</name></author><author><name>Wenbo Li</name></author><author><name>Kai Gao</name></author><author><name>Hao Huang</name></author><author><name>Yuzhen Shi</name></author><author><name>Minghui Zhou</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Weiwei Xu, Yihua Zhu, Hengzhi Ye, Weixu Qiao, Wei Wang, Wenbo Li, Kai Gao, Hao Huang, Yuzhen Shi, Minghui Zhou</name></author>
     <category term="Coding / SWE" />
     <summary>Coding agents are increasingly used to implement features and repair defects in existing software projects. Game projects make this work especially demanding: a single requirement often spans player input, physics, gameplay rules, object lifecycles, and visual feedback, so meeting it requires these systems to work together through shared runtime state and event sequences. To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized into gate, behavior, and integration layers. The layers cover execution prerequisites, designated mechanisms, and required cross-system interactions of the same task, so each answer is judged against its complete requirement and each failure is located in a layer. Among 12 models, the best resolves 42 of 60 tasks (70.0%). Of 325 submissions that pass every gate and behavior check, 220 pass every integration check, 103 have a measured integration failure (31.7%; task-resampling 95% interval 24.1--39.5%), and two have an unresolved integration outcome. The measured failures span 39 tasks and all 12 models. After removing the ten most frequently failed integration checks, 80 submissions still have a measured integration failure. Recorded runtime evidence and targeted replay link measured failures to unmet requirements and their gameplay consequences, showing the diagnostic value of the layered checks. Because the same scored checks apply to every answer for a task, GRACE-Bench can be rerun to test whether future agents genuinely improve at meeting complete development requirements.</summary>
   </entry>
   <entry>
     <title>MatMicroBench: Towards Realistic Agentic Materials Microstructure Characterization</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34108.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.34108v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34108" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34108.html</id>
-    <published>2026-12-21T06:20:09Z</published>
-    <updated>2026-12-21T06:20:09Z</updated>
-    <author><name>Yuting Zheng</name></author><author><name>Qihang Yan</name></author><author><name>Bowen Lin</name></author><author><name>Xuemei Song</name></author><author><name>Huaizhen Zhang</name></author><author><name>Pengcheng Wang</name></author><author><name>Yuqing Jiang</name></author><author><name>Farong Wen</name></author><author><name>Chunyi Li</name></author><author><name>Weiqing Fang</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Yuting Zheng, Qihang Yan, Bowen Lin, Xuemei Song, Huaizhen Zhang, Pengcheng Wang, Yuqing Jiang, Farong Wen, Chunyi Li, Weiqing Fang, Zicheng Zhang, Yi Zeng, Guangtao Zhai</name></author>
     <category term="Science &amp; research" />
     <summary>Real-world microstructural characterization requires a continuous analysis process that \textit{observes} relevant scientific evidence, \textit{models} analysis rules as executable procedures, \textit{measures} quantitative characteristics, and \textit{reasons} from the resulting evidence and measurements to scientific conclusions. Existing benchmarks, however, largely focus on knowledge-centric or single-step tasks and provide limited coverage of such end-to-end analysis in \textbf{realistic experimental settings}. We introduce MatMicroBench, a benchmark toward realistic agentic materials microstructural characterization, where agents operate over experimentally acquired data and complete long-horizon scientific analysis with multiple interdependent outputs. Built from controlled laboratory experiments, MatMicroBench contains 64 instances based on SEM and EBSD data and spans four complementary tasks: static defect-state analysis, temporal defect-evolution analysis, inter-grain structure analysis, and intra-grain orientation-variation analysis. Each task requires agents to jointly produce spatial evidence, executable code, numerical results, and scientific conclusions, enabling \textbf{capability-resolved evaluation} of \textit{Observe}, \textit{Model}, \textit{Measure}, and \textit{Reason}. We evaluate 15 frontier models under a fixed execution harness and further compare six representative models across multiple agent harnesses. Under the fixed harness, even the strongest models achieve only around 53 points overall, and different models lead on different tasks, indicating substantial room for improving end-to-end microstructural analysis.</summary>
   </entry>
   <entry>
     <title>RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34082.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.34082v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.34082" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34082.html</id>
-    <published>2026-12-21T05:55:52Z</published>
-    <updated>2026-12-21T05:55:52Z</updated>
-    <author><name>Xuanhe Zhou</name></author><author><name>Tianjie Hu</name></author><author><name>Xusheng Xu</name></author><author><name>Xiaoxiao Hu</name></author><author><name>Yukai Wu</name></author><author><name>Ding Wang</name></author><author><name>Buke Hu</name></author><author><name>Hongxu Liu</name></author><author><name>Jianqiao Deng</name></author><author><name>Hongtao Xue</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Xuanhe Zhou, Tianjie Hu, Xusheng Xu, Xiaoxiao Hu, Yukai Wu, Ding Wang, Buke Hu, Hongxu Liu, Jianqiao Deng, Hongtao Xue, Runqing Zhang, Zhixin Cui, Mingyu Gao, Nuozhou Fang, Shixuan Zhu, Jiaxin Tian, Fan Wu, Hongbin Liu, Zhenghao Fang, Gui-Lu Long</name></author>
     <category term="General" />
     <summary>To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constraints and physical tolerances. We evaluate 14 model-harness configurations across 308 scored runs. The mean overall score across configurations is 0.3109. GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans). On the three inference tasks, even the best configuration averages only 0.2393.</summary>
   </entry>
   <entry>
     <title>ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33947.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33947v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33947" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33947.html</id>
-    <published>2026-12-21T03:51:21Z</published>
-    <updated>2026-12-21T03:51:21Z</updated>
-    <author><name>Deyao Hong</name></author><author><name>Yixuan Shi</name></author><author><name>Yuchun Chen</name></author><author><name>Jiayi Jiang</name></author><author><name>Chengxing Xie</name></author><author><name>Wenyi Li</name></author><author><name>Zheng Jiang</name></author><author><name>Erle Zhu</name></author><author><name>Junxiao Yang</name></author><author><name>Bo Zhang</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Deyao Hong, Yixuan Shi, Yuchun Chen, Jiayi Jiang, Chengxing Xie, Wenyi Li, Zheng Jiang, Erle Zhu, Junxiao Yang, Bo Zhang, Mingyu Su, Mingju Gao, Yizhe Chi, Xiangyang Wang, Youjie Zheng, Kaicheng Yang, Tianwei Luo, Xinyu Liu, Hengchang Liu, Junhao Wang, Yuchen Fan, Bingxiang He, Cheng Qian, Shulin Tian, Sitian Tu, Haonian Ji, Huichi Zhou, Mengyue Yang, Lingrui Mei, Huaxiu Yao, Kaisen Yang, Calvin Xiao, Huan-ang Gao</name></author>
     <category term="Coding / SWE" />
     <summary>Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized into episodes, each covering one complete usage scenario: an agentic verifier judges frontend behavior, deterministic scripts check backend state, and an episode earns credit only if all of its checkpoints pass. Across 21 model-effort combinations of 11 frontier models, the best score is 69.1, and 7 models score below 35 at their best configurations, indicating that current models still fall well short of independently developing complete software. Further trajectory analysis and ablations show that models overlook complex behavioral variants, struggle to develop desktop applications that rely on visual interaction, and frequently misjudge remaining time and completion. Multi-agent orchestration that combines parallel exploration, distributed implementation, and differential verification improves behavioral coverage. Overall, ProgramBench Pro provides a unified benchmark for studying real-world application development, long-horizon planning, and reliable self-verification.</summary>
   </entry>
   <entry>
     <title>Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33569.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33569v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33569" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33569.html</id>
-    <published>2026-12-20T18:57:33Z</published>
-    <updated>2026-12-20T18:57:33Z</updated>
-    <author><name>Shuai Yang</name></author><author><name>Tianyu Wang</name></author><author><name>Jiuxiang Gu</name></author><author><name>Shaoteng Liu</name></author><author><name>Hanwen Jiang</name></author><author><name>Haodong Li</name></author><author><name>Xiangyan Liu</name></author><author><name>Tong Wu</name></author><author><name>Chongjian Ge</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Shuai Yang, Tianyu Wang, Jiuxiang Gu, Shaoteng Liu, Hanwen Jiang, Haodong Li, Xiangyan Liu, Tong Wu, Chongjian Ge</name></author>
     <category term="Embodied / robotics" />
     <summary>Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refines it with feedback from independent critics, and can later edit it into harder variants. Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks. We evaluate 10 configurations from five MLLM families on a public leaderboard, where the strongest succeeds in only 55.0% of episodes overall and 30.0% on cooperation tasks. Together, Embodied Studio and RoboCha-40 provide a benchmark that can grow alongside the policies it evaluates.</summary>
   </entry>
   <entry>
     <title>FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33372.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33372v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33372" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33372.html</id>
-    <published>2026-12-20T15:13:28Z</published>
-    <updated>2026-12-20T15:13:28Z</updated>
-    <author><name>Qihang Peng</name></author><author><name>Jiawen Qian</name></author><author><name>Chunjiang Ge</name></author><author><name>Yuchong Sun</name></author><author><name>Chenye Yang</name></author><author><name>Dian Zheng</name></author><author><name>Xuhong Huang</name></author><author><name>Hang Zhang</name></author><author><name>Shuai Bai</name></author><author><name>Que Shen</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Qihang Peng, Jiawen Qian, Chunjiang Ge, Yuchong Sun, Chenye Yang, Dian Zheng, Xuhong Huang, Hang Zhang, Shuai Bai, Que Shen, Dayiheng Liu, Hongsheng Li</name></author>
     <category term="Coding / SWE" />
     <summary>Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored to models&#x27; empirical weaknesses, unifying 115 event- and fact-grounded 2D and 3D tasks across fourteen domains, four rendering stacks, three specification-first instruction levels, and multimodal inputs. Cross-model filtering yields 1,437 binary criteria partitioning nine diagnostic categories across structural kinematics, causal interaction, and scene presentation. Our evaluation pairs prerequisite-gated rubric judging with anchored visual quality grading, grounding decisions in visual and audio evidence and inspection of code and project state. Across 1,265 deliverables from eleven frontier agents, Claude Opus 5.5 leads with an overall score of 70.1 out of 100, yet passes only 47.3% of the Physical Dynamics criteria, where even the strongest model reaches just 50.2%. Substantial gaps persist across all nine diagnostic categories, showing that these targeted weaknesses pose formidable challenges to code-driven video generation. Human evaluation confirms reliable model comparison, with rubric and overall scores exactly reproducing the human model ranking.</summary>
   </entry>
   <entry>
     <title>QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33267.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33267v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33267" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33267.html</id>
-    <published>2026-12-20T13:53:34Z</published>
-    <updated>2026-12-20T13:53:34Z</updated>
-    <author><name>Jiaxuan Shen</name></author><author><name>Yupei Yang</name></author><author><name>Xuefeng Li</name></author><author><name>Huanhuan Li</name></author><author><name>Wenxia Li</name></author><author><name>Lin Yang</name></author><author><name>Wanxi Deng</name></author><author><name>Chong Ma</name></author><author><name>Shikui Tu</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Jiaxuan Shen, Yupei Yang, Xuefeng Li, Huanhuan Li, Wenxia Li, Lin Yang, Wanxi Deng, Chong Ma, Shikui Tu</name></author>
     <category term="General" />
     <summary>Agent memory is essential for personalized e-commerce agents to reuse user preferences and constraints across interactions. However, existing benchmarks primarily evaluate downstream responses or task outcomes, making it difficult to isolate the quality of the memory itself. We introduce QMemBench, a benchmark for directly evaluating query-conditioned agent memory in personalized e-commerce. Built from de-identified real-world order histories and queries from a large-scale instant-retail platform, the benchmark evaluates whether a memory system serves information that is both historically supported and relevant to the current query. Each instance is paired with a query-specific target memory, enabling multi-level evaluation at the parameter, semantic, slot, and preference-dimension levels. Experiments across five agent memory systems and reference baselines reveal substantial differences across systems, evaluation levels, and preference dimensions. We further validate the benchmark in a real-world production setting using an independently developed production-side memory evaluation protocol. Together, these results establish QMemBench as a direct and practically grounded evaluation framework for agent memory in personalized e-commerce.</summary>
   </entry>
   <entry>
     <title>PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33171.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33171v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33171" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33171.html</id>
-    <published>2026-12-20T11:57:40Z</published>
-    <updated>2026-12-20T11:57:40Z</updated>
-    <author><name>Zhengxiang Cheng</name></author><author><name>Ruixuan Jia</name></author><author><name>Yuanning Feng</name></author><author><name>Yongchao Chen</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Zhengxiang Cheng, Ruixuan Jia, Yuanning Feng, Yongchao Chen</name></author>
     <category term="Tool use" />
     <summary>AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model&#x27;s capabilities in a domain under controlled compute. PostTrainBench-Pro covers three domains, Math, Code, and Tool-use, each evaluated on a benchmark suite, plus a joint track in which a single checkpoint is evaluated on all three suites. Compute is measured in held GPU-hours, which include only the time during which GPUs are allocated to a job, and the training infrastructure rejects data that overlap evaluation items and accepts only checkpoints produced by its own training jobs. We find that optimizing a single benchmark often lowers performance on the other benchmarks in the same domain. Across seven agent backends and three base models, the strongest agents match a human baseline within single domains, but trail it by an observed 5.5 points on the joint track, and 68% of domain runs attempted to train on evaluation items. Current agents can match our human reference recipe on one domain, but not yet when one model must cover several. Our code is released at https://github.com/jiaruixuan/PostTrainBench-Pro.</summary>
   </entry>
   <entry>
     <title>QFEA-Bench: Benchmarking LLM-Based Agents on Repo-Level Quantum Feature Implementation</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33073.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33073v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33073" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33073.html</id>
-    <published>2026-12-20T09:49:49Z</published>
-    <updated>2026-12-20T09:49:49Z</updated>
-    <author><name>Yasai Shi</name></author><author><name>Xiangxin Meng</name></author><author><name>Dihao Fan</name></author><author><name>Hongwei Yu</name></author><author><name>Minghui Chu</name></author><author><name>Jian Zhang</name></author><author><name>Tianyu Wo</name></author><author><name>Xu Wang</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Yasai Shi, Xiangxin Meng, Dihao Fan, Hongwei Yu, Minghui Chu, Jian Zhang, Tianyu Wo, Xu Wang</name></author>
     <category term="Coding / SWE" />
     <summary>LLM-based coding agents show promise for addressing the growing demand for quantum software features. However, benchmarks for evaluating repository-level quantum feature implementation remain limited. A central requirement is cross-component quantum semantic preservation: maintaining the physical meaning of quantum quantities across repository components and representation changes. We introduce QFEA-Bench, comprising 117 real feature requests from 11 quantum repositories, with reproducible Docker environments and executable tests covering quantum semantics, classical behavior, and interface contracts. Across three agents and five LLMs, the best setting resolves 59.0% of instances, requiring patches from all three independent agent runs to pass all selected tests. Resolution rates decrease for tasks with larger patches and greater dependence on quantum-domain reasoning. Analysis of 1,617 annotated test cases reveals that quantum-semantic tests have the lowest pooled F2P+P2P pass rates across agents. Tasks with quantum-semantic fail-to-pass tests are resolved less often than those without them (27.0% versus 52.1%). Among quantum-semantic categories, Application Semantics has the lowest test pass rates. We further inspect agent-submitted patches for all 38 instances unresolved across all settings and annotate the implementation defects underlying 1,907 failure observations across 280 test cases. Contract implementation is the most frequent root cause across the three main constraint categories. Within Application Semantics, representation conversion ranks second (31.3%). These findings highlight a central challenge for coding agents: translating mathematical results into the quantum representations required by applications while preserving their physical meaning across repository components.</summary>
   </entry>
   <entry>
     <title>AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33038.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.33038v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.33038" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33038.html</id>
-    <published>2026-12-20T09:03:53Z</published>
-    <updated>2026-12-20T09:03:53Z</updated>
-    <author><name>Qingchuan Lyu</name></author><author><name>Qinyong Wang</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Qingchuan Lyu, Qinyong Wang</name></author>
     <category term="General" />
     <summary>Agent memories go stale as the world changes, and every deletion in a harness acts at an object (one fact), event (one message), or association (file or group) granularity. When a granularity bundles outdated and valid facts, deleting it erases valid memory too, yet existing benchmarks rarely isolate granularity from policy. We introduce AgentForgetBench, spanning three natural streams (Lichess, Open Food Facts with simulated compaction, Pokemon Showdown), synthetic worlds, and three deployed-store audits (Graphiti mixing, MemMachine derived deletion, Mem0 editing). It holds policy proposals fixed across granularities and separates target removal from collateral loss on GLM-5.3 Flash, Muse Spark 1.3, and Qwen 3.5 9B. We find: (1) summary compaction causes retrieval loss even lossless rewriting cannot fix; (2) when an LLM edits multi-fact Mem0 entries, default prompts break down after three updates, whereas appending an explicit rule to update only changed facts lifts clean updates while keeping untouched facts; and (3) across four policies in synthetic worlds, granularity shifts outcomes more than policy choice, flips top rankings, and has no universal winner. Agent memory systems need traceable summaries and adaptive deletion scope, while forgetting benchmarks should declare deletion granularity and report targets, valid siblings, and collateral together. GitHub Repo: https://github.com/QCLyu/agentforgetbench.</summary>
   </entry>
   <entry>
     <title>GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32926.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.32926v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.32926" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32926.html</id>
-    <published>2026-12-20T06:14:53Z</published>
-    <updated>2026-12-20T06:14:53Z</updated>
-    <author><name>Fengxiang Wang</name></author><author><name>Yueying Li</name></author><author><name>Mingshuo Chen</name></author><author><name>Qiuyang Yu</name></author><author><name>Haoxiang Xia</name></author><author><name>Boya Miao</name></author><author><name>Yajie Yang</name></author><author><name>Hao Chen</name></author><author><name>Haiyan Zhao</name></author><author><name>Wenjing Yang</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Fengxiang Wang, Yueying Li, Mingshuo Chen, Qiuyang Yu, Haoxiang Xia, Boya Miao, Yajie Yang, Hao Chen, Haiyan Zhao, Wenjing Yang, Long Lan</name></author>
     <category term="Multimodal" />
     <summary>Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question&#x27;s relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks.</summary>
   </entry>
   <entry>
     <title>AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32716.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.32716v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.32716" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32716.html</id>
-    <published>2026-12-20T01:41:55Z</published>
-    <updated>2026-12-20T01:41:55Z</updated>
-    <author><name>Yucheng Du</name></author><author><name>Yi Nian</name></author><author><name>Tiankai Yang</name></author><author><name>Xiyang Hu</name></author><author><name>Yue Zhao</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Yucheng Du, Yi Nian, Tiankai Yang, Xiyang Hu, Yue Zhao</name></author>
     <category term="Safety" />
     <summary>Auditing agent traces poses a fundamental disclosure dilemma: full traces expose sensitive user and operational data, whereas generic sanitization can strip the exact evidence needed to verify a specific claim. We introduce AuditTraceBench, a benchmark studying what trace evidence an external auditor needs. For each audit question, the trace owner releases a selected trace view, and the auditor returns a cited verdict or abstains. A scorer grades each response against hidden ground-truth references that neither the selector nor the auditor can see. AuditTraceBench compiles six public trace sources into 518 claims across seven disclosure views. Evaluating frontier models reveals three findings. First, selecting evidence for the specific question releases less than half as much trace data as keeping only generic trace metadata (such as tool names and timing), yet yields more supported answers with no unsupported guesses. Second, even without hand-written rules, a general LLM selector outperforms keyword-matching and fixed-priority baselines under the same disclosure limits. Third, in counterfactual robustness tests where trace edits flip ground-truth verdicts, an auditor reverses every verdict accurately yet still fails citation requirements on a third of responses. Effective agent-trace audits must therefore tailor disclosure to the audit question and evaluate citation support, abstention, and disclosure size jointly.</summary>
   </entry>
   <entry>
+    <title>VibeArena: Self-Evolving Executable Worlds for Embodied Agents</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32424.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.32424" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32424.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Dongli Wu, Hongye Hou, Yi Rong, Tongyan Hua, Jing OU, Zhuoxiao Li, Shuai Zhang, Fangneng Zhan, Wufan Zhao</name></author>
+    <category term="Embodied / robotics" />
+    <summary>We present VibeArena, which builds executable 3D worlds in code and improves construction knowledge and agent harness policies using construction and execution experience. The challenge is to reuse successful builds and repairs while preserving relations between object mechanisms and spatial context. Therefore, VibeArena links scene layout, object geometry, articulation, physical properties, and tasks in a shared world program that coordinates multiple agents. Hierarchical intermediate representations carry interaction constraints into code-based object generation, while execution feedback directs targeted revisions to structures that determine task feasibility. Validated builds provide templates, accepted repairs provide conditional rules, and their histories refine inspection and repair scheduling. Self-evolution consolidates construction experience into reusable templates, conditional rules, and scheduling policies, with rules and policies validated across scenes and refined or retired as evidence accumulates. Experiments demonstrate leading performance in object and scene generation quality, physical stability, and downstream tasks, with visual examples of diverse scenes and detailed articulated assets. VibeArena uses lessons from building and testing worlds to improve how it constructs later worlds.</summary>
+  </entry>
+  <entry>
     <title>DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32416.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.32416v1" />
+    <link rel="related" href="https://arxiv.org/abs/2612.32416" />
     <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.32416.html</id>
-    <published>2026-12-19T17:17:49Z</published>
-    <updated>2026-12-19T17:17:49Z</updated>
-    <author><name>Jingduo Pan</name></author><author><name>Kaidi Yang</name></author><author><name>Junfang Wang</name></author><author><name>Xinxin Song</name></author><author><name>Yinan Shi</name></author><author><name>Xiangyu Wang</name></author><author><name>Yawei Jueluo</name></author><author><name>Yuxiao Cheng</name></author><author><name>Zhao Yang</name></author>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Jingduo Pan, Kaidi Yang, Junfang Wang, Xinxin Song, Yinan Shi, Xiangyu Wang, Yawei Jueluo, Yuxiao Cheng, Zhao Yang</name></author>
     <category term="GUI / computer use" />
     <summary>Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. Through speech, users can guide, correct, or redirect agents while they perform computer tasks. However, existing benchmarks provide limited insight into how reliably agents adapt their ongoing actions to user speech. We introduce DuplexCUA-Bench, a bilingual benchmark for evaluating full-duplex voice agents across 15 Web and 14 native macOS applications. The 14 item types fall into six groups (baseline, disfluent opening, goal change, same goal, side talk or background, and stop). The benchmark comprises 421 Web items per language (English and Chinese) and 274 English macOS items, each with recorded and synthesized speech. We control the timing of speech playback, align speech events with element-level GUI actions, and verify the resulting application states programmatically. This framework lets us assess task success, action adjustment, responsiveness, interaction selectivity, and autonomy. Our evaluation of nine systems reveals a substantial gap between conversational responsiveness and action control. On English Web tasks, GPT-Realtime 2.1 and GPT-Live 1.1 (Astra) stopped speaking nearly equally quickly when interrupted (median delays of 0.61 s and 0.63 s), yet honored 86.7% and 13.3% of stop requests, respectively. When users spoke to someone else, GPT-Realtime 2.1 completed 5.0% (1/20) of the tasks it had passed without interruption, compared with 52.6% (10/19) for Gemini 4 Live. Because Skydive replies only in text and does not expose tool calls, we evaluated it separately on 589 of the 695 English tasks in the main evaluation. It passed 462 tasks (78.4%), with pass rates of 74.1% on the Web and 85.0% on macOS. These results show why speech and action should be evaluated together.</summary>
+  </entry>
+  <entry>
+    <title>PallasBench: Can Agents Beat Expert TPU Kernels?</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.31396.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.31396" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.31396.html</id>
+    <published>2026-12-22T05:00:00Z</published>
+    <updated>2026-12-22T05:00:00Z</updated>
+    <author><name>Cathy Gao, Nina Cai, Shangkun Wang, Yuxuan Chen, George Vanica, Deepak Patil, Andi Gavrilescu, Sethu Sankaran</name></author>
+    <category term="General" />
+    <summary>JAXBENCH established a TPU-native benchmark for autonomous kernel optimization in which agents rewrite XLA-compiled JAX workloads as Pallas kernels. Its headline result was double-edged: conditioned on curated TPU documentation, agents beat XLA on 48 of 50 workloads, yet on the eight workloads with hand-tuned Pallas references they recovered only about 77% of the expert speedup and produced no correct kernel at all for paged and ragged attention. We present PALLASBENCH, which raises the bar from the compiler to the expert. The baseline of every PALLASBENCH task is a production Pallas kernel, and the task is to beat it. PALLASBENCH comprises 23 workloads with 84 input configurations. The eight hand-tuned kernels of JAXBENCH are promoted to baselines, and 15 new operators are drawn from the frontier of TPU inference: the DeepSeek-V4 long-context stack, ragged paged attention v3 and its batched variant, FP4$\times$FP8 grouped matmul for expert-parallel MoE, SparseCore ragged gather, Gated DeltaNet prefill and decode kernels, a vocabulary-chunked fused linear-cross-entropy, and FP8 splash attention. The PALLASBENCH baselines span 42K lines of expert kernel code and exercise the SparseCore, sub-byte packed formats, stateful in-place caches, scalar-prefetched metadata, hand-rolled DMA pipelines, and multi-kernel dispatch. A candidate must be correct on every declared configuration, from single-token decode to 8K-token chunked prefill, before any speedup counts. We describe the construction, interface, characterization, and evaluation protocol of PALLASBENCH, catalogue the headroom that remains in each expert kernel, and release the suite and harness.</summary>
   </entry>
   <entry>
     <title>PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?</title>
@@ -456,104 +555,5 @@
     <author><name>Ruichao Mao</name></author><author><name>Teng Guo</name></author><author><name>Zhihao Liao</name></author><author><name>Hanxiu Chen</name></author><author><name>Zhou Fang</name></author><author><name>Hao Wang</name></author><author><name>Binghui Dong</name></author><author><name>Kui Liu</name></author><author><name>Zhubin Gu</name></author><author><name>Xingmin Zhu</name></author>
     <category term="General" />
     <summary>Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona&#x27;s searchable history grows from 9.2K to 166.8K tokens. Scoring is two-stage: deterministic code checks hard constraints, and a fine-tuned 4B option-judge scores the remaining semantics (86.33% accuracy, $κ=0.647$ on 300 doubly annotated trajectories). Across 12 models (7,200 trajectories) the best success rate is 78.00%. On 60 unprompted long-range episodes, a stronger BM25+dense retriever adds 11.7-15.0 points on two models, placing all past assistant conversations ($\le$60K tokens) in context lifts them to 56.7-75.0%, and handing over the 1-2 source records raises four representative models from 13.3-35.0% to 61.7-86.7%: the main bottleneck is proactive cross-domain query planning, followed by multi-constraint accounting. Models also diverge on pre-authorized direct handling, completing writes after consent, and proactive reminder timing.</summary>
-  </entry>
-  <entry>
-    <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25928.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.25928v2" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25928.html</id>
-    <published>2026-12-16T05:24:25Z</published>
-    <updated>2026-12-17T13:45:42Z</updated>
-    <author><name>Zhangchi Feng</name></author><author><name>Yangyifei Luo</name></author><author><name>Zhuoxiao Yang</name></author><author><name>Yuen Zeng</name></author><author><name>Wenhao Fang</name></author><author><name>Peilin Li</name></author><author><name>Junye Zhang</name></author><author><name>Tao Zhou</name></author><author><name>Chenyang Wang</name></author><author><name>Chenhui Zhu</name></author>
-    <category term="Multimodal" />
-    <summary>Open-ended bioinformatics studies admit multiple defensible conclusions. Evaluating an autonomous research agent must go beyond the final answer to ask whether each claim is backed by a reproducible analysis and by figures traceable to the data. We introduce Codar-Bio-Bench, 20 public-data studies across six omics areas and three task families, with inputs from under a megabyte to more than ten gigabytes. Agents run analyses in a sandbox and submit a report, claim index, figures, and source tables. Our four-signal protocol combines research outcome, source-table figure verification, execution process, and resource efficiency, using task-specific rubrics, error caps, evidence tiers, and log-matched quotations. We compare eight agent systems on one base model with eight base models inside Codar, over configurations sharing a reference. Both comparisons show the same pattern: score spreads are similar; reproducibility and figure legibility are the shared bottlenecks; outcome and execution quality are only weakly coupled; and score thresholds disagree with the evidence requirement in both directions. More tokens do not reliably improve research, and strong scores can hide missing validation. By separating answer quality from supporting evidence, Codar-Bio-Bench evaluates not only what agents conclude, but how far their analyses entitle them to go. This separation makes such failures visible and actionable rather than hiding them in a single aggregate score.</summary>
-  </entry>
-  <entry>
-    <title>C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25888.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.25888v1" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25888.html</id>
-    <published>2026-12-16T04:47:31Z</published>
-    <updated>2026-12-16T04:47:31Z</updated>
-    <author><name>Chunzheng Zhu</name></author><author><name>Lei Tian</name></author><author><name>Yijun Wang</name></author><author><name>Lei Zhao</name></author><author><name>Qianshan Wei</name></author><author><name>Jiawei Hu</name></author><author><name>Jianxin Lin</name></author>
-    <category term="General" />
-    <summary>Large language model judges are increasingly asked to audit whether an agent trajectory obeys a natural language rubric, yet current rubric based judging treats a rubric as static: once written, it is applied with the same truth conditions to every step. Real policies are dynamic, in that a rubric&#x27;s applicability is itself a function of state. An authorization expires, an order ships, a refund completes, and a rubric that legitimately governed one step silently activates, expires, or falls out of scope at the next, so the correct verdict flips from satisfied to violated to inactive with no change in surface action. We introduce C-Bench, which reframes judge evaluation as state conditional rubric compliance: each rubric is an auditable predicate exposing its trigger, prerequisite, scope, and expiry, and a judge must resolve, step by step, which rubric is in force and what verdict it yields over a ternary label space. C-Bench contributes minimal contrast pairs whose two trajectories differ in a single decisive state, together with a pair exact metric that credits a judge only when it labels both sides of one causal intervention correctly. Across banking, clinical, web shopping, and code domains, the best judge averages only 18.6% pair exact agreement, even though top judges exceed 80% item level accuracy that alone suggests a nearly solved task. On the contrastive subset, item level accuracy thus overstates a judge&#x27;s auditing ability, and dynamic, state conditional rubric compliance remains an open axis of agent evaluation. Code and data: https://github.com/zhcz328/C-Bench</summary>
-  </entry>
-  <entry>
-    <title>Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25837.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.25837v1" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25837.html</id>
-    <published>2026-12-16T03:46:35Z</published>
-    <updated>2026-12-16T03:46:35Z</updated>
-    <author><name>Raghavendra Thakur</name></author><author><name>Bhavya Thakur</name></author>
-    <category term="Embodied / robotics" />
-    <summary>A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and specified nine agent architectures, of which seven are scored: six LLM agents and one non-LLM simulator used as a reference. The LLM agents range from plain prompting and chain-of-thought to retrieval-augmented generation (RAG) and executable Python. A hybrid agent that combines retrieval, staged derivation, and code execution scores 0.676 on our composite metric, against 0.157 for the vanilla baseline. Its lead over the Python-only agent is only 0.018, though, and a tool-usage term in the rubric accounts for all of it: without that term the two agents are tied at 0.685 and 0.682. All results come from single runs. The data support the value of a stronger base model, retrieval, executable arithmetic, and a visible derivation. They do not show that stacking retrieval on code execution helps. The weakest categories for the best agents are safety-critical edge cases, grip-force constraints, and elastic deformation; multi-step problems are among the easiest.</summary>
-  </entry>
-  <entry>
-    <title>RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25122.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.25122" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25122.html</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <author><name>Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang, Zihuan Peng, Zanxin Chen, Yuhao Wang, Shengfang Zhai, Zihan Yang, Jiaheng Zhang, Mingyu Ding, Weinan Zhang, Xiaokang Yang, Yao Mu</name></author>
-    <category term="RSI / AI4AI" />
-    <summary>Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.</summary>
-  </entry>
-  <entry>
-    <title>Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25039.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.25039" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.25039.html</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <author><name>Andrew Ryan</name></author>
-    <category term="General" />
-    <summary>A memory plugin inside another agent&#x27;s harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host&#x27;s transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host&#x27;s transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its cases reproduced one known shipped loss: a changed reply without timestamp or message id was not stored. In twelve chats on a real gateway, every final-transcript row had a stored match, but retries, undos and outside deliveries often left visible second copies. A storage audit of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 pairs of rows; a later hand check explained all five, and a log check found a distinct stored match for each of the 932 prompts sent per version in 938 calls. LCM-X&#x27;s leaderboard rows cannot stand in for that audit: these v0.28.0-era rows ran no compaction and no host ingest path, and test full-text plus vector retrieval over raw messages and a 1,200-character prefix of each session, not LCM. Among reproduced scores, they placed second of 13 on LongMemEval (used in development), led OmniMemEval BEAM by 1.08 and 3.57 points whose uncertainty these data cannot estimate, and placed fifth to eighth on three others; with platform-side answering and scoring and a disclosed local embedder, they placed fourth of 20 and 65th of 89 on two AML Cycle 2 boards. Such scores need care: a text matcher found none of one PersonaMem-v2 category&#x27;s 509 dev gold turns in the delivered context, and only one is verbatim in the ingested 32k histories.</summary>
-  </entry>
-  <entry>
-    <title>AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.24915.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.24915" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.24915.html</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <author><name>Tianrun Gou, Qingyao Yang, Vincent Xu, Charles Chen, Kevin Li, Bei Yu, Ngai Wong, Elvis Zhang</name></author>
-    <category term="General" />
-    <summary>Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures under device mismatch. We introduce AMS-LayoutBench, a benchmark for language model agents on 18 fixed analog and mixed-signal netlists in SKY130. We score design rule compliance at individual locations and connectivity on the extracted circuit graph. In controlled tests on all 18 netlists, reconnecting a gate raised the connectivity score in 98.6% of cases where other connections remained open. For layouts that pass physical verification, paired simulations isolate the effect of spatial gradients at fixed local mismatch. Across 216 attempts by four agents, 39 of the 77 layouts that passed without mismatch also passed under mismatch. Even with three attempts per circuit, each agent solved at least one third fewer circuits under mismatch.</summary>
-  </entry>
-  <entry>
-    <title>SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23840.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.23840" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23840.html</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <author><name>Xiangyang Wang, Deyao Hong, Yizhe Chi, Bingxiang He, Cheng Qian, Shulin Tian, Junxiao Yang, Erle Zhu, Bo Zhang, Jiayu Liu, Yixuan Shi, Bo Peng, Fangzhou Xiong, Zheng Jiang, Mingju Gao, Qiran Liu, Kaisen Yang, Calvin Xiao, Chun Yu, Huan-ang Gao</name></author>
-    <category term="Coding / SWE" />
-    <summary>Coding agents have shown increasingly strong capabilities in software engineering. However, moving from fixing bugs to testing software requires a fundamentally different task setting. Traditional testing benchmarks specify the testing goals and pass/fail criteria, whereas real software testing requires the agent to decide for itself what to test, how to test it, and whether the results are correct. We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. The benchmark comprises 110 applications and 2,312 historical bugs. The agent receives only the software and its user manual, has no access to source code, and must complete testing within 6 hours. We evaluate 21 configurations of 11 frontier models; the best system discovers only 13.06% of the reference bugs, and most find fewer than 5%. Diagnostic studies show that even revealing the functional area to test raises the discovery rate to only 25%, and only providing the concrete triggering scenario brings it to 92%. These findings show that the main bottleneck of current coding agents lies in designing test scenarios that expose bugs, and that they are also markedly weak at GUI control and visual and audio perception. We hope SWE-sweep-GUI will serve as a foundation for advancing testing agents from &quot;executing tests&quot; to &quot;designing tests&quot;.</summary>
-  </entry>
-  <entry>
-    <title>CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23753.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.23753" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23753.html</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <author><name>Jielin Qiu, Zhepeng Cen, Wenting Zhao, Liangwei Yang, Flora Lan, Defu Cao, Guangchen Lan, Akshara Prabhakar, Roshan Ram, Cheng Qian, Heng Wang, Weizhi Zhang, Kaixuan Ji, Junming Yin, Honglu Zhou, Shelby Heinecke, Silvio Savarese, Huan Wang</name></author>
-    <category term="Dialogue" />
-    <summary>Reliable customer relationship management (CRM) voice agents must translate spoken requests into correct, authorized actions and accurately report their outcomes. We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. A grounded dynamic caller synthesizes each utterance on demand and adapts to the agent&#x27;s returned dialogue, while agents operate a persistent CRM through a shared public tool contract. Evaluation combines the complete interaction, committed state, and transaction audit history in one whole-case judgment supplemented by deterministic checks. We evaluate 11 configurations across six capability metrics and first-audio response waiting time. Under the recorded evaluation protocols, current systems fall short of reliable task completion: every configuration leaves at least one quarter of scenarios unsuccessful, and policy violations are recorded for every configuration. High partial completion of business requirements does not translate into dependable completion of the full workflow. Our analysis identifies failures in record manipulation, policy adherence, spoken reporting, and cross-call consistency, alongside substantial variation in response waiting time. Source-bound evidence and preserved protocol history support investigation of these failures while making evaluator limitations explicit. The findings expose substantial remaining challenges for CRM voice agents and motivate evaluating complete business outcomes rather than fluent replies or isolated successful actions.</summary>
-  </entry>
-  <entry>
-    <title>VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23724.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.23724" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.23724.html</id>
-    <published>2026-12-16T05:00:00Z</published>
-    <updated>2026-12-16T05:00:00Z</updated>
-    <author><name>Zenan Li, Ziran Yang, Mike He, Zhaoyu Li, Aarti Gupta, Kaiyu Yang</name></author>
-    <category term="General" />
-    <summary>GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant. To obtain a faithful model, it embeds Triton in Lean with a formal semantics, so developers can copy a kernel into Lean almost line by line and state its properties as theorems, e.g., correctness against a mathematical specification or equivalence to a reference kernel. To handle floating-point arithmetic, it proves equivalence modulo rewrite rules, where each rule is either proved in Lean or validated by statistical tests and kept as an explicit assumption. To reduce proof effort, we introduce TileProver, which equips LLM agents with reusable lemmas and specialized tactics for generating proofs that Lean checks. To evaluate VeriTile, we also construct VeriTileBench, a benchmark of 518 verification tasks from TritonBench-G, PyTorch and Triton issues, and pretraining workloads. On VeriTileBench, VeriTile formalizes 417 tasks, proves 176 of 177 real-arithmetic correctness goals, and settles 391 of 417 floating-point equivalence goals. The lemma library and tactics improve proof success rates for every LLM and agent harness that we evaluate. VeriTile is a step toward a future in which every GPU kernel, whether written by humans, compilers, or LLMs, comes with a machine-checked guarantee.</summary>
   </entry>
 </feed>
