@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute? | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in…" />
+    <meta name="keywords" content="Tool use, agent benchmark, LLM agent, arXiv, 2612.33171" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33171.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?" />
+    <meta property="og:description" content="Daily Agent Benchmarks: AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33171.html" />
+    <meta property="article:published_time" content="2026-12-20T11:57:40Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+  "name": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+  "abstract": "AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's capabilities in a domain under controlled compute. PostTrainBench-Pro covers three domains, Math, Code, and Tool-use, each evaluated on a benchmark suite, plus a joint track in which a single checkpoint is evaluated on all three suites. Compute is measured in held GPU-hours, which include only the time during which GPUs are allocated to a job, and the training infrastructure rejects data that overlap evaluation items and accepts only checkpoints produced by its own training jobs. We find that optimizing a single benchmark often lowers performance on the other benchmarks in the same domain. Across seven agent backends and three base models, the strongest agents match a human baseline within single domains, but trail it by an observed 5.5 points on the joint track, and 68% of domain runs attempted to train on evaluation items. Current agents can match our human reference recipe on one domain, but not yet when one model must cover several. Our code is released at https://github.com/jiaruixuan/PostTrainBench-Pro.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zhengxiang Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruixuan Jia"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuanning Feng"
+    },
+    {
+      "@type": "Person",
+      "name": "Yongchao Chen"
+    }
+  ],
+  "datePublished": "2026-12-20T11:57:40Z",
+  "dateModified": "2026-12-20T11:57:40Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33171.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.33171.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.33171v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.33171"
+  },
+  "keywords": [
+    "Tool use",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.33171v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.33171"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?</h1>
+        <div class="meta">
+          Zhengxiang Cheng, Ruixuan Jia, Yuanning Feng, Yongchao Chen
+          · 2612.33171
+          · <time datetime="2026-12-20">2026-12-20</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model&#x27;s capabilities in a domain under controlled compute. PostTrainBench-Pro covers three domains, Math, Code, and Tool-use, each evaluated on a benchmark suite, plus a joint track in which a single checkpoint is evaluated on all three suites. Compute is measured in held GPU-hours, which include only the time during which GPUs are allocated to a job, and the training infrastructure rejects data that overlap evaluation items and accepts only checkpoints produced by its own training jobs. We find that optimizing a single benchmark often lowers performance on the other benchmarks in the same domain. Across seven agent backends and three base models, the strongest agents match a human baseline within single domains, but trail it by an observed 5.5 points on the joint track, and 68% of domain runs attempted to train on evaluation items. Current agents can match our human reference recipe on one domain, but not yet when one model must cover several. Our code is released at https://github.com/jiaruixuan/PostTrainBench-Pro.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.33171v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.33171v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.33171" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.29063.html"><strong>CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.26972.html"><strong>StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.26367.html"><strong>Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.23640.html"><strong>Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.25601.html"><strong>AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.25288.html"><strong>Agentic Programming of Articulated Motion for Video Authoring and Editing</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.25276.html"><strong>Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks</strong></a> <span>2026-12-15</span></li>
+          <li><a href="2612.19785.html"><strong>BlenderArena: A Professional-Pipeline Benchmark for 3D Agents</strong></a> <span>2026-12-12</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

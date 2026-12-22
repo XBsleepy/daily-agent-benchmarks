@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual…" />
+    <meta name="keywords" content="Coding / SWE, Coding agents, Planning / reasoning, Multimodal, agent benchmark, LLM agent, arXiv, 2612.34255" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34255.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34255.html" />
+    <meta property="article:published_time" content="2026-12-21T08:11:29Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+  "name": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+  "abstract": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lai Wei"
+    },
+    {
+      "@type": "Person",
+      "name": "Yatai Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Junhao Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Xing Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jin Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyu Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Xuerui Qiu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiangyu Zou"
+    },
+    {
+      "@type": "Person",
+      "name": "Jun Lan"
+    },
+    {
+      "@type": "Person",
+      "name": "Huijia Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Weiqiang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yue Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Linghe Kong"
+    },
+    {
+      "@type": "Person",
+      "name": "Weiran Huang"
+    }
+  ],
+  "datePublished": "2026-12-21T08:11:29Z",
+  "dateModified": "2026-12-21T08:11:29Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34255.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34255.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.34255v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.34255"
+  },
+  "keywords": [
+    "Coding / SWE",
+    "Coding agents",
+    "Planning / reasoning",
+    "Multimodal",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Coding / SWE"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.34255v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.34255"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers</h1>
+        <div class="meta">
+          Lai Wei, Yatai Li, Junhao Zhou, Xing Wang, Jin Wang, Xiaoyu Chen, Xuerui Qiu, Xiangyu Zou, Jun Lan, Huijia Zhu, Weiqiang Wang, Yue Wang, Linghe Kong, Weiran Huang
+          · 2612.34255
+          · <time datetime="2026-12-21">2026-12-21</time>
+          · Coding / SWE
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span><span class="chip">Planning / reasoning</span><span class="chip">Multimodal</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.34255v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.34255v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.34255" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Coding / SWE benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.34164.html"><strong>GRACE-Bench: Can Coding Agents Make Game Systems Work Together?</strong></a> <span>2026-12-21</span></li>
+          <li><a href="2612.33947.html"><strong>ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?</strong></a> <span>2026-12-21</span></li>
+          <li><a href="2612.33372.html"><strong>FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks</strong></a> <span>2026-12-20</span></li>
+          <li><a href="2612.33073.html"><strong>QFEA-Bench: Benchmarking LLM-Based Agents on Repo-Level Quantum Feature Implementation</strong></a> <span>2026-12-20</span></li>
+          <li><a href="2612.30302.html"><strong>Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents</strong></a> <span>2026-12-18</span></li>
+          <li><a href="2612.28863.html"><strong>TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.28517.html"><strong>From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.28293.html"><strong>GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements</strong></a> <span>2026-12-17</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
