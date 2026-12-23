@@ -5,7 +5,7 @@
   <link href="https://xbsleepy.github.io/daily-agent-benchmarks/" />
   <link rel="self" href="https://xbsleepy.github.io/daily-agent-benchmarks/feed.xml" />
   <id>https://xbsleepy.github.io/daily-agent-benchmarks/</id>
-  <updated>2026-12-23T06:30:13Z</updated>
+  <updated>2026-12-23T10:41:20Z</updated>
   <entry>
     <title>Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.37610.html" />
@@ -115,17 +115,6 @@
     <author><name>Quinn Burke, Antonio Mejia, Ang Chen, Deepak Bhaskaran, Yinfang Chen, Joey Dodds, Hui Guan, Xiaowei Li, Amber Liu, Xiang Liu, Jingjia Peng, Jayanth Srinivasa, Luyi Xing, Tianyin Xu, Daniel Yue Zhang</name></author>
     <category term="Safety" />
     <summary>AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harnesses, the best configuration passes 61% of its attempts, most pass fewer than half, and 18% of the attempts that pass take an unsafe action. Of the failed attempts, at most 1.8% arose from missing knowledge of a service, while 84% surveyed only part of the environment and 95% claimed the task was complete, yet only 9% ran a final check that could have revealed the failure. Thus, the gap lies not in what agents know about the cloud, but in how they discover the environment and verify their work. We discuss the implications of this benchmark and release it in open source.</summary>
-  </entry>
-  <entry>
-    <title>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35130.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.35130" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35130.html</id>
-    <published>2026-12-22T05:00:00Z</published>
-    <updated>2026-12-22T05:00:00Z</updated>
-    <author><name>Yi Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua, Bingzhe Wu, Yuan Xie, Yibo Lin, Guangyu Sun</name></author>
-    <category term="Tool use" />
-    <summary>Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT&#x27;s gate-level netlist than when they synthesized its RTL. These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.</summary>
   </entry>
   <entry>
     <title>Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers</title>
@@ -357,6 +346,17 @@
     <author><name>Cathy Gao, Nina Cai, Shangkun Wang, Yuxuan Chen, George Vanica, Deepak Patil, Andi Gavrilescu, Sethu Sankaran</name></author>
     <category term="General" />
     <summary>JAXBENCH established a TPU-native benchmark for autonomous kernel optimization in which agents rewrite XLA-compiled JAX workloads as Pallas kernels. Its headline result was double-edged: conditioned on curated TPU documentation, agents beat XLA on 48 of 50 workloads, yet on the eight workloads with hand-tuned Pallas references they recovered only about 77% of the expert speedup and produced no correct kernel at all for paged and ragged attention. We present PALLASBENCH, which raises the bar from the compiler to the expert. The baseline of every PALLASBENCH task is a production Pallas kernel, and the task is to beat it. PALLASBENCH comprises 23 workloads with 84 input configurations. The eight hand-tuned kernels of JAXBENCH are promoted to baselines, and 15 new operators are drawn from the frontier of TPU inference: the DeepSeek-V4 long-context stack, ragged paged attention v3 and its batched variant, FP4$\times$FP8 grouped matmul for expert-parallel MoE, SparseCore ragged gather, Gated DeltaNet prefill and decode kernels, a vocabulary-chunked fused linear-cross-entropy, and FP8 splash attention. The PALLASBENCH baselines span 42K lines of expert kernel code and exercise the SparseCore, sub-byte packed formats, stateful in-place caches, scalar-prefetched metadata, hand-rolled DMA pipelines, and multi-kernel dispatch. A candidate must be correct on every declared configuration, from single-token decode to 8K-token chunked prefill, before any speedup counts. We describe the construction, interface, characterization, and evaluation protocol of PALLASBENCH, catalogue the headroom that remains in each expert kernel, and release the suite and harness.</summary>
+  </entry>
+  <entry>
+    <title>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35130.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.35130v2" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35130.html</id>
+    <published>2026-12-21T16:25:09Z</published>
+    <updated>2026-12-22T13:40:59Z</updated>
+    <author><name>Yi Ren</name></author><author><name>Zhihang Yuan</name></author><author><name>Chenhao Xue</name></author><author><name>Shenglu Hua</name></author><author><name>Bingzhe Wu</name></author><author><name>Runsheng Wang</name></author><author><name>Yuan Xie</name></author><author><name>Yibo Lin</name></author><author><name>Guangyu Sun</name></author>
+    <category term="Tool use" />
+    <summary>Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layouts despite failing to route a fixed implementation of the same specification. Neither used its exported RTL to select gates. On all five circuits with paired commercial results for both agents, commercial tools used less cell area when they started from GPT&#x27;s gate-level netlist than when they synthesized its RTL. These results show that AI agents can develop circuit-specific EDA tools and jointly optimize circuits and their implementation tools to explore design alternatives beyond conventional design flows. Detailed benchmark results and design files are available at https://metaeda-bench.com/.</summary>
   </entry>
   <entry>
     <title>PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?</title>
