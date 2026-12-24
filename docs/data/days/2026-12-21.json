@@ -1,36 +1,58 @@
 {
   "date": "2026-12-21",
-  "count": 1,
+  "count": 2,
   "report": {
     "date": "2026-12-21",
-    "count": 1,
+    "count": 2,
     "themes": [
       {
         "id": "tool-use",
-        "count": 1,
+        "count": 2,
         "en": "Tool use",
         "zh": "工具使用"
+      },
+      {
+        "id": "research",
+        "count": 1,
+        "en": "Research agents",
+        "zh": "科研智能体"
+      },
+      {
+        "id": "science",
+        "count": 1,
+        "en": "Science lab",
+        "zh": "科学实验"
       }
     ],
     "en": {
-      "headline": "1 new agent benchmark",
-      "summary": "On December 21, 2026, arXiv listed 1 new agent benchmark: MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?.",
+      "headline": "2 new agent benchmarks",
+      "summary": "On December 21, 2026, arXiv listed 2 new agent benchmarks. Work clustered around Tool use (2), Research agents (1), and Science lab (1).",
       "highlights": [
         {
           "id": "2612.35130",
           "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
           "blurb": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts."
+        },
+        {
+          "id": "2612.34691",
+          "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+          "blurb": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery."
         }
       ]
     },
     "zh": {
-      "headline": "新增 1 篇 Agent Benchmark",
-      "summary": "2026年12月21日，arXiv 新增 1 篇 Agent Benchmark：MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?。",
+      "headline": "新增 2 篇 Agent Benchmark",
+      "summary": "2026年12月21日，arXiv 新增 2 篇 Agent Benchmark。当日主题集中在工具使用（2）、科研智能体（1）、科学实验（1）。",
       "highlights": [
         {
           "id": "2612.35130",
           "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
           "blurb": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts."
+        },
+        {
+          "id": "2612.34691",
+          "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+          "blurb": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery."
         }
       ]
     }
@@ -70,6 +92,49 @@
       "score": 16,
       "tags": [
         "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.34691",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery. Autonomous AI agents powered by LLMs have advanced across coding, mathematics, and research workflows, yet we lack a rigorous test of whether they can conduct full scientific discovery in human genetics. We introduce LiveGeneBench, an extensible benchmark comprising 71 tasks from experimental and clinical discoveries (2022-2026), together with a 40 GB research environment. Curated from the ongoing literature stream rather than static exams, LiveGeneBench evaluates agents inside a unified sandbox restricting multiomics reference knowledge and literature search to before 2022, supporting local code execution and blinded, anonymized GWAS summary statistics on polygenic diseases. It spans Open-Discovery (Hard), covering genome-wide nomination of novel clinical disease genes, and Perturbation-V2F (Medium), covering coding and noncoding functional variant prioritization with decoupled contrastive mechanism probes. Across both tracks, tasks pair deterministic target ranking with mechanistic verification grounded in agents' own data analyses and admissible literature. Among 16 agent systems spanning frontier and compact open-weight models, the strongest agent (GPT-6.3-Astra) passes only 53.8% of the 65 tasks requiring both accurate predictions and mechanistic explanations, despite supporting evidence in the provided sandbox for most tasks. Temporal splits, closed-book controls, and non-LLM baselines show clear tool gains, yet frontier agents still struggle to prove mechanisms from raw data, reason over noncoding assays, abstain under ambiguity, and avoid unproductive compute loops, while compact or earlier open models (3B-31B active parameters) trail a classical bioinformatics baseline on variant prioritization.",
+      "authors": [
+        "Shuqi Lu",
+        "Hongwang Xiao",
+        "Hui Wang",
+        "Haotian Liu",
+        "Angxiao Yue",
+        "Chaofan Li",
+        "Si Cheng",
+        "Rong Liu",
+        "Minghui Jiang",
+        "Hongteng Xu",
+        "Qiwei Ye",
+        "Zheng Liu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-21T12:47:46Z",
+      "updated": "2026-12-23T13:43:25Z",
+      "announced_date": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "comment": "26 pages, 6 figures, 18 tables. Project page & leaderboard: https://shuqilu.github.io/LiveGeneBench/ ; Code: https://github.com/ShuqiLu/LiveGeneBench ; Dataset: https://huggingface.co/datasets/shuqi/LiveGeneBench",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.34691v2",
+        "pdf": "https://arxiv.org/pdf/2612.34691v2",
+        "html": "https://arxiv.org/html/2612.34691"
+      },
+      "score": 12,
+      "tags": [
+        "tool-use",
+        "research",
+        "science"
       ],
       "field": "tool-use",
       "citations": 0

@@ -4,18 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation | Daily Agent Benchmarks</title>
-    <meta name="description" content="Daily Agent Benchmarks: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart…" />
-    <meta name="keywords" content="Tool use, Planning / reasoning, Research agents, Science lab, agent benchmark, LLM agent, arXiv, 2612.34691" />
+    <meta name="description" content="Daily Agent Benchmarks: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to…" />
+    <meta name="keywords" content="Tool use, Research agents, Science lab, agent benchmark, LLM agent, arXiv, 2612.34691" />
     <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34691.html" />
     <meta property="og:site_name" content="Daily Agent Benchmarks" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation" />
-    <meta property="og:description" content="Daily Agent Benchmarks: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart…" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to…" />
     <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34691.html" />
-    <meta property="article:published_time" content="2026-12-22T05:00:00Z" />
+    <meta property="article:published_time" content="2026-12-21T12:47:46Z" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation" />
-    <meta name="twitter:description" content="Daily Agent Benchmarks: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart…" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to…" />
     <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,19 +31,63 @@
   "@type": "ScholarlyArticle",
   "headline": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translat",
   "name": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-  "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+  "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery. Autonomous AI agents powered by LLMs have advanced across coding, mathematics, and research workflows, yet we lack a rigorous test of whether they can conduct full scientific discovery in human genetics. We introduce LiveGeneBench, an extensible benchmark comprising 71 tasks from experimental and clinical discoveries (2022-2026), together with a 40 GB research environment. Curated from the ongoing literature stream rather than static exams, LiveGeneBench evaluates agents inside a unified sandbox restricting multiomics reference knowledge and literature search to before 2022, supporting local code execution and blinded, anonymized GWAS summary statistics on polygenic diseases. It spans Open-Discovery (Hard), covering genome-wide nomination of novel clinical disease genes, and Perturbation-V2F (Medium), covering coding and noncoding functional variant prioritization with decoupled contrastive mechanism probes. Across both tracks, tasks pair deterministic target ranking with mechanistic verification grounded in agents' own data analyses and admissible literature. Among 16 agent systems spanning frontier and compact open-weight models, the strongest agent (GPT-6.3-Astra) passes only 53.8% of the 65 tasks requiring both accurate predictions and mechanistic explanations, despite supporting evidence in the provided sandbox for most tasks. Temporal splits, closed-book controls, and non-LLM baselines show clear tool gains, yet frontier agents still struggle to prove mechanisms from raw data, reason over noncoding assays, abstain under ambiguity, and avoid unproductive compute loops, while compact or earlier open models (3B-31B active parameters) trail a classical bioinformatics baseline on variant prioritization.",
   "author": [
     {
       "@type": "Person",
-      "name": "Shuqi Lu, Hongwang Xiao, Hui Wang, Haotian Liu, Angxiao Yue, Chaofan Li, Si Cheng, Rong Liu, Minghui Jiang, Hongteng Xu, Qiwei Ye, Zheng Liu"
+      "name": "Shuqi Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongwang Xiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Hui Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haotian Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Angxiao Yue"
+    },
+    {
+      "@type": "Person",
+      "name": "Chaofan Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Si Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Rong Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Minghui Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongteng Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Qiwei Ye"
+    },
+    {
+      "@type": "Person",
+      "name": "Zheng Liu"
     }
   ],
-  "datePublished": "2026-12-22T05:00:00Z",
-  "dateModified": "2026-12-22T05:00:00Z",
+  "datePublished": "2026-12-21T12:47:46Z",
+  "dateModified": "2026-12-23T13:43:25Z",
   "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34691.html",
   "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.34691.html",
   "sameAs": [
-    "https://arxiv.org/abs/2612.34691"
+    "https://arxiv.org/abs/2612.34691v2"
   ],
   "identifier": {
     "@type": "PropertyValue",
@@ -52,7 +96,6 @@
   },
   "keywords": [
     "Tool use",
-    "Planning / reasoning",
     "Research agents",
     "Science lab",
     "agent benchmark"
@@ -69,7 +112,7 @@
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
-    "contentUrl": "https://arxiv.org/pdf/2612.34691"
+    "contentUrl": "https://arxiv.org/pdf/2612.34691v2"
   }
 }
     </script>
@@ -96,16 +139,16 @@
         <div class="meta">
           Shuqi Lu, Hongwang Xiao, Hui Wang, Haotian Liu, Angxiao Yue, Chaofan Li, Si Cheng, Rong Liu, Minghui Jiang, Hongteng Xu, Qiwei Ye, Zheng Liu
           · 2612.34691
-          · <time datetime="2026-12-22">2026-12-22</time>
+          · <time datetime="2026-12-21">2026-12-21</time>
           · Tool use
         </div>
-        <div class="themes"><span class="chip">Tool use</span><span class="chip">Planning / reasoning</span><span class="chip">Research agents</span><span class="chip">Science lab</span></div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Research agents</span><span class="chip">Science lab</span></div>
         <div class="abstract" data-collapsed="false">
-          <p>Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.</p>
+          <p>Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery. Autonomous AI agents powered by LLMs have advanced across coding, mathematics, and research workflows, yet we lack a rigorous test of whether they can conduct full scientific discovery in human genetics. We introduce LiveGeneBench, an extensible benchmark comprising 71 tasks from experimental and clinical discoveries (2022-2026), together with a 40 GB research environment. Curated from the ongoing literature stream rather than static exams, LiveGeneBench evaluates agents inside a unified sandbox restricting multiomics reference knowledge and literature search to before 2022, supporting local code execution and blinded, anonymized GWAS summary statistics on polygenic diseases. It spans Open-Discovery (Hard), covering genome-wide nomination of novel clinical disease genes, and Perturbation-V2F (Medium), covering coding and noncoding functional variant prioritization with decoupled contrastive mechanism probes. Across both tracks, tasks pair deterministic target ranking with mechanistic verification grounded in agents&#x27; own data analyses and admissible literature. Among 16 agent systems spanning frontier and compact open-weight models, the strongest agent (GPT-6.3-Astra) passes only 53.8% of the 65 tasks requiring both accurate predictions and mechanistic explanations, despite supporting evidence in the provided sandbox for most tasks. Temporal splits, closed-book controls, and non-LLM baselines show clear tool gains, yet frontier agents still struggle to prove mechanisms from raw data, reason over noncoding assays, abstain under ambiguity, and avoid unproductive compute loops, while compact or earlier open models (3B-31B active parameters) trail a classical bioinformatics baseline on variant prioritization.</p>
         </div>
         <div class="links">
-          <a href="https://arxiv.org/abs/2612.34691" target="_blank" rel="noopener">Abstract page</a>
-          <a href="https://arxiv.org/pdf/2612.34691" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2612.34691v2" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.34691v2" target="_blank" rel="noopener">PDF</a>
           <a href="https://arxiv.org/html/2612.34691" target="_blank" rel="noopener">HTML</a>
         </div>
       </article>
