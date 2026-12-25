@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RSIBench: Can AI Agents Improve Their Own Harnesses? | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process…" />
+    <meta name="keywords" content="RSI / AI4AI, Coding agents, Tool use, agent benchmark, LLM agent, arXiv, 2612.41450" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.41450.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="RSIBench: Can AI Agents Improve Their Own Harnesses?" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.41450.html" />
+    <meta property="article:published_time" content="2026-12-24T18:59:37Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="RSIBench: Can AI Agents Improve Their Own Harnesses?" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "name": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haoxiang Cao"
+    },
+    {
+      "@type": "Person",
+      "name": "Weicheng Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Weichu Xie"
+    },
+    {
+      "@type": "Person",
+      "name": "Hao Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiwen Xie"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhishang Xiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Junwen Miao"
+    },
+    {
+      "@type": "Person",
+      "name": "Dingjie Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Zining Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Liya Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiarong Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Cong Wei"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui-Jie Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruoxi Ning"
+    },
+    {
+      "@type": "Person",
+      "name": "Haohang Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xuan Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenlong Deng"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingzhe Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifu Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Zehao Jin"
+    },
+    {
+      "@type": "Person",
+      "name": "Zelin Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Hao Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shukai Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Siwei Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiheng Lyu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiajun Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Yu Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yueyang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingyuan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Han Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Penghui Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Xingwei Qu"
+    },
+    {
+      "@type": "Person",
+      "name": "Haodong Duan"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyang Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Cheng Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Jun Feng"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuyu Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Mohan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyu Shen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yaxin Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Chengyi Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiling Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuwen Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Haotian Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Xian Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiajun Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shaoyong Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yipeng Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengkang Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Tuney Zheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Jian Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuhao Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenghua Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Ge Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Dongfu Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ping Nie"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Meng"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenhu Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Shen Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Kelsey R. Allen"
+    }
+  ],
+  "datePublished": "2026-12-24T18:59:37Z",
+  "dateModified": "2026-12-24T18:59:37Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.41450.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.41450.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.41450v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.41450"
+  },
+  "keywords": [
+    "RSI / AI4AI",
+    "Coding agents",
+    "Tool use",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "RSI / AI4AI"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.41450v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.41450"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>RSIBench: Can AI Agents Improve Their Own Harnesses?</h1>
+        <div class="meta">
+          Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen
+          · 2612.41450
+          · <time datetime="2026-12-24">2026-12-24</time>
+          · RSI / AI4AI
+        </div>
+        <div class="themes"><span class="chip">Coding agents</span><span class="chip">Tool use</span><span class="chip">RSI / AI4AI</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness&#x27;s held-out score minus the initial harness&#x27;s held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.41450v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.41450v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.41450" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More RSI / AI4AI benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.37610.html"><strong>Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.37516.html"><strong>RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.25122.html"><strong>RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.17333.html"><strong>Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</strong></a> <span>2026-12-10</span></li>
+          <li><a href="2611.40798.html"><strong>AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly</strong></a> <span>2026-12-01</span></li>
+          <li><a href="2611.38648.html"><strong>EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents</strong></a> <span>2026-11-28</span></li>
+          <li><a href="2611.26910.html"><strong>AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress</strong></a> <span>2026-11-19</span></li>
+          <li><a href="2611.24395.html"><strong>RSIBench-Infra: Can Agents Optimize Their Own Training and Inference Infrastructure at Production Scale?</strong></a> <span>2026-11-19</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

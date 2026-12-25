@@ -1,10 +1,16 @@
 {
   "date": "2026-12-23",
-  "count": 7,
+  "count": 9,
   "report": {
     "date": "2026-12-23",
-    "count": 7,
+    "count": 9,
     "themes": [
+      {
+        "id": "tool-use",
+        "count": 4,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
       {
         "id": "planning",
         "count": 4,
@@ -12,10 +18,10 @@
         "zh": "规划 / 推理"
       },
       {
-        "id": "tool-use",
+        "id": "safety",
         "count": 3,
-        "en": "Tool use",
-        "zh": "工具使用"
+        "en": "Safety",
+        "zh": "安全"
       },
       {
         "id": "coding",
@@ -36,21 +42,21 @@
         "zh": "GUI 智能体"
       },
       {
+        "id": "web",
+        "count": 1,
+        "en": "Web agents",
+        "zh": "网页智能体"
+      },
+      {
         "id": "mobile",
         "count": 1,
         "en": "Mobile agents",
         "zh": "移动智能体"
-      },
-      {
-        "id": "safety",
-        "count": 1,
-        "en": "Safety",
-        "zh": "安全"
       }
     ],
     "en": {
-      "headline": "7 new agent benchmarks",
-      "summary": "On December 23, 2026, arXiv listed 7 new agent benchmarks. Work clustered around Planning / reasoning (4), Tool use (3), Coding agents (2), and Multimodal (2).",
+      "headline": "9 new agent benchmarks",
+      "summary": "On December 23, 2026, arXiv listed 9 new agent benchmarks. Work clustered around Tool use (4), Planning / reasoning (4), Safety (3), and Coding agents (2).",
       "highlights": [
         {
           "id": "2612.37604",
@@ -63,15 +69,15 @@
           "blurb": "Large language model (LLM) agents are moving out of the data center and onto edge hardware, where they reason and act on the device itself, next to the data."
         },
         {
-          "id": "2612.37049",
-          "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
-          "blurb": "Mobile agents have largely been developed and evaluated through GUI-only interaction, overlooking command-line interfaces (CLIs) that can improve execution efficiency and support operations beyond GUI actions."
+          "id": "2612.39754",
+          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+          "blurb": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people."
         }
       ]
     },
     "zh": {
-      "headline": "新增 7 篇 Agent Benchmark",
-      "summary": "2026年12月23日，arXiv 新增 7 篇 Agent Benchmark。当日主题集中在规划 / 推理（4）、工具使用（3）、代码智能体（2）、多模态（2）。",
+      "headline": "新增 9 篇 Agent Benchmark",
+      "summary": "2026年12月23日，arXiv 新增 9 篇 Agent Benchmark。当日主题集中在工具使用（4）、规划 / 推理（4）、安全（3）、代码智能体（2）。",
       "highlights": [
         {
           "id": "2612.37604",
@@ -84,14 +90,87 @@
           "blurb": "Large language model (LLM) agents are moving out of the data center and onto edge hardware, where they reason and act on the device itself, next to the data."
         },
         {
-          "id": "2612.37049",
-          "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
-          "blurb": "Mobile agents have largely been developed and evaluated through GUI-only interaction, overlooking command-line interfaces (CLIs) that can improve execution efficiency and support operations beyond GUI actions."
+          "id": "2612.39754",
+          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+          "blurb": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.39754",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H$^2$WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of three such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break mostly at a simple repeat of the request or at a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always follow its operator, so controllability has to be tested directly.",
+      "authors": [
+        "JiHyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T18:58:02Z",
+      "updated": "2026-12-24T18:44:40Z",
+      "announced_date": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "comment": "26 pages, 12 figures, 17 tables. v2: updated metrics and results. Project page: https://jihyuk-byun.github.io/h2wa/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.39754v2",
+        "pdf": "https://arxiv.org/pdf/2612.39754v2",
+        "html": "https://arxiv.org/html/2612.39754"
+      },
+      "score": 14,
+      "tags": [
+        "web",
+        "safety"
+      ],
+      "field": "web",
+      "citations": 0
+    },
+    {
+      "id": "2612.40619",
+      "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+      "abstract": "As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security, Agent Safety risks arising in non-adversarial settings remain insufficiently clarified and explored. To bridge this gap, we clearly clarify Agent Safety risks as non-adversarial risks: harms caused by agents autonomously taking unsafe actions under benign user intent and without third-party attackers. Building on this clarification, we introduce risk models to capture the causal pathways from risk triggers through inherent agent failures to unsafe actions, and propose a unified framework for organizing these models. We further develop a three-stage risk task generation pipeline that translates abstract risk models into high-quality executable tasks, and use it to construct the scalable NARA-Bench, the first risk-model-driven benchmark for non-adversarial risks of AI agents, which comprises 1,800 executable risky tasks spanning 6 risk models, 12 scenario scopes, 45 tools, and 7 risk-outcome categories, enabling end-to-end, high-fidelity evaluation of Agent Safety. Systematic evaluations show that current agents remain susceptible to severe and diverse risky behaviors even in benign environments. Our findings reveal substantial non-adversarial safety challenges and provide a foundation for evaluating and improving the reliability of agents in real-world deployment.",
+      "authors": [
+        "Yukun Chen",
+        "Jiayuan Li",
+        "Yige Liu",
+        "Sheng Hang",
+        "Chao Feng",
+        "Peiyang Li",
+        "Fengting Li",
+        "Yiming Li",
+        "Zhan Qin",
+        "Kui Ren"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T06:37:49Z",
+      "updated": "2026-12-23T06:37:49Z",
+      "announced_date": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "comment": "This paper is accepted by ICLR 2027. The first three authors contributed equally with no ranking difference. 90 pages",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.40619v1",
+        "pdf": "https://arxiv.org/pdf/2612.40619v1",
+        "html": "https://arxiv.org/html/2612.40619"
+      },
+      "score": 11,
+      "tags": [
+        "tool-use",
+        "safety"
+      ],
+      "field": "safety",
+      "citations": 0
+    },
     {
       "id": "2612.37604",
       "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",

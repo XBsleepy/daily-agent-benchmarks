@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or…" />
+    <meta name="keywords" content="Tool use, Memory, agent benchmark, LLM agent, arXiv, 2612.40629" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40629.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40629.html" />
+    <meta property="article:published_time" content="2026-12-24T09:04:35Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+  "name": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+  "abstract": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure \"authorization amplification\" and construct a benchmark for evaluating it across common memory transformations. To prevent malicious memories from driving unauthorized tool calls, we present ATLAS-Scope, an authorization control plane that separates memory content from executable authority. It compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels spanning five models, two authorization benchmarks, and the AgentPoison, MINJA, and FragFuse attacks, ATLAS-Scope achieves an average unauthorized tool-call success rate (UTCS) of 0.84% and benign task success rate (BTS) of 95.56%, with 0% UTCS in eight panels.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Cheng Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xingyu Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaolei Liu"
+    }
+  ],
+  "datePublished": "2026-12-24T09:04:35Z",
+  "dateModified": "2026-12-24T09:04:35Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40629.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40629.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.40629v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.40629"
+  },
+  "keywords": [
+    "Tool use",
+    "Memory",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Tool use"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.40629v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.40629"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</h1>
+        <div class="meta">
+          Cheng Liu, Xingyu Li, Xiaolei Liu
+          · 2612.40629
+          · <time datetime="2026-12-24">2026-12-24</time>
+          · Tool use
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Memory</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure &quot;authorization amplification&quot; and construct a benchmark for evaluating it across common memory transformations. To prevent malicious memories from driving unauthorized tool calls, we present ATLAS-Scope, an authorization control plane that separates memory content from executable authority. It compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels spanning five models, two authorization benchmarks, and the AgentPoison, MINJA, and FragFuse attacks, ATLAS-Scope achieves an average unauthorized tool-call success rate (UTCS) of 0.84% and benign task success rate (BTS) of 95.56%, with 0% UTCS in eight panels.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.40629v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.40629v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.40629" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Tool use benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.35587.html"><strong>LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices</strong></a> <span>2026-12-23</span></li>
+          <li><a href="2612.33171.html"><strong>PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.35130.html"><strong>MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</strong></a> <span>2026-12-21</span></li>
+          <li><a href="2612.34691.html"><strong>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</strong></a> <span>2026-12-21</span></li>
+          <li><a href="2612.29063.html"><strong>CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis</strong></a> <span>2026-12-17</span></li>
+          <li><a href="2612.26972.html"><strong>StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.26367.html"><strong>Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.23640.html"><strong>Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach</strong></a> <span>2026-12-16</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

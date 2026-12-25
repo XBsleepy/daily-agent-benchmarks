@@ -1,21 +1,39 @@
 {
   "date": "2026-12-24",
-  "count": 11,
+  "count": 19,
   "report": {
     "date": "2026-12-24",
-    "count": 11,
+    "count": 19,
     "themes": [
       {
-        "id": "safety",
-        "count": 3,
-        "en": "Safety",
-        "zh": "安全"
-      },
-      {
         "id": "coding",
-        "count": 3,
+        "count": 6,
         "en": "Coding agents",
         "zh": "代码智能体"
+      },
+      {
+        "id": "tool-use",
+        "count": 5,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "planning",
+        "count": 3,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
+        "id": "multimodal",
+        "count": 3,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
+        "id": "memory",
+        "count": 3,
+        "en": "Memory",
+        "zh": "记忆"
       },
       {
         "id": "web",
@@ -24,39 +42,21 @@
         "zh": "网页智能体"
       },
       {
-        "id": "multimodal",
+        "id": "science",
         "count": 2,
-        "en": "Multimodal",
-        "zh": "多模态"
+        "en": "Science lab",
+        "zh": "科学实验"
       },
       {
-        "id": "tool-use",
+        "id": "safety",
         "count": 2,
-        "en": "Tool use",
-        "zh": "工具使用"
-      },
-      {
-        "id": "multi-agent",
-        "count": 2,
-        "en": "Multi-agent",
-        "zh": "多智能体"
-      },
-      {
-        "id": "planning",
-        "count": 2,
-        "en": "Planning / reasoning",
-        "zh": "规划 / 推理"
-      },
-      {
-        "id": "memory",
-        "count": 1,
-        "en": "Memory",
-        "zh": "记忆"
+        "en": "Safety",
+        "zh": "安全"
       }
     ],
     "en": {
-      "headline": "11 new agent benchmarks",
-      "summary": "On December 24, 2026, arXiv listed 11 new agent benchmarks. Work clustered around Safety (3), Coding agents (3), Web agents (2), and Multimodal (2).",
+      "headline": "19 new agent benchmarks",
+      "summary": "On December 24, 2026, arXiv listed 19 new agent benchmarks. Work clustered around Coding agents (6), Tool use (5), Planning / reasoning (3), and Multimodal (3).",
       "highlights": [
         {
           "id": "2612.38990",
@@ -64,20 +64,20 @@
           "blurb": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents."
         },
         {
+          "id": "2612.40235",
+          "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+          "blurb": "Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction."
+        },
+        {
           "id": "2612.38051",
           "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
           "blurb": "Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoni…"
-        },
-        {
-          "id": "2612.39754",
-          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-          "blurb": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people."
         }
       ]
     },
     "zh": {
-      "headline": "新增 11 篇 Agent Benchmark",
-      "summary": "2026年12月24日，arXiv 新增 11 篇 Agent Benchmark。当日主题集中在安全（3）、代码智能体（3）、网页智能体（2）、多模态（2）。",
+      "headline": "新增 19 篇 Agent Benchmark",
+      "summary": "2026年12月24日，arXiv 新增 19 篇 Agent Benchmark。当日主题集中在代码智能体（6）、工具使用（5）、规划 / 推理（3）、多模态（3）。",
       "highlights": [
         {
           "id": "2612.38990",
@@ -85,19 +85,443 @@
           "blurb": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents."
         },
         {
+          "id": "2612.40235",
+          "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+          "blurb": "Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction."
+        },
+        {
           "id": "2612.38051",
           "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
           "blurb": "Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoni…"
-        },
-        {
-          "id": "2612.39754",
-          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-          "blurb": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-24T18:59:37Z",
+      "updated": "2026-12-24T18:59:37Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "Project page: https://rsigym.org/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.41450v1",
+        "pdf": "https://arxiv.org/pdf/2612.41450v1",
+        "html": "https://arxiv.org/html/2612.41450"
+      },
+      "score": 16,
+      "tags": [
+        "coding",
+        "tool-use",
+        "rsi"
+      ],
+      "field": "rsi",
+      "citations": 0
+    },
+    {
+      "id": "2612.41332",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+      "authors": [
+        "Yuchi Wang",
+        "Xinyu Fang",
+        "Rongyao Fang",
+        "Tiancheng Gu",
+        "Weihao Yu",
+        "Xilin Wei",
+        "Yizhou Wang",
+        "Dayiheng Liu",
+        "Hongsheng Li",
+        "Shuai Bai"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-24T17:55:10Z",
+      "updated": "2026-12-24T17:55:10Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "Project Page: https://cadflowbench.github.io/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.41332v1",
+        "pdf": "https://arxiv.org/pdf/2612.41332v1",
+        "html": "https://arxiv.org/html/2612.41332"
+      },
+      "score": 8,
+      "tags": [
+        "tool-use",
+        "planning",
+        "multimodal"
+      ],
+      "field": "workplace",
+      "citations": 0
+    },
+    {
+      "id": "2612.41320",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "abstract": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study recovery from such states through Patch-Conditioned Regression Recovery (PCRR), where an agent must repair the introduced regression without undoing the target fix already achieved. We introduce Repair-the-Repair, a benchmark of 67 behaviorally verified partial-success states spanning 43 SWE-bench issues, constructed from naturally occurring coding-agent outputs and execution trajectories. Across three model families and two recovery conditions, complete recovery remains difficult, with Recovery@1 ranging from only 11.9% to 23.9%. Recovery failures are also structured: models more often preserve the target fix while leaving the regression unresolved than repair the regression at the cost of losing the fix. Explicitly exposing the two recovery obligations consistently increases regression repair, but its effect on target preservation and complete recovery is model dependent. Finally, 14 issues contain multiple verified PCRR states, enabling controlled analysis of candidate-state dependence. Recovery outcomes frequently differ across states for the same issue, and behavioral divergence remains even after restricting analysis to applicable recovery edits. These results show that post-action recoverability depends not only on the software issue but also on the intermediate state created by the agent, motivating agent resilience as a complementary dimension of coding-agent evaluation.",
+      "authors": [
+        "Lang Hong Nguyet Anh",
+        "Ho Viet Duc Luong"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.CL"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-24T17:46:25Z",
+      "updated": "2026-12-24T17:46:25Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "Accepted to Findings of AAMAS 2027",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.41320v1",
+        "pdf": "https://arxiv.org/pdf/2612.41320v1",
+        "html": "https://arxiv.org/html/2612.41320"
+      },
+      "score": 11,
+      "tags": [
+        "coding"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "authors": [
+        "Yuanhang Xiao",
+        "Weijia Zhang",
+        "Qiyi Wang",
+        "Dongming Zhang",
+        "Zetao Lian",
+        "Ruiqi Chen",
+        "Yuhang Tian",
+        "Haozhe Wang",
+        "Haotian Ren",
+        "Honglin Lin",
+        "Huanxuan Liao",
+        "Zichen Xu",
+        "Xiatao Sun",
+        "Shuo Lu",
+        "Yunyi Yang",
+        "Juanxi Tian",
+        "Runkun Chen",
+        "Liyang Li",
+        "Jianyong Xia",
+        "Guangyue Peng",
+        "Cheng Yang",
+        "Fanjunduo Wei",
+        "Shijie Guo",
+        "Ellis Xu",
+        "Qiuhe Hong",
+        "Yanjie Liang",
+        "Chenxin Li",
+        "Ming Xu",
+        "Shubo Li",
+        "Zequn Xie",
+        "Haoyang Zhang",
+        "Guanyu Jiang",
+        "Qiliang Liang",
+        "Shuwen Xu",
+        "Haodong Li",
+        "Zhenheng Tang",
+        "Yanjun Zhao",
+        "Hao Wang",
+        "Xianpan Zhou",
+        "Dubing Chen",
+        "Zihan Wang",
+        "Weijie Wang",
+        "Pyuyi Chufeng Huang",
+        "Yifan Zhou",
+        "Hongbo Wang",
+        "Tianfu Wang",
+        "Hongshan Lin",
+        "Junwei He",
+        "Jianye Pang",
+        "Junyi Zhu",
+        "Yunhao Zhuang",
+        "Zenghao Guan",
+        "Wei Feng",
+        "Chunji Lv",
+        "Songhan Zuo",
+        "Xinyi Huang",
+        "Yuchen Li",
+        "Xiuyuan Zhu",
+        "Zihao Ji",
+        "Muzhen Cai",
+        "Siyuan Liang",
+        "Yuan Liu",
+        "Hao Wang",
+        "Haoning Xu",
+        "Xuanyi Liu",
+        "Junlong Li",
+        "Wenkui Yang",
+        "Yuzhe Zhang",
+        "Liyang Gao",
+        "Quan He",
+        "Siyuan Qiu",
+        "Juntao Li",
+        "Yupu Wang",
+        "Meng Liu",
+        "Ziyi Guo",
+        "Dehan Li",
+        "Jun Feng",
+        "Xiao Cui",
+        "Chenyue Wang",
+        "Junhao Shi",
+        "Bizhe Bai",
+        "Dongyang Chen",
+        "Jialin Zhang",
+        "Yuzheng Xu",
+        "Yifan Jiang",
+        "Jiehang Zhong",
+        "Diandian Zhang",
+        "Donghao Zhou",
+        "Yanzhe Liang",
+        "Chen Huang",
+        "Yucong Sun",
+        "Haojie Hu",
+        "Youxin Jiang"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-24T17:24:14Z",
+      "updated": "2026-12-24T17:24:14Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "29 pages, 16 figures, 20 tables. Project page: https://3dgameagentbench.github.io/",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.41291v1",
+        "pdf": "https://arxiv.org/pdf/2612.41291v1",
+        "html": "https://arxiv.org/html/2612.41291"
+      },
+      "score": 10,
+      "tags": [
+        "web",
+        "coding",
+        "conversation"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.40707",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "abstract": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate $14$ solver models across $30$ benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains.",
+      "authors": [
+        "Yixuan Tang",
+        "Yi Yang"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-24T10:04:44Z",
+      "updated": "2026-12-24T10:04:44Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.40707v1",
+        "pdf": "https://arxiv.org/pdf/2612.40707v1",
+        "html": "https://arxiv.org/html/2612.40707"
+      },
+      "score": 9,
+      "tags": [
+        "research",
+        "science"
+      ],
+      "field": "science",
+      "citations": 0
+    },
+    {
+      "id": "2612.40629",
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "abstract": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure \"authorization amplification\" and construct a benchmark for evaluating it across common memory transformations. To prevent malicious memories from driving unauthorized tool calls, we present ATLAS-Scope, an authorization control plane that separates memory content from executable authority. It compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels spanning five models, two authorization benchmarks, and the AgentPoison, MINJA, and FragFuse attacks, ATLAS-Scope achieves an average unauthorized tool-call success rate (UTCS) of 0.84% and benign task success rate (BTS) of 95.56%, with 0% UTCS in eight panels.",
+      "authors": [
+        "Cheng Liu",
+        "Xingyu Li",
+        "Xiaolei Liu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-24T09:04:35Z",
+      "updated": "2026-12-24T09:04:35Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "28 pages, 4 figures, 27 tables",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.40629v1",
+        "pdf": "https://arxiv.org/pdf/2612.40629v1",
+        "html": "https://arxiv.org/html/2612.40629"
+      },
+      "score": 6,
+      "tags": [
+        "tool-use",
+        "memory"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.40465",
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "abstract": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.",
+      "authors": [
+        "Haotian Chen"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-24T07:16:44Z",
+      "updated": "2026-12-24T07:16:44Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.40465v1",
+        "pdf": "https://arxiv.org/pdf/2612.40465v1",
+        "html": "https://arxiv.org/html/2612.40465"
+      },
+      "score": 13,
+      "tags": [
+        "memory"
+      ],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.40388",
+      "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+      "abstract": "The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes -- underpins modern biology and medicine, from mRNA therapeutics and genome editors to engineered proteins. Yet it remains unclear whether AI agents can carry out real biomolecular research and design across these modalities, because existing benchmarks focus largely on static questions, general science, single-domain protein tasks, or closed grading rubrics. We introduce DogmaBench, an open-source benchmark of 46 long-horizon tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, evaluated in isolated containers with offline verification. Across 15 frontier agent configurations from eight organizations, the top system (Codex / GPT-6.2 Astra) solves 67.4% of tasks, followed by GPT-6 Astra (63.0%) and GPT-6.1 Terra (56.5%), while several strong coding models solve under 30%. Comparing binary task resolution with Scientific Completion shows that coding skill alone does not guarantee scientific validity: agents routinely build working software pipelines yet miss key biophysical constraints. Controlled context-window experiments on DeepSeek V4.1 Flash and GPT-6.1 Terra, together with molecular case studies, further show how context compaction, agent working styles, and physical blind spots shape current scientific agents.",
+      "authors": [
+        "Xiangyu Wen",
+        "Ruizhe Chen",
+        "Hengrui Gu",
+        "Haowen Xu",
+        "Xuchen Li",
+        "Yujing Bian",
+        "Kun Li",
+        "Xia Hu",
+        "Wenlong Zhang",
+        "Kaixiong Zhou"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.CL"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-24T05:59:50Z",
+      "updated": "2026-12-24T05:59:50Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "52 pages, 11 figures, 7 tables. Project page and leaderboard: https://dogmabench.com/ ; Code: https://github.com/SEEK-Bio/DogmaBench ; Dataset: https://huggingface.co/datasets/SEEK-Bio/DogmaBench",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.40388v1",
+        "pdf": "https://arxiv.org/pdf/2612.40388v1",
+        "html": "https://arxiv.org/html/2612.40388"
+      },
+      "score": 12,
+      "tags": [
+        "science"
+      ],
+      "field": "science",
+      "citations": 0
+    },
     {
       "id": "2612.39766",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
@@ -124,36 +548,6 @@
       "score": 14,
       "tags": [
         "web"
-      ],
-      "field": "web",
-      "citations": 0
-    },
-    {
-      "id": "2612.39754",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always follow its operator, so controllability has to be tested directly.",
-      "authors": [
-        "Jihyuk Byun, Jungmyung Wi, Geewook Kim"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-24T05:00:00Z",
-      "updated": "2026-12-24T05:00:00Z",
-      "announced_date": "2026-12-24",
-      "first_seen": "2026-12-23",
-      "comment": "",
-      "doi": "",
-      "links": {
-        "abs": "https://arxiv.org/abs/2612.39754",
-        "pdf": "https://arxiv.org/pdf/2612.39754",
-        "html": "https://arxiv.org/html/2612.39754"
-      },
-      "score": 14,
-      "tags": [
-        "web",
-        "safety"
       ],
       "field": "web",
       "citations": 0
@@ -429,6 +823,37 @@
       "tags": [
         "planning"
       ],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.40235",
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "abstract": "Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a benchmark for evaluating Audio as Context: whether environmental audio appropriately shapes an agent's behavior, rather than serving as the prediction target itself. Even frontier models struggle: when context must be heard rather than read, AAC-F1 drops by 30% for MiMo-V2.6-Flash (from 79.7 to 55.6) and 45% for Gemini 3.8 Live (from 82.9 to 45.8). We identify two failure patterns. First, most models recognize key acoustic events less reliably when the user is speaking than when the sound occurs alone. Second, even when the event is recognized, models often fail to act on it, despite choosing correctly when the same scene is given as text. These results suggest that, for the strongest models, failures stem less from policy understanding than from how audio context is perceived and used, motivating more context-aware, proactive voice agents.",
+      "authors": [
+        "The Hieu Pham",
+        "Phuc Huynh",
+        "Long Quan Ton",
+        "Duc Dung Nguyen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SD"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-24T03:17:27Z",
+      "updated": "2026-12-24T03:17:27Z",
+      "announced_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "comment": "AAMAS 2027 Findings; Demo page: https://hieugiaosu.github.io/AAC-Bench",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.40235v1",
+        "pdf": "https://arxiv.org/pdf/2612.40235v1",
+        "html": "https://arxiv.org/html/2612.40235"
+      },
+      "score": 17,
+      "tags": [],
       "field": "other",
       "citations": 0
     }

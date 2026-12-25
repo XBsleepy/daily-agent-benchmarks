@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how…" />
+    <meta name="keywords" content="General, Memory, agent benchmark, LLM agent, arXiv, 2612.40465" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40465.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40465.html" />
+    <meta property="article:published_time" content="2026-12-24T07:16:44Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+  "name": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+  "abstract": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Haotian Chen"
+    }
+  ],
+  "datePublished": "2026-12-24T07:16:44Z",
+  "dateModified": "2026-12-24T07:16:44Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40465.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.40465.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.40465v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.40465"
+  },
+  "keywords": [
+    "General",
+    "Memory",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "General"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.40465v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.40465"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory</h1>
+        <div class="meta">
+          Haotian Chen
+          · 2612.40465
+          · <time datetime="2026-12-24">2026-12-24</time>
+          · General
+        </div>
+        <div class="themes"><span class="chip">Memory</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user&#x27;s evolving authorization permits, and audits the model&#x27;s decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system&#x27;s API, or the system&#x27;s default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.40465v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.40465v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.40465" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More General benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.40235.html"><strong>AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents</strong></a> <span>2026-12-24</span></li>
+          <li><a href="2612.37917.html"><strong>Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner</strong></a> <span>2026-12-24</span></li>
+          <li><a href="2612.36434.html"><strong>Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation</strong></a> <span>2026-12-23</span></li>
+          <li><a href="2612.34938.html"><strong>HALBench: Evaluating Agents on a French Live Scholarly API</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.34082.html"><strong>RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.33267.html"><strong>QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.33038.html"><strong>AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.31396.html"><strong>PallasBench: Can Agents Beat Expert TPU Kernels?</strong></a> <span>2026-12-22</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
