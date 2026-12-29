@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-26",
+  "count": 1,
+  "report": {
+    "date": "2026-12-26",
+    "count": 1,
+    "themes": [
+      {
+        "id": "tool-use",
+        "count": 1,
+        "en": "Tool use",
+        "zh": "工具使用"
+      }
+    ],
+    "en": {
+      "headline": "1 new agent benchmark",
+      "summary": "On December 26, 2026, arXiv listed 1 new agent benchmark: Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs.",
+      "highlights": [
+        {
+          "id": "2612.42603",
+          "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+          "blurb": "Security benchmarks for tool-using LLM agents report how often an agent completes its task and how often an attack succeeds."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 1 篇 Agent Benchmark",
+      "summary": "2026年12月26日，arXiv 新增 1 篇 Agent Benchmark：Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs。",
+      "highlights": [
+        {
+          "id": "2612.42603",
+          "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+          "blurb": "Security benchmarks for tool-using LLM agents report how often an agent completes its task and how often an attack succeeds."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.42603",
+      "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+      "abstract": "Security benchmarks for tool-using LLM agents report how often an agent completes its task and how often an attack succeeds. Both numbers can come from runs that never worked. On twelve model endpoints, AgentDojo's ToolFilter defense brings attack success close to zero, but benign utility falls on every endpoint, by 44 to 100 percentage points. Logs and a controlled ablation trace the loss to two implementation faults, not to the idea of restricting tools: the serving stack drops tool definitions when tool calls are disabled, and the filter's question stays in the conversation, so the agent answers it instead of doing the task. Fixing both raises benign utility from 6 to 66 and from 5 to 58 of 97 tasks on two models. Under attack, the original filter's zero attack success comes from runs in which the injection reached the agent once in 97, whereas the fixed filter is exposed in 84 runs and still blocks 45 of the 54 attacks that succeed without a defense. Published AgentDyn logs show the same failure: on four of seven models, most attacked ToolFilter runs stop right after the filter step. Finally, when we inject provider faults into six benchmark harnesses, 85 of 140 unresolved fault conditions still produce a score that makes a model look less capable, less safe, or more secure. We propose exposure-aware reporting and a guard that admits a score only when its provider evidence is valid.",
+      "authors": [
+        "Md Sharif Hossain",
+        "Sheikh Faez Mahmud",
+        "Khondokar Radwanur Rahman",
+        "Md Nahiduzzaman"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-26T07:35:04Z",
+      "updated": "2026-12-26T07:35:04Z",
+      "announced_date": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.42603v1",
+        "pdf": "https://arxiv.org/pdf/2612.42603v1",
+        "html": "https://arxiv.org/html/2612.42603"
+      },
+      "score": 14,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    }
+  ]
+}

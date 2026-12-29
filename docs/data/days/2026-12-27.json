@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-27",
+  "count": 6,
+  "report": {
+    "date": "2026-12-27",
+    "count": 6,
+    "themes": [
+      {
+        "id": "tool-use",
+        "count": 1,
+        "en": "Tool use",
+        "zh": "工具使用"
+      },
+      {
+        "id": "planning",
+        "count": 1,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
+        "id": "coding",
+        "count": 1,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "multimodal",
+        "count": 1,
+        "en": "Multimodal",
+        "zh": "多模态"
+      },
+      {
+        "id": "multi-agent",
+        "count": 1,
+        "en": "Multi-agent",
+        "zh": "多智能体"
+      }
+    ],
+    "en": {
+      "headline": "6 new agent benchmarks",
+      "summary": "On December 27, 2026, arXiv listed 6 new agent benchmarks. Work clustered around Tool use (1), Planning / reasoning (1), Coding agents (1), and Multimodal (1).",
+      "highlights": [
+        {
+          "id": "2612.43175",
+          "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
+          "blurb": "Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential."
+        },
+        {
+          "id": "2612.44003",
+          "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+          "blurb": "A circuit generator can compute every output correctly yet fail timing at a single width."
+        },
+        {
+          "id": "2612.43363",
+          "title": "Human-Centered Reinforcement Learning",
+          "blurb": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity."
+        }
+      ]
+    },
+    "zh": {
+      "headline": "新增 6 篇 Agent Benchmark",
+      "summary": "2026年12月27日，arXiv 新增 6 篇 Agent Benchmark。当日主题集中在工具使用（1）、规划 / 推理（1）、代码智能体（1）、多模态（1）。",
+      "highlights": [
+        {
+          "id": "2612.43175",
+          "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
+          "blurb": "Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential."
+        },
+        {
+          "id": "2612.44003",
+          "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+          "blurb": "A circuit generator can compute every output correctly yet fail timing at a single width."
+        },
+        {
+          "id": "2612.43363",
+          "title": "Human-Centered Reinforcement Learning",
+          "blurb": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity."
+        }
+      ]
+    }
+  },
+  "papers": [
+    {
+      "id": "2612.44003",
+      "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+      "abstract": "A circuit generator can compute every output correctly yet fail timing at a single width. AgentEDA-Bench evaluates eight systems on 140 hardware and design automation tasks, with 19 to 117 passes. Four systems produced correct logic on all 181 hidden configurations of 14 generators. Adding timing and area limits left 11 acceptable generators for each of three systems and four for the fourth. Across 786 run logs, a model attributed correct recall to 59% of design principles and 7% of tool or process details. On tasks a peer passed, a separate review left 37 of 76 failures by the leading four unresolved. The tests also separate systems with similar totals. Astra 6.2 and Fable 5.2 differed by two passes overall, yet their verdicts differed on 40 tasks. One hundred tasks were selected for difficulty using earlier results. We report this subset separately and distinguish measured failures from interpretations of the decisions leading up to them.",
+      "authors": [
+        "Hejia Geng",
+        "Yimin Gu",
+        "Congxing Cai",
+        "Roger Luo"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-27T22:46:44Z",
+      "updated": "2026-12-27T22:46:44Z",
+      "announced_date": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.44003v1",
+        "pdf": "https://arxiv.org/pdf/2612.44003v1",
+        "html": "https://arxiv.org/html/2612.44003"
+      },
+      "score": 14,
+      "tags": [
+        "tool-use",
+        "planning"
+      ],
+      "field": "tool-use",
+      "citations": 0
+    },
+    {
+      "id": "2612.43824",
+      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+      "abstract": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components. We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. Comprising 67 tasks curated from measured drawings, technical manuals, and patents, it spans three core workflows: from-scratch construction (Build), procedural and driven animation (Animate), and scene diagnosis and repair (Revise). To verify open-ended scenes with exact 3D precision, we propose a two-stage Bind-then-Probe protocol: a Bind stage maps custom-named objects and hierarchies to semantic parts; a Probe stage then runs 505 executable checks on 3D geometry, kinematics, baseline preservation, and orthographic form. Benchmarking 8 frontier models shows that GPT-6.2 Sol leads at 81.4%, followed by GPT-6.1 Sol (79.6%) and Kimi K3.1 Pro (71.5%). However, even the strongest models solve fewer than half of the tasks completely (49.3%), struggling with cross-view 3D coherence, rigid-body motion, and non-destructive editing. By separating plausible visuals from working deliverables, BlenderWorks offers a diagnostic testbed for reliable 3D engineering.",
+      "authors": [
+        "Tianfei Ren",
+        "Minhao Jing",
+        "Haodong Li",
+        "Yiran Zhu",
+        "Zhen Fang",
+        "Bo Zhao",
+        "Xiuyang Wu",
+        "Chenxi Sun",
+        "Hai Huang",
+        "Yan Feng",
+        "Hengyi Wang",
+        "Xinge Peng",
+        "Yongxuan Lv",
+        "Ruibing Wang",
+        "Yuzhu Wang",
+        "Yao Zhang",
+        "Lin Chen",
+        "Zehui Chen",
+        "Jie Huang",
+        "Feng Zhao"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-27T17:32:47Z",
+      "updated": "2026-12-27T17:32:47Z",
+      "announced_date": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "comment": "Project Page: https://nopnor.github.io/BlenderWorks/ | Code: https://github.com/nopnor/BlenderWorks | Dataset: https://huggingface.co/datasets/rentianfei122/BlenderWorks",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.43824v1",
+        "pdf": "https://arxiv.org/pdf/2612.43824v1",
+        "html": "https://arxiv.org/html/2612.43824"
+      },
+      "score": 9,
+      "tags": [
+        "coding",
+        "multimodal"
+      ],
+      "field": "multimodal",
+      "citations": 0
+    },
+    {
+      "id": "2612.43668",
+      "title": "AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?",
+      "abstract": "Agents powered by large language models (LLMs) have shown a remarkable ability to optimize code. However, many benchmarks derive their tasks from performance improvements that developers have already made. In these tasks, we know in advance that a faster implementation exists. Less is known about how much further agents can improve code that experts have carefully optimized. To investigate this question, we turn to algorithm engineering, a field in which improving the practical efficiency of algorithms is itself a central research goal. We introduce AlgoEng, a benchmark built from 51 research papers and their authors' implementations. We evaluate eight LLMs, each making three independent attempts per task. Surprisingly, on 42 of the 51 tasks, both leading models achieve a geometric mean speedup of $2\\times$ or more in at least two attempts. Even when we require each qualifying submission to reach $2\\times$ on \\emph{every} held-out input, both models still meet this criterion on 31 tasks. The code for AlgoEng is available at https://github.com/GalenChen320/algoeng.",
+      "authors": [
+        "Jialong Chen",
+        "Shangwen Lv",
+        "Xiaochen Cai",
+        "Chuan Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-27T15:06:31Z",
+      "updated": "2026-12-27T15:06:31Z",
+      "announced_date": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.43668v1",
+        "pdf": "https://arxiv.org/pdf/2612.43668v1",
+        "html": "https://arxiv.org/html/2612.43668"
+      },
+      "score": 10,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.43456",
+      "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+      "abstract": "Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in the executable grader. The agents pass 74, 70, 56 and 25 tasks. In 46 of 50 wrong decisions involving a circuit principle, the same run had stated or applied the principle elsewhere. In 118 of 148 failed checks with a passing self-test and a cause label, the test shared the design's mistaken assumption.",
+      "authors": [
+        "Hejia Geng",
+        "Jim Chen",
+        "Congxing Cai",
+        "Roger Luo"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-27T11:16:53Z",
+      "updated": "2026-12-27T11:16:53Z",
+      "announced_date": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.43456v1",
+        "pdf": "https://arxiv.org/pdf/2612.43456v1",
+        "html": "https://arxiv.org/html/2612.43456"
+      },
+      "score": 9,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    },
+    {
+      "id": "2612.43363",
+      "title": "Human-Centered Reinforcement Learning",
+      "abstract": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward functions; if these are mis- or under-specified, agents can behave in ways that are misaligned with what people actually want. This dissertation advances a human-centered approach to RL to build and investigate AI agents that are interpretable, intuitive, and aligned. Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like. Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations. We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences. Toward behavioral alignment, we contribute a benchmark and datasets for training and evaluating agents on fuzzy, underspecified tasks.",
+      "authors": [
+        "Stephanie Milani"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-27T08:27:19Z",
+      "updated": "2026-12-27T08:27:19Z",
+      "announced_date": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "comment": "PhD thesis, Carnegie Mellon University, Machine Learning Department (CMU-ML-25-108), 2025. 249 pages",
+      "doi": "10.1184/R1/30346783.v1",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.43363v1",
+        "pdf": "https://arxiv.org/pdf/2612.43363v1",
+        "html": "https://arxiv.org/html/2612.43363"
+      },
+      "score": 12,
+      "tags": [
+        "multi-agent"
+      ],
+      "field": "multi-agent",
+      "citations": 0
+    },
+    {
+      "id": "2612.43175",
+      "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
+      "abstract": "Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential. However, task completion and response quality alone cannot establish whether an agent addresses the correct recipient, respects disclosure boundaries, and follows current authority and evidence. To address this evaluation challenge, we introduce FakeWorldEval400, a contract-grounded benchmark for evaluating multi-user coordination in language agents. The benchmark comprises 400 manually authored tasks across 22 workflow families and formalizes coordination requirements along five axes: target, scope, authority, source, and time. We develop an architecture-agnostic action interface and a hybrid evaluation protocol that combines deterministic contract checks with criterion-level semantic judgments, enabling strict success assessment and trace-based failure localization. Experiments with four mixed-access baselines on 1,600 frozen actor traces with current-turn observations only yield Hybrid strict pass rates of 38.00%--54.75%. Further analysis of the 207 check-required tasks shows that 81.7%--89.9% of Rule failures occur while the authored check criterion passes, which localizes most failures to other hard obligations. These results reveal substantial gaps in contract satisfaction within the evaluated multi-user workflows. FakeWorldEval400 provides a reproducible testbed for comparing coordination systems and diagnosing their observable failures under explicit, evolving contracts.",
+      "authors": [
+        "Haoen Feng",
+        "Siyuan Yin",
+        "Renzhang Chen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-27T03:36:06Z",
+      "updated": "2026-12-27T03:36:06Z",
+      "announced_date": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.43175v1",
+        "pdf": "https://arxiv.org/pdf/2612.43175v1",
+        "html": "https://arxiv.org/html/2612.43175"
+      },
+      "score": 17,
+      "tags": [],
+      "field": "other",
+      "citations": 0
+    }
+  ]
+}

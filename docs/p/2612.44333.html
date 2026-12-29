@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor…" />
+    <meta name="keywords" content="Safety, agent benchmark, LLM agent, arXiv, 2612.44333" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44333.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44333.html" />
+    <meta property="article:published_time" content="2026-12-28T06:38:34Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+  "name": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+  "abstract": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zeyu Cao"
+    },
+    {
+      "@type": "Person",
+      "name": "Jessica Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Ke Bai"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhikang Dong"
+    },
+    {
+      "@type": "Person",
+      "name": "Shaosai Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiangning Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Yizhuo He"
+    },
+    {
+      "@type": "Person",
+      "name": "Yunfei Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingyi Jia"
+    },
+    {
+      "@type": "Person",
+      "name": "Pawel Polak"
+    },
+    {
+      "@type": "Person",
+      "name": "Raphael Douady"
+    },
+    {
+      "@type": "Person",
+      "name": "Boqin Yuan"
+    },
+    {
+      "@type": "Person",
+      "name": "Hanwen Xing"
+    },
+    {
+      "@type": "Person",
+      "name": "Julien Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Minxuan Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin Lan"
+    },
+    {
+      "@type": "Person",
+      "name": "Youting Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziheng Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Guanming Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yang Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Wentao Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Jacqueline J. Pang"
+    },
+    {
+      "@type": "Person",
+      "name": "Peixuan Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shenbo Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Mingjun Sun"
+    },
+    {
+      "@type": "Person",
+      "name": "Yinchen Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiangyi Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhihao Ouyang"
+    }
+  ],
+  "datePublished": "2026-12-28T06:38:34Z",
+  "dateModified": "2026-12-28T06:38:34Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44333.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44333.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.44333v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.44333"
+  },
+  "keywords": [
+    "Safety",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Safety"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.44333v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.44333"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks</h1>
+        <div class="meta">
+          Zeyu Cao, Jessica Zhao, Ke Bai, Zhikang Dong, Shaosai Huang, Xiangning Lin, Yizhuo He, Yunfei Zhang, Jingyi Jia, Pawel Polak, Raphael Douady, Boqin Yuan, Hanwen Xing, Julien Yu, Minxuan Hu, Xin Lan, Youting Wang, Ziheng Chen, Guanming Liu, Yang Zhao, Wentao Gao, Jacqueline J. Pang, Peixuan Liu, Rui Lu, Shenbo Xu, Mingjun Sun, Yinchen Wu, Xiangyi Li, Zhihao Ouyang
+          · 2612.44333
+          · <time datetime="2026-12-28">2026-12-28</time>
+          · Safety
+        </div>
+        <div class="themes"><span class="chip">Safety</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.44333v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.44333v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.44333" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Safety benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.44534.html"><strong>Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents</strong></a> <span>2026-12-28</span></li>
+          <li><a href="2612.39541.html"><strong>NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents</strong></a> <span>2026-12-24</span></li>
+          <li><a href="2612.40619.html"><strong>From Security to Safety: Towards Non-Adversarial Risks of AI Agents</strong></a> <span>2026-12-23</span></li>
+          <li><a href="2612.35713.html"><strong>Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark</strong></a> <span>2026-12-23</span></li>
+          <li><a href="2612.35297.html"><strong>CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.34327.html"><strong>BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.32716.html"><strong>AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?</strong></a> <span>2026-12-22</span></li>
+          <li><a href="2612.23324.html"><strong>Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic</strong></a> <span>2026-12-16</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
