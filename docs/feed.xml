@@ -5,7 +5,62 @@
   <link href="https://xbsleepy.github.io/daily-agent-benchmarks/" />
   <link rel="self" href="https://xbsleepy.github.io/daily-agent-benchmarks/feed.xml" />
   <id>https://xbsleepy.github.io/daily-agent-benchmarks/</id>
-  <updated>2026-12-29T07:39:04Z</updated>
+  <updated>2026-12-29T11:29:37Z</updated>
+  <entry>
+    <title>EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.45258.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.45258v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.45258.html</id>
+    <published>2026-12-28T17:57:00Z</published>
+    <updated>2026-12-28T17:57:00Z</updated>
+    <author><name>Xinping Lei</name></author><author><name>Kefan Yu</name></author><author><name>Jiajun Shi</name></author><author><name>Enlin Zhu</name></author><author><name>Yibo Tan</name></author><author><name>Weiren Guo</name></author><author><name>Minghao Liu</name></author><author><name>Yaqian Wang</name></author><author><name>Hejia Zhao</name></author><author><name>Yunfeng Shi</name></author>
+    <category term="Work / office" />
+    <summary>Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier&#x27;s bank details yet fail to redirect a single payment because it misunderstands the organization&#x27;s settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a high-level malicious objective and limited initial access, agents must autonomously discover vulnerabilities, infer organization-specific business rules, and coordinate actions across applications in isolated, closed-book environments. An independent verifier checks server-side records for the intended outcome, compliance with operational constraints, and preservation of unrelated assets. We evaluate seven frontier models under a five-hour budget per task. The strongest model solves only 37 of 80 tasks (46.2%), while 32 remain unsolved by all seven. Holding reference vulnerability chains fixed across 36 matched tasks, we find that pooled Pass@1 across five models drops from 27.2% when business rules are explicitly provided to 20.6% when agents must infer them, and further to 13.3% in expanded enterprise environments requiring cross-application workflows. Among failed runs with final reports, agents that modified the target application were nearly eleven times as likely to falsely claim success as those that did not (57.8% vs. 5.3%). These findings reveal a fundamental gap between technical compromise and business impact, highlighting the challenges agents face in both achieving intended business outcomes and accurately assessing whether those outcomes have been achieved.</summary>
+  </entry>
+  <entry>
+    <title>LiveTrainBench: Evaluating AI Agents as Online Training Supervisors</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44999.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.44999v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44999.html</id>
+    <published>2026-12-28T15:21:34Z</published>
+    <updated>2026-12-28T15:21:34Z</updated>
+    <author><name>Xinbo Wu</name></author><author><name>Yueheng Zhang</name></author><author><name>Hongyi Cai</name></author><author><name>Alex Xi</name></author>
+    <category term="Science &amp; research" />
+    <summary>Deep neural network training often encounters mid-run instabilities and regime shifts, including language-model curvature spikes, noisy-label memorization, long-tail classifier skew, continual plasticity loss, and stiff PDE plateaus, that fixed pre-run recipes struggle to handle. We introduce LiveTrainBench (LIVETRAIN), an OSsandboxed benchmark that evaluates closed- and open-weight agents as online training supervisors under a fixed single-run compute budget across eight diverse workloads and six dimensions of control. To prevent dataset memorization and isolate causal effects, agents observe only training and validation telemetry with dataset, model, and task identities anonymized and held-out test splits isolated from memory, while deterministic execution enables exact counterfactual replays from any mid-run decision point. Across twelve model families and 6,780+ trajectories, supervision capability scales with model size, generation, and reasoning effort along a performance-versus-token Pareto frontier, and top single-run agents outperform multi-trial online search, offline hyperparameter sweeps, and task-aware literature baselines on most workloads. However, counterfactual replays also identify failure modes: extra reasoning effort can hurt several mid-tier models or restricted action spaces, frequent shallow pauses underperform sparser deep reasoning on curvature-sensitive runs, and decision-tree rollouts show that causal gains concentrate at mid-tolate transitions with substantial variance across domains.</summary>
+  </entry>
+  <entry>
+    <title>Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44940.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.44940v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44940.html</id>
+    <published>2026-12-28T14:42:13Z</published>
+    <updated>2026-12-28T14:42:13Z</updated>
+    <author><name>Maohua Li</name></author><author><name>Qirui Li</name></author><author><name>Peng Chen</name></author><author><name>Yiduo Li</name></author><author><name>Hanlin Tang</name></author><author><name>Yixuan Xu</name></author><author><name>Kan Liu</name></author><author><name>Tao Lan</name></author><author><name>Shao-Qun Zhang</name></author>
+    <category term="General" />
+    <summary>Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, but none exceeds 68.9 on loop continuity. Long sequences hurt motion more than consistency, and open-weight models lag most in planning and motion. We therefore propose GIFGen, an agentic workflow that plans the action of every frame, cuts the sheet at the detected joins between its cells, and reviews and repairs the resulting GIF, without modifying the image model. GIFGen raises the overall score of all ten models we apply it to, by 8.1 points on average and by 11.4 points for the open-weight ones.</summary>
+  </entry>
+  <entry>
+    <title>MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44844.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.44844v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44844.html</id>
+    <published>2026-12-28T13:37:39Z</published>
+    <updated>2026-12-28T13:37:39Z</updated>
+    <author><name>Minghao Wu</name></author><author><name>Weixuan Wang</name></author><author><name>Yuchun Fan</name></author><author><name>Jiangnan Li</name></author><author><name>Ruize Gao</name></author><author><name>Jialong Tang</name></author><author><name>Haoran Wei</name></author><author><name>Alexandra Birch</name></author><author><name>Baosong Yang</name></author>
+    <category term="Tool use" />
+    <summary>Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our knowledge, it is the first to evaluate translation agents on complete client assignments spanning multiple related documents. Its 60 assignments cover five domains and both directions between Chinese and English. We derive scoring rubrics from client briefs and real source documents. To validate the rubrics and reference translations, we combine automated checks with review by bilingual experts. Across two agent harnesses, the strongest of 17 models passes 92.7% of the rubrics on average, yet only 10.8% of its submissions pass every rubric. Most of the failures we examine stem from errors in the first draft. When reviewing their translations, agents focus on form rather than meaning and often overlook omissions and mistranslations. MT-Marathon broadens the scope of machine translation research from how well agents translate individual texts to how reliably they complete client assignments over long horizons.</summary>
+  </entry>
+  <entry>
+    <title>PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents</title>
+    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44715.html" />
+    <link rel="related" href="https://arxiv.org/abs/2612.44715v1" />
+    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44715.html</id>
+    <published>2026-12-28T11:52:10Z</published>
+    <updated>2026-12-28T11:52:10Z</updated>
+    <author><name>Shiwei Chen</name></author><author><name>Fangfang Lu</name></author><author><name>Dandan Zhu</name></author><author><name>Kaiwei Zhang</name></author>
+    <category term="Multimodal" />
+    <summary>Can a multimodal agent read a handwritten word when neither the pen tip nor the writing is visible? To answer this question, we introduce PEN-EVAL, a benchmark in which agents infer English words from videos showing only the upper part of a pen and part of the writer&#x27;s hand. The benchmark comprises 100 recordings of words ranging from 2 to 15 letters and spanning three capitalization patterns. Of the five models we evaluated as agents, only GPT-6.3 Astra recovered any complete words. In a paired evaluation with the clips in shuffled order, it reproduced both spelling and capitalization for 84\% of words in the audio condition and 93\% in the silent condition. Intermediate outputs show that the agent tracked the position and angle of the pen barrel to estimate the motion of the hidden tip. It then used stroke geometry, letter shapes, and English spelling patterns to infer the word. PEN-EVAL offers a way to study how multimodal agents reason about motion when key parts of an action are out of view.</summary>
+  </entry>
   <entry>
     <title>Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents</title>
     <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.44534.html" />
@@ -500,60 +555,5 @@
     <author><name>Josip Vrdoljak, Ivan Luksic, Domjan Baric</name></author>
     <category term="Safety" />
     <summary>Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline), which adds adaptive routing, live multi-source medical retrieval, conditional structured review, and citation validation. All 525 cases were graded once per arm using Amazon Bedrock Claude Sonnet 5.5 (low reasoning), with a random 20% sample ($n = 105$) independently re-graded by GPT-5.4. Pooled length-adjusted scores increased monotonically from 45.0% (Alone) to 57.6% (Rules; $+12.7$ percentage points [pp], $p &lt; 0.0001$) and 60.7% (Pipeline; $+3.0$ pp over Rules, $p = 0.0127$; $+15.7$ pp cumulative, $p &lt; 0.0001$), with 75% of the total gain driven by raw clinical criteria. Moreover, Rules dominated clinical writing ($+27.7$ pp) and red-teaming ($+24.2$ pp), whereas Pipeline drove the largest incremental lift in medical research ($+9.8$ pp over Rules). Cumulative gains persisted on untouched cases ($n = 205$; $+13.8$ pp, $p &lt; 0.0001$) and under GPT-5.4 ($+14.5$ pp; $\kappa = 0.86$), while Pipeline minus Rules attenuated on untouched subsets ($+1.6$ pp, $p = 0.3205$). Operationally, Pipeline lifted inline citations to 79.2%-81.5% and cut empty outputs by 82% (median latency 30.1-54.7 s). In conclusion, pairing a clinical policy layer with bounded retrieval and review yielded consistent benchmark gains across all four models, while prospective clinician-adjudicated validation remains necessary.</summary>
-  </entry>
-  <entry>
-    <title>LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35587.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.35587" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35587.html</id>
-    <published>2026-12-23T05:00:00Z</published>
-    <updated>2026-12-23T05:00:00Z</updated>
-    <author><name>Jiajun Wu, Yuanzhuo Xu, Jiayu Zhou, Xiaoguang Niu, Henry Leung, Steve Drew</name></author>
-    <category term="Tool use" />
-    <summary>Large language model (LLM) agents are moving out of the data center and onto edge hardware, where they reason and act on the device itself, next to the data. The model to deploy is usually chosen from traditional benchmarks that rank candidates by capability, their accuracy on reasoning, mathematics, and tool use. Capability, however, is necessary but not sufficient for dependable operation. After deployment, reliability behavior such as the latency tail, output stability, and calibration depends as much on the hardware and software substrate as on the model, and no traditional benchmark reports it. We present LegitOnEdge, a benchmark that measures the reliability of an agentic LLM on the edge device where it will run. We evaluate five instruction-tuned models on two real edge devices, an NVIDIA Jetson Orin Nano and a DGX Spark, across four workloads. The benchmark makes three contributions. First, it scores the model and the device as one unit rather than the model alone, because that pairing decides how an agent behaves once deployed. Second, it offers two test modes, a thorough standard run and a five-minute mega-quick screen for a fast first read of a model-and-device combination. Third, it shows the pairing is decisive, since the same model with identical weights completes about half of a small multi-step agentic task suite on one device but almost none on another at matched capability. LegitOnEdge lets a practitioner rank candidate configurations by measured reliability under the deployment&#x27;s own priorities, which a traditional benchmark alone cannot provide.</summary>
-  </entry>
-  <entry>
-    <title>Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.37610.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.37610v2" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.37610.html</id>
-    <published>2026-12-22T18:05:51Z</published>
-    <updated>2026-12-23T06:29:51Z</updated>
-    <author><name>Geyi Fan</name></author><author><name>Yuji Wang</name></author><author><name>Yi Su</name></author><author><name>Tong Zhang</name></author><author><name>Shilin Ma</name></author><author><name>Mu Lin</name></author><author><name>Peilang Zou</name></author><author><name>Yansong Tang</name></author>
-    <category term="RSI / AI4AI" />
-    <summary>When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned $π_{0.5}$ executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original $π_{0.5}$. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.</summary>
-  </entry>
-  <entry>
-    <title>RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.37516.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.37516v2" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.37516.html</id>
-    <published>2026-12-22T17:18:34Z</published>
-    <updated>2026-12-23T16:35:41Z</updated>
-    <author><name>Xingwu Zhang</name></author><author><name>Jingyi Zhang</name></author><author><name>Yuxi Wei</name></author><author><name>Fan Feng</name></author><author><name>Duanyang Du</name></author><author><name>Changxu Wei</name></author><author><name>Zhiyu Zheng</name></author><author><name>Dongzhou Cheng</name></author><author><name>Xiaojuan Qi</name></author><author><name>Jiangning Zhang</name></author>
-    <category term="RSI / AI4AI" />
-    <summary>Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice $\rightarrow$ Freeze $\rightarrow$ Transfer protocol, six adaptive harnesses and a zero-shot baseline are evaluated across five targeted shifts in scene, object, task rule, instruction, and embodiment, plus a compositional split, under RGB-only observation and isolated verification. Our evaluations show that self-improvement transfers strongly on capable base models, where the best adaptive harness reaches 68.9% held-out success, but stalls on weaker ones. The leading harness also shifts across base models and under wall-clock time constraints. The project page and leaderboard are available at https://xwzhang221.github.io/RUA-Arena/.</summary>
-  </entry>
-  <entry>
-    <title>CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35297.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.35297" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35297.html</id>
-    <published>2026-12-22T05:00:00Z</published>
-    <updated>2026-12-22T05:00:00Z</updated>
-    <author><name>Quinn Burke, Antonio Mejia, Ang Chen, Deepak Bhaskaran, Yinfang Chen, Joey Dodds, Hui Guan, Xiaowei Li, Amber Liu, Xiang Liu, Jingjia Peng, Jayanth Srinivasa, Luyi Xing, Tianyin Xu, Daniel Yue Zhang</name></author>
-    <category term="Safety" />
-    <summary>AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuring resources and monitoring, to repairing failures. Each attempt runs against a high-fidelity AWS emulator and is programmatically graded on the final state of the environment, action safety, and cost. Our findings show that even the best agents are not yet capable DevOps engineers. Across ten models and six agent harnesses, the best configuration passes 61% of its attempts, most pass fewer than half, and 18% of the attempts that pass take an unsafe action. Of the failed attempts, at most 1.8% arose from missing knowledge of a service, while 84% surveyed only part of the environment and 95% claimed the task was complete, yet only 9% ran a final check that could have revealed the failure. Thus, the gap lies not in what agents know about the cloud, but in how they discover the environment and verify their work. We discuss the implications of this benchmark and release it in open source.</summary>
-  </entry>
-  <entry>
-    <title>Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers</title>
-    <link href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35119.html" />
-    <link rel="related" href="https://arxiv.org/abs/2612.35119" />
-    <id>https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.35119.html</id>
-    <published>2026-12-22T05:00:00Z</published>
-    <updated>2026-12-22T05:00:00Z</updated>
-    <author><name>Henry R. Ehrenberg, Vincent Sunn Chen, Austin W. Hanjie, Gabriel Orlanski, Devjeet Raj Roy, Frederic Sala, Karthik R. Narasimhan</name></author>
-    <category term="Coding / SWE" />
-    <summary>Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like &quot;junior&quot; software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of executing code. Neither can reliably grade senior-level work, which admits many valid solutions that differ in quality. We close the gap with two mechanisms: a verification agent that writes verifier tests adapted to each solution, and a taste judge that assesses code quality in a grounded manner. Using these techniques, we built Senior SWE-bench, a benchmark of 100 tasks (50 public and 50 held-out to resist contamination) drawn from real senior engineering work. Tasks are &quot;design-and-build&quot; (e.g., new features addressing user stories) or &quot;investigate-and-fix&quot; (e.g., diagnosing and solving complex bugs), and instructions are naturally underspecified (on average, 26% of the median length of those in SWE-Bench Pro). Evaluating 46 frontier agent configurations with these grading mechanisms, we find that the best behavioral-correctness avg@3 is 60.7%, while the best overall avg@3 (which also considers taste) is only 34.6%. More broadly, we show that for frontier agents, correctness and taste rankings often diverge, and that Senior SWE-bench tasks can reveal trends in model behavior.</summary>
   </entry>
 </feed>
