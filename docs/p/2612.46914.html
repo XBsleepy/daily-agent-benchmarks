@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced…" />
+    <meta name="keywords" content="General, Memory, agent benchmark, LLM agent, arXiv, 2612.46914" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.46914.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.46914.html" />
+    <meta property="article:published_time" content="2026-12-30T05:00:00Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+  "name": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+  "abstract": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aditya Jain (University of Warwick), Anmol Pandey (University of Warwick), Liang Chen (University of Hertfordshire)"
+    }
+  ],
+  "datePublished": "2026-12-30T05:00:00Z",
+  "dateModified": "2026-12-30T05:00:00Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.46914.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.46914.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.46914"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.46914"
+  },
+  "keywords": [
+    "General",
+    "Memory",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "General"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.46914"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.46914"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory</h1>
+        <div class="meta">
+          Aditya Jain (University of Warwick), Anmol Pandey (University of Warwick), Liang Chen (University of Hertfordshire)
+          · 2612.46914
+          · <time datetime="2026-12-30">2026-12-30</time>
+          · General
+        </div>
+        <div class="themes"><span class="chip">Memory</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent&#x27;s downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.46914" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.46914" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.46914" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More General benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.46719.html"><strong>When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators</strong></a> <span>2026-12-30</span></li>
+          <li><a href="2612.44940.html"><strong>Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation</strong></a> <span>2026-12-28</span></li>
+          <li><a href="2612.44239.html"><strong>What Must an Agent Remember to Revise Unfinished Work? Separating Information Access from Execution Defaults</strong></a> <span>2026-12-28</span></li>
+          <li><a href="2612.44150.html"><strong>Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting</strong></a> <span>2026-12-28</span></li>
+          <li><a href="2612.43668.html"><strong>AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?</strong></a> <span>2026-12-27</span></li>
+          <li><a href="2612.43456.html"><strong>PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?</strong></a> <span>2026-12-27</span></li>
+          <li><a href="2612.43175.html"><strong>FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents</strong></a> <span>2026-12-27</span></li>
+          <li><a href="2612.41635.html"><strong>Agent as a Bench: What Do AI-Generated Tests Contribute to Evaluation?</strong></a> <span>2026-12-25</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>
