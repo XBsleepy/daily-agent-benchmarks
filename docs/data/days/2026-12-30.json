@@ -1,62 +1,62 @@
 {
   "date": "2026-12-30",
-  "count": 13,
+  "count": 19,
   "report": {
     "date": "2026-12-30",
-    "count": 13,
+    "count": 19,
     "themes": [
       {
         "id": "tool-use",
-        "count": 3,
+        "count": 7,
         "en": "Tool use",
         "zh": "工具使用"
       },
       {
         "id": "multimodal",
-        "count": 3,
+        "count": 5,
         "en": "Multimodal",
         "zh": "多模态"
       },
       {
-        "id": "coding",
-        "count": 2,
-        "en": "Coding agents",
-        "zh": "代码智能体"
-      },
-      {
-        "id": "memory",
-        "count": 2,
-        "en": "Memory",
-        "zh": "记忆"
-      },
-      {
-        "id": "multi-agent",
-        "count": 2,
-        "en": "Multi-agent",
-        "zh": "多智能体"
-      },
-      {
         "id": "safety",
-        "count": 2,
+        "count": 3,
         "en": "Safety",
         "zh": "安全"
       },
       {
+        "id": "memory",
+        "count": 3,
+        "en": "Memory",
+        "zh": "记忆"
+      },
+      {
+        "id": "planning",
+        "count": 3,
+        "en": "Planning / reasoning",
+        "zh": "规划 / 推理"
+      },
+      {
         "id": "embodied",
-        "count": 2,
+        "count": 3,
         "en": "Embodied / robotics",
         "zh": "具身 / 机器人"
       },
       {
-        "id": "planning",
-        "count": 1,
-        "en": "Planning / reasoning",
-        "zh": "规划 / 推理"
+        "id": "coding",
+        "count": 3,
+        "en": "Coding agents",
+        "zh": "代码智能体"
+      },
+      {
+        "id": "research",
+        "count": 2,
+        "en": "Research agents",
+        "zh": "科研智能体"
       }
     ],
     "en": {
-      "headline": "13 new agent benchmarks",
-      "summary": "On December 30, 2026, arXiv listed 13 new agent benchmarks. Work clustered around Tool use (3), Multimodal (3), Coding agents (2), and Memory (2).",
+      "headline": "19 new agent benchmarks",
+      "summary": "On December 30, 2026, arXiv listed 19 new agent benchmarks. Work clustered around Tool use (7), Multimodal (5), Safety (3), and Memory (3).",
       "highlights": [
         {
           "id": "2612.46468",
@@ -64,20 +64,20 @@
           "blurb": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud."
         },
         {
-          "id": "2612.46964",
-          "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
-          "blurb": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and…"
+          "id": "2612.47960",
+          "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+          "blurb": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated."
         },
         {
-          "id": "2612.46406",
-          "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-          "blurb": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component."
+          "id": "2612.48363",
+          "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+          "blurb": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation."
         }
       ]
     },
     "zh": {
-      "headline": "新增 13 篇 Agent Benchmark",
-      "summary": "2026年12月30日，arXiv 新增 13 篇 Agent Benchmark。当日主题集中在工具使用（3）、多模态（3）、代码智能体（2）、记忆（2）。",
+      "headline": "新增 19 篇 Agent Benchmark",
+      "summary": "2026年12月30日，arXiv 新增 19 篇 Agent Benchmark。当日主题集中在工具使用（7）、多模态（5）、安全（3）、记忆（3）。",
       "highlights": [
         {
           "id": "2612.46468",
@@ -85,19 +85,217 @@
           "blurb": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud."
         },
         {
-          "id": "2612.46964",
-          "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
-          "blurb": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and…"
+          "id": "2612.47960",
+          "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+          "blurb": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated."
         },
         {
-          "id": "2612.46406",
-          "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-          "blurb": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component."
+          "id": "2612.48363",
+          "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+          "blurb": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+      "authors": [
+        "Jiahao Wang",
+        "Yize Zhang",
+        "Yukai Huang",
+        "Tong Wu",
+        "Qize Yang",
+        "Jiafu Tang",
+        "Zhongmou Ji",
+        "Jiaming Wang",
+        "An Ping",
+        "Junxian Zhang",
+        "Yinlong Zhou",
+        "Siyi Xie",
+        "Bofan Hua",
+        "Yiyan Ji",
+        "Jiangtao Wu",
+        "Yuxuan Wang",
+        "Jin Xu",
+        "Dayiheng Liu",
+        "Jiaheng Liu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-30T17:58:45Z",
+      "updated": "2026-12-30T17:58:45Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "38 pages, 8 figures, 14 tables. Project page: https://nju-link.github.io/OmniALE ; Code: https://github.com/NJU-LINK/OmniALE",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.48994v1",
+        "pdf": "https://arxiv.org/pdf/2612.48994v1",
+        "html": "https://arxiv.org/html/2612.48994"
+      },
+      "score": 15,
+      "tags": [
+        "tool-use",
+        "multimodal",
+        "workplace"
+      ],
+      "field": "workplace",
+      "citations": 0
+    },
+    {
+      "id": "2612.48363",
+      "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+      "abstract": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation. They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details. We introduce MICAR-bench (Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark), a benchmark of 1,000 Chinese-language tasks grounded in five fictional user profiles, life-event timelines, and 300 simulated trips. Its simulator provides a searchable catalog of 500 logical vehicle tools, dynamic vehicle states, persistent memory, and connected services. A unified protocol supports repeated evaluation and trace analysis across agent architectures. We evaluate eight language models and two agent architectures in 45,000 task runs. Reliable execution across repeated runs remains challenging. The best-performing configuration succeeds in all five runs on 75.2% of tasks. With NaiveAgent, Qwen3.8-27B completes 87.8% of tasks at least once in five runs, compared with 11.4% for Qwen3.5-4B (Pass@5). In a controlled test of simple vehicle-control tasks, Qwen3.5-4B echoed earlier replies when dialogue was retained, claiming completion without acting in no-fault histories and reporting the available target tool as busy after earlier failure reports. MICAR-bench provides a testbed for measuring execution reliability and diagnosing failures in in-car agents. We plan to release the task dataset and simulator source code.",
+      "authors": [
+        "Xingqun Li",
+        "Can Gao",
+        "Yongqing Wang",
+        "Gang Wang",
+        "Li Liu",
+        "Ze Yan",
+        "Biqing Huang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-30T12:33:22Z",
+      "updated": "2026-12-30T12:33:22Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.48363v1",
+        "pdf": "https://arxiv.org/pdf/2612.48363v1",
+        "html": "https://arxiv.org/html/2612.48363"
+      },
+      "score": 17,
+      "tags": [
+        "tool-use",
+        "safety",
+        "memory",
+        "planning",
+        "conversation"
+      ],
+      "field": "conversation",
+      "citations": 0
+    },
+    {
+      "id": "2612.48285",
+      "title": "ChemScientistBench: can AI agents work as computational chemists?",
+      "abstract": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficient to assess two key judgements in autonomous research, namely what evidence is needed to test a hypothesis and which conclusions that evidence supports. To compare agents' autonomous research capabilities without prescribing a research approach, we developed ChemScientistBench, a benchmark comprising 40 open-ended computational chemistry questions drawn from the literature. Using published findings verified by recalculation as a reference, we assessed each scientific conclusion submitted by the agents and its supporting computational evidence. In the main experiment, mean scientific scores for autonomous research ranged from 13.54 to 64.67 out of 100 across 14 chemistry agents. Computational job success rates showed only a weak positive correlation with scientific scores. Providing six of these agents with reference research plans raised their scores by an average of 9.21 points per task. Even with method guidance, some agents omitted calculations essential to testing hypotheses or drew inferences beyond what their computational evidence supported. These findings reveal a gap between performing scientific calcu?lations and independently conducting reliable research. The code for ChemScientistBench is publicly available at https://github.com/lfy-123/ChemScientistBench.",
+      "authors": [
+        "Fangyuan Li",
+        "Hongyi Chen",
+        "Lingli Ge",
+        "Zhiyan Zhong",
+        "Dong Li",
+        "Jiaxin Li",
+        "Jianxing Liu",
+        "Biqing Qi",
+        "Yuqiang Li"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-30T11:40:10Z",
+      "updated": "2026-12-30T11:40:10Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "84 pages, 21 figures, including Supplementary Information (64 pages, 14 supplementary figures)",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.48285v1",
+        "pdf": "https://arxiv.org/pdf/2612.48285v1",
+        "html": "https://arxiv.org/html/2612.48285"
+      },
+      "score": 12,
+      "tags": [
+        "research",
+        "science"
+      ],
+      "field": "science",
+      "citations": 0
+    },
+    {
+      "id": "2612.47970",
+      "title": "RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps",
+      "abstract": "Robot-use agents (RUAs), general-purpose vision-language models that operate robots through low-level tool calls, are increasingly evaluated on nominal manipulation, yet real environments are full of hidden obstacles: payloads too heavy to lift, drawers locked by rotary handles, lids pinned shut, and appliances lacking power. We introduce RoboMurphy, a benchmark measuring whether RUAs can detect such failures, infer their physical cause, and recover through pure continuous control. RoboMurphy comprises 101 bimanual tabletop tasks and 202 scenes in Isaac Sim 5.1, pairing one to four chained physical traps with a trap-free counterfactual across four tiers, five pillars, and five indoor themes. We evaluate five models over 886 Trap and Normal episodes, with four covering all 101 tasks. Across the four full-suite models, mean Trap success drops from 64.4% on single-trap Easy tasks to 27.0% on four-trap Pro tasks, averaging 45.5% overall and revealing substantial challenges in closed-loop physical reasoning and dynamics-aware recovery.",
+      "authors": [
+        "Zhiquan Wu",
+        "Kaining Ying",
+        "Guanglu Wan",
+        "Jie Hu",
+        "Henghui Ding"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30T08:05:20Z",
+      "updated": "2026-12-30T08:05:20Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.47970v1",
+        "pdf": "https://arxiv.org/pdf/2612.47970v1",
+        "html": "https://arxiv.org/html/2612.47970"
+      },
+      "score": 9,
+      "tags": [
+        "tool-use",
+        "embodied",
+        "planning",
+        "multimodal"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
+    {
+      "id": "2612.47960",
+      "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+      "abstract": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated. Unlike ordinary software, a single subtle oversight in a cryptographic implementation can invalidate security guarantees even when every functional test passes. Existing benchmarks mostly focus on theoretical Q\\&A, isolated code snippets, or prompts that explicitly enumerate security checklists, making them ill-suited to measure autonomous security in realistic development. We introduce \\textbf{CryptoArena}, a containerized benchmark spanning cryptographic engineering, protocol analysis, and formal verification. It comprises 62 core tasks grounded in real open-source cryptographic libraries, public standards, and research literature. Executed in offline, isolated environments, automated verification checks both functional correctness and security properties, scoring submissions that pass functionality while failing critical security checks as \\textbf{silent failures}. We evaluate nine frontier coding agents and conduct ablations over prompt specificity and execution frameworks. Under standard interface specifications without security checklists, most models pass functional tests on 80\\%--90\\% of tasks, yet complete-pass rates drop to 46.8\\%--72.6\\% (and span 30.6\\%--72.6\\% across all nine models). Removing explicit checklists reduces pass rates by roughly 30--50 percentage points compared with detailed checklist prompts, with most regressions manifesting as silent failures; execution frameworks also substantially shape final outcomes. Alongside the benchmark, we release an extensible offline evaluation platform supporting custom models and task expansion for reproducible long-term assessment.",
+      "authors": [
+        "Mingzhao Zhu",
+        "Songlei Wang",
+        "Bingzhe Wu",
+        "Xiaohua Feng",
+        "Chaochao Chen"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-30T07:59:41Z",
+      "updated": "2026-12-30T07:59:41Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "Project Website: https://cryptoarena-bench.com",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.47960v1",
+        "pdf": "https://arxiv.org/pdf/2612.47960v1",
+        "html": "https://arxiv.org/html/2612.47960"
+      },
+      "score": 17,
+      "tags": [
+        "coding",
+        "research"
+      ],
+      "field": "coding",
+      "citations": 0
+    },
     {
       "id": "2612.46964",
       "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
@@ -489,6 +687,38 @@
         "coding"
       ],
       "field": "coding",
+      "citations": 0
+    },
+    {
+      "id": "2612.47629",
+      "title": "AgMSim: A Simulation Testbed for Agentic Mobility Systems with Human and Machine Agency",
+      "abstract": "Human agency, the capacity to form or interpret goals and pursue them adaptively, has always shaped transportation. Machine agency is emerging as large language model (LLM) agents interpret requests, use tools, consult other agents, and act for others. Existing models generally assume travelers and operators decide for themselves, rather than modeling delegation, text goals, or the distinction between agency and autonomy, the authority to execute decisions without human intervention. Building on formal agentic mobility theory, we introduce the Agentic Mobility Simulator (AgMSim), an extensible four-layer platform for within-day agentic mobility systems. AgMSim separates agent representation and delegation, a deterministic simultaneous-observation kernel with fair decision latency, pluggable physical traffic dynamics with whole-system evaluation, and modular exact offline replay. We verify the non-agentic engine against MATSim 2025.0 and present 24-hour Montreal experiments showing how human and machine agency shape efficiency, cost, equity, emissions, and energy.",
+      "authors": [
+        "Chengbo Zhang",
+        "Jiyao Wang",
+        "Yunbiao Wang",
+        "Jiangbo Yu"
+      ],
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "primary_category": "physics.soc-ph",
+      "published": "2026-12-30T03:00:25Z",
+      "updated": "2026-12-30T03:00:25Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.47629v1",
+        "pdf": "https://arxiv.org/pdf/2612.47629v1",
+        "html": "https://arxiv.org/html/2612.47629"
+      },
+      "score": 13,
+      "tags": [
+        "tool-use"
+      ],
+      "field": "tool-use",
       "citations": 0
     }
   ]
