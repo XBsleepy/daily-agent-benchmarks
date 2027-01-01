@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems | Daily Agent Benchmarks</title>
+    <meta name="description" content="Daily Agent Benchmarks: Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and…" />
+    <meta name="keywords" content="Multi-agent, Tool use, Safety, agent benchmark, LLM agent, arXiv, 2612.50113" />
+    <link rel="canonical" href="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.50113.html" />
+    <meta property="og:site_name" content="Daily Agent Benchmarks" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems" />
+    <meta property="og:description" content="Daily Agent Benchmarks: Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and…" />
+    <meta property="og:url" content="https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.50113.html" />
+    <meta property="article:published_time" content="2026-12-31T09:20:17Z" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems" />
+    <meta name="twitter:description" content="Daily Agent Benchmarks: Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and…" />
+    <link rel="alternate" type="application/atom+xml" title="Daily Agent Benchmarks" href="../feed.xml" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+  "name": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+  "abstract": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-Rationalization Paradox, where Reason-Before-Decision CoT inflates attack escape 2.1x-3.8x across both families (Qwen2.5-7B CPA drops 78.0% to 50.8%, McNemar p < 10^-11); and (iv) a Prompting Security-Utility Pendulum, where Policy-Falsification CoT (PF-CoT) slashes attack escape 15x-41x (48.0% to 3.2% on Qwen2.5-7B, +10.4 CPA, p = 0.011; 16.4% to 0.4% on Llama-3.1-8B) yet induces severe over-refusal (36.0% and 85.2%) via first-token falsification anchoring.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Samed Saka"
+    }
+  ],
+  "datePublished": "2026-12-31T09:20:17Z",
+  "dateModified": "2026-12-31T09:20:17Z",
+  "url": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.50113.html",
+  "mainEntityOfPage": "https://xbsleepy.github.io/daily-agent-benchmarks/p/2612.50113.html",
+  "sameAs": [
+    "https://arxiv.org/abs/2612.50113v1"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2612.50113"
+  },
+  "keywords": [
+    "Multi-agent",
+    "Tool use",
+    "Safety",
+    "agent benchmark"
+  ],
+  "about": [
+    "AI agent benchmark",
+    "Multi-agent"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Daily Agent Benchmarks",
+    "url": "https://xbsleepy.github.io/daily-agent-benchmarks/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://arxiv.org/pdf/2612.50113v1"
+  }
+}
+    </script>
+    <script>window.PAPER_ID = "2612.50113"; window.PAPER_BASE = "../";</script>
+  </head>
+  <body>
+    <header class="masthead masthead--simple">
+      <div class="masthead__brand">
+        <a class="wordmark" href="../">
+          <span>
+            <span class="wordmark__kicker">arXiv daily</span>
+            <span class="wordmark__title">Agent Benchmarks</span>
+          </span>
+        </a>
+      </div>
+      <div class="masthead__tools">
+        <a class="github sister" href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Agent News ↗</a>
+      </div>
+    </header>
+    <main id="main" class="paper-page">
+      <p class="crumb"><a href="../">All benchmarks</a> · <a href="../archive.html">Archive</a></p>
+      <article class="paper paper--full">
+        <h1>TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems</h1>
+        <div class="meta">
+          Samed Saka
+          · 2612.50113
+          · <time datetime="2026-12-31">2026-12-31</time>
+          · Multi-agent
+        </div>
+        <div class="themes"><span class="chip">Tool use</span><span class="chip">Multi-agent</span><span class="chip">Safety</span></div>
+        <div class="abstract" data-collapsed="false">
+          <p>Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-Rationalization Paradox, where Reason-Before-Decision CoT inflates attack escape 2.1x-3.8x across both families (Qwen2.5-7B CPA drops 78.0% to 50.8%, McNemar p &lt; 10^-11); and (iv) a Prompting Security-Utility Pendulum, where Policy-Falsification CoT (PF-CoT) slashes attack escape 15x-41x (48.0% to 3.2% on Qwen2.5-7B, +10.4 CPA, p = 0.011; 16.4% to 0.4% on Llama-3.1-8B) yet induces severe over-refusal (36.0% and 85.2%) via first-token falsification anchoring.</p>
+        </div>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2612.50113v1" target="_blank" rel="noopener">Abstract page</a>
+          <a href="https://arxiv.org/pdf/2612.50113v1" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/html/2612.50113" target="_blank" rel="noopener">HTML</a>
+        </div>
+      </article>
+    </main>
+    <nav class="paper-page related" aria-label="Related benchmarks">
+      <h2>More Multi-agent benchmarks</h2>
+      <ol class="highlights">
+          <li><a href="2612.46738.html"><strong>MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World</strong></a> <span>2026-12-30</span></li>
+          <li><a href="2612.45869.html"><strong>TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft</strong></a> <span>2026-12-30</span></li>
+          <li><a href="2612.44430.html"><strong>Enoch-Muse: A Testbed for Longitudinal Studies of Persistent Multi-Agent Interaction</strong></a> <span>2026-12-28</span></li>
+          <li><a href="2612.43363.html"><strong>Human-Centered Reinforcement Learning</strong></a> <span>2026-12-27</span></li>
+          <li><a href="2612.38990.html"><strong>HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs</strong></a> <span>2026-12-24</span></li>
+          <li><a href="2612.38051.html"><strong>Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics</strong></a> <span>2026-12-24</span></li>
+          <li><a href="2612.23083.html"><strong>FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure</strong></a> <span>2026-12-16</span></li>
+          <li><a href="2612.19026.html"><strong>A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies</strong></a> <span>2026-12-11</span></li>
+      </ol>
+    </nav>
+    <footer class="colophon">
+      <p class="colophon__meta">
+        <span>
+          <span data-i18n="visitorsPage">Page views</span>
+          <strong id="vercount_value_page_pv">-</strong>
+          ·
+          <strong id="vercount_value_site_uv">-</strong>
+          <span data-i18n="visitorsSite">visitors</span>
+        </span>
+        <a href="../archive.html">Archive</a>
+        <a href="https://xbsleepy.github.io/daily-agent-news/" target="_blank" rel="noopener">Daily Agent News ↗</a>
+        <a href="https://github.com/XBsleepy/daily-agent-benchmarks" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+    <script defer src="https://events.vercount.one/js"></script>
+    <script src="../js/i18n.js"></script>
+    <script src="../js/bm25.js"></script>
+    <script src="../js/paper.js"></script>
+  </body>
+</html>

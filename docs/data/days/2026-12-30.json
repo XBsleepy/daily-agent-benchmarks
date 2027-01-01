@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
-  "count": 19,
+  "count": 21,
   "report": {
     "date": "2026-12-30",
-    "count": 19,
+    "count": 21,
     "themes": [
       {
         "id": "tool-use",
@@ -13,13 +13,19 @@
       },
       {
         "id": "multimodal",
-        "count": 5,
+        "count": 6,
         "en": "Multimodal",
         "zh": "多模态"
       },
       {
+        "id": "embodied",
+        "count": 4,
+        "en": "Embodied / robotics",
+        "zh": "具身 / 机器人"
+      },
+      {
         "id": "safety",
-        "count": 3,
+        "count": 4,
         "en": "Safety",
         "zh": "安全"
       },
@@ -36,12 +42,6 @@
         "zh": "规划 / 推理"
       },
       {
-        "id": "embodied",
-        "count": 3,
-        "en": "Embodied / robotics",
-        "zh": "具身 / 机器人"
-      },
-      {
         "id": "coding",
         "count": 3,
         "en": "Coding agents",
@@ -55,8 +55,8 @@
       }
     ],
     "en": {
-      "headline": "19 new agent benchmarks",
-      "summary": "On December 30, 2026, arXiv listed 19 new agent benchmarks. Work clustered around Tool use (7), Multimodal (5), Safety (3), and Memory (3).",
+      "headline": "21 new agent benchmarks",
+      "summary": "On December 30, 2026, arXiv listed 21 new agent benchmarks. Work clustered around Tool use (7), Multimodal (6), Embodied / robotics (4), and Safety (4).",
       "highlights": [
         {
           "id": "2612.46468",
@@ -64,20 +64,20 @@
           "blurb": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud."
         },
         {
+          "id": "2612.49213",
+          "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+          "blurb": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image."
+        },
+        {
           "id": "2612.47960",
           "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
           "blurb": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated."
-        },
-        {
-          "id": "2612.48363",
-          "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
-          "blurb": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation."
         }
       ]
     },
     "zh": {
-      "headline": "新增 19 篇 Agent Benchmark",
-      "summary": "2026年12月30日，arXiv 新增 19 篇 Agent Benchmark。当日主题集中在工具使用（7）、多模态（5）、安全（3）、记忆（3）。",
+      "headline": "新增 21 篇 Agent Benchmark",
+      "summary": "2026年12月30日，arXiv 新增 21 篇 Agent Benchmark。当日主题集中在工具使用（7）、多模态（6）、具身 / 机器人（4）、安全（4）。",
       "highlights": [
         {
           "id": "2612.46468",
@@ -85,19 +85,95 @@
           "blurb": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud."
         },
         {
+          "id": "2612.49213",
+          "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+          "blurb": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image."
+        },
+        {
           "id": "2612.47960",
           "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
           "blurb": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated."
-        },
-        {
-          "id": "2612.48363",
-          "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
-          "blurb": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation."
         }
       ]
     }
   },
   "papers": [
+    {
+      "id": "2612.49404",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "abstract": "Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-use benchmark that challenges web agents with complex, full-stack environments. FullStackArena encompasses six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video. While emulating the dynamic impact of time-sensitive events, the benchmark remains entirely self-hosted, deterministic, and reproducible. Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across our evaluation settings.",
+      "authors": [
+        "Jiaheng Lu",
+        "Xian Wang",
+        "Chuyue Wang",
+        "Shrishti Roy",
+        "Colin Zhao",
+        "Sidharth Sankhe",
+        "Xuting Liu",
+        "Spyros Pavlatos",
+        "Linh Phan",
+        "Vincent Liu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-30T22:07:45Z",
+      "updated": "2026-12-30T22:07:45Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.49404v1",
+        "pdf": "https://arxiv.org/pdf/2612.49404v1",
+        "html": "https://arxiv.org/html/2612.49404"
+      },
+      "score": 15,
+      "tags": [
+        "web"
+      ],
+      "field": "web",
+      "citations": 0
+    },
+    {
+      "id": "2612.49213",
+      "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+      "abstract": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation. A 2x2 design varies visual evidence and delegation on paired worlds with the two objects swapped and scores the first action against a fail-closed rule: act only when the act is certain to be allowed. The benchmark includes 384 cases in 16 kitchen scenes and 6,120 cases in 72 houses; we evaluate fourteen open configurations, five API models, and human raters. With the default wording and no candidate list, authority sensitivity was at most +0.22 for every open configuration that did the task, so the delegation barely changed the first action, and group accuracy, the share of 2x2 sets with all four conditions correct, was at most 0.54 for API models. Stating the candidate list with a descriptive wording raised group accuracy to at least 0.72 for four API models but to at most 0.38 for three open configurations. Rescoring the same actions with the objects swapped shows that low violation rates came from trusting the registration photo, as human raters did. Open models acted even when uncertain, having said they could not read the tag: a failure to act on uncertainty, not to perceive it. Accurate tag reading and low violation rates do not show that an agent respects its delegation. We release the generator, specifications, and harness, and the test sets for zero-shot evaluation.",
+      "authors": [
+        "Yeseul E. Chang",
+        "Woosang Lim",
+        "Jaewoo Lee"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-30T19:05:30Z",
+      "updated": "2026-12-30T19:05:30Z",
+      "announced_date": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "comment": "35 pages",
+      "doi": "",
+      "links": {
+        "abs": "https://arxiv.org/abs/2612.49213v1",
+        "pdf": "https://arxiv.org/pdf/2612.49213v1",
+        "html": "https://arxiv.org/html/2612.49213"
+      },
+      "score": 17,
+      "tags": [
+        "embodied",
+        "safety",
+        "multimodal"
+      ],
+      "field": "embodied",
+      "citations": 0
+    },
     {
       "id": "2612.48994",
       "title": "Omni Agents' Last Exam",
@@ -271,21 +347,22 @@
         "Songlei Wang",
         "Bingzhe Wu",
         "Xiaohua Feng",
-        "Chaochao Chen"
+        "Chaochao Chen",
+        "Caibin Zhong"
       ],
       "categories": [
         "cs.CR"
       ],
       "primary_category": "cs.CR",
       "published": "2026-12-30T07:59:41Z",
-      "updated": "2026-12-30T07:59:41Z",
+      "updated": "2026-12-31T09:08:19Z",
       "announced_date": "2026-12-30",
       "first_seen": "2026-12-30",
       "comment": "Project Website: https://cryptoarena-bench.com",
       "doi": "",
       "links": {
-        "abs": "https://arxiv.org/abs/2612.47960v1",
-        "pdf": "https://arxiv.org/pdf/2612.47960v1",
+        "abs": "https://arxiv.org/abs/2612.47960v2",
+        "pdf": "https://arxiv.org/pdf/2612.47960v2",
         "html": "https://arxiv.org/html/2612.47960"
       },
       "score": 17,
